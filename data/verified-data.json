@@ -1,0 +1,2382 @@
+{
+  "meta": {
+    "title": "Lethbridge Real Estate Market Data & Commission Calculator MCP - verified data pack",
+    "prepared": "2026-12-19 (America/Denver)",
+    "brokerage": {
+      "name": "2% Realty",
+      "legal_name": "2 Percent Realty Inc. o/a 2% Realty",
+      "office": "2% Realty Lethbridge",
+      "address": "469 40 St S, Lethbridge, AB T1J 4M1",
+      "phone": "403-360-2842",
+      "email": "lethbridge@2percentrealty.ca",
+      "website": "https://lethbridge.2percentrealty.ca",
+      "free_home_evaluation": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html"
+    },
+    "rules": [
+      "Every figure below is copied from the cited verified source; none are estimated.",
+      "Averages reflect the mix of homes sold, not the value of any one home.",
+      "Commission examples are illustrations only, not a quote. *All Commissions Are Negotiable."
+    ]
+  },
+  "market_stats": {
+    "latest_period": "November 2026",
+    "city_of_lethbridge": {
+      "area": "City of Lethbridge only",
+      "period": "November 2026",
+      "source": "Alberta REALTORS Association (AREA), City of Lethbridge Monthly Statistics, November 2026 (Pillar 9 MLS data), last modified Dec 11, 2026, retrieved Dec 16, 2026",
+      "source_url": "https://albertarealtor.ca/hubfs/City%20of%20Lethbridge%20-%200203%20-%20Public%5B28%5D.pdf?hsLang=en",
+      "all_residential": {
+        "sales": {
+          "value": 125,
+          "yoy": "-5.3%"
+        },
+        "new_listings": {
+          "value": 160,
+          "yoy": "+21.2%"
+        },
+        "inventory": {
+          "value": 399,
+          "yoy": "+49.4%"
+        },
+        "months_of_supply": {
+          "value": 3.19,
+          "yoy": "+57.8%"
+        },
+        "sales_to_new_listings_ratio": {
+          "value": "78%"
+        },
+        "average_price": {
+          "value": 425666,
+          "yoy": "-3.0%"
+        }
+      },
+      "by_property_type": {
+        "detached": {
+          "sales": 90,
+          "average_price": 478834,
+          "average_price_yoy": "-0.8%",
+          "months_of_supply": 3.08
+        },
+        "semi_detached": {
+          "sales": 5,
+          "average_price": 353800,
+          "average_price_yoy": "-4.6%",
+          "months_of_supply": 5.2,
+          "sample_note": "very small sample"
+        },
+        "row_townhouse": {
+          "sales": 15,
+          "average_price": 349847,
+          "average_price_yoy": "+11.0%",
+          "months_of_supply": 3.73,
+          "sample_note": "small sample"
+        },
+        "apartment_condo": {
+          "sales": 15,
+          "average_price": 206433,
+          "average_price_yoy": "-22.4%",
+          "months_of_supply": 2.67,
+          "sample_note": "small sample"
+        }
+      },
+      "year_to_date_jan_nov_2026": {
+        "total_residential": {
+          "sales": 1674,
+          "sales_yoy": "-9%",
+          "average_price": 445992,
+          "average_price_yoy": "+6%"
+        },
+        "new_listings": {
+          "value": 2243,
+          "yoy": "+3%"
+        },
+        "months_of_supply": {
+          "value": 2.35,
+          "yoy": "+34%"
+        },
+        "detached": {
+          "sales": 1218,
+          "sales_yoy": "-8%",
+          "average_price": 495703,
+          "average_price_yoy": "+6%"
+        },
+        "semi_detached": {
+          "sales": 120,
+          "sales_yoy": "0%",
+          "average_price": 366667,
+          "average_price_yoy": "+3%"
+        },
+        "row_townhouse": {
+          "sales": 187,
+          "sales_yoy": "-12%",
+          "average_price": 327814,
+          "average_price_yoy": "+3%"
+        },
+        "apartment_condo": {
+          "sales": 149,
+          "sales_yoy": "-19%",
+          "average_price": 251830,
+          "average_price_yoy": "+1%"
+        }
+      },
+      "not_available": [
+        "median price",
+        "days on market"
+      ]
+    },
+    "southern_alberta_surrounding": {
+      "period": "November 2026",
+      "source": "Lethbridge & District Association of REALTORS (LDAR), Public-Stats-November-2026.pdf (Pillar 9 MLS data), posted Dec 13, 2026, retrieved Dec 16, 2026",
+      "source_url": "https://ldar.ca/wp-content/uploads/Public-Stats-November-2026.pdf",
+      "census_division_2": {
+        "coverage": "Includes the City of Lethbridge plus Lethbridge County (Coaldale, Coalhurst, Nobleford, Picture Butte), MD of Taber (Taber, Vauxhall), Newell County and Warner County (Raymond, Stirling). Not 'surrounding towns only'.",
+        "all_residential": {
+          "sales": {
+            "value": 190,
+            "yoy": "-10.4%"
+          },
+          "new_listings": {
+            "value": 238,
+            "yoy": "+29.3%"
+          },
+          "inventory": {
+            "value": 664,
+            "yoy": "+38.0%"
+          },
+          "months_of_supply": {
+            "value": 3.49,
+            "yoy": "+54.0%"
+          },
+          "sales_to_new_listings_ratio": {
+            "value": "80%"
+          },
+          "average_price": {
+            "value": 425110,
+            "yoy": "-1.3%"
+          }
+        },
+        "year_to_date_jan_nov_2026": {
+          "sales": 2480,
+          "sales_yoy": "-8%",
+          "average_price": 440879,
+          "average_price_yoy": "+5%",
+          "new_listings": 3416,
+          "new_listings_yoy": "+4%",
+          "months_of_supply": 2.63,
+          "months_of_supply_yoy": "+24%"
+        },
+        "remainder_outside_city_derived": {
+          "sales": 68,
+          "new_listings": 85,
+          "inventory": 264,
+          "note": "Derived in the Market Report Guy package by subtracting the published city table from the Division 2 table; counts only, no counties-only average price is published."
+        }
+      },
+      "census_division_3": {
+        "coverage": "Does not include the City of Lethbridge. Cardston County (Cardston, Magrath), Pincher Creek (Pincher Creek) and Willow Creek (Claresholm, Fort Macleod, Nanton).",
+        "all_residential": {
+          "sales": {
+            "value": 29,
+            "yoy": "-6.5%"
+          },
+          "new_listings": {
+            "value": 26,
+            "yoy": "-16.1%"
+          },
+          "inventory": {
+            "value": 122,
+            "yoy": "+5.2%"
+          },
+          "months_of_supply": {
+            "value": 4.21,
+            "yoy": "+12.4%"
+          },
+          "sales_to_new_listings_ratio": {
+            "value": "112%"
+          },
+          "average_price": {
+            "value": 419393,
+            "yoy": "-10.3%"
+          }
+        },
+        "year_to_date_jan_nov_2026": {
+          "sales": 366,
+          "sales_yoy": "-9%",
+          "average_price": 416684,
+          "average_price_yoy": "+1%"
+        },
+        "sample_note": "29 sales is a small sample; the single-month average can swing with the mix of homes sold."
+      },
+      "not_available": [
+        "median price",
+        "days on market",
+        "town-only figures for Coaldale, Coalhurst, Taber, Raymond, Picture Butte, Nobleford (LDAR does not publish them separately)"
+      ]
+    },
+    "context": {
+      "period": "November 2026 releases",
+      "canada": {
+        "national_sales_yoy": "-8.3%",
+        "national_average_price": 662124,
+        "national_average_price_yoy": "-2.8%",
+        "national_months_of_inventory": 5.3,
+        "source": "CREA, Dec 15, 2026"
+      },
+      "lethbridge_housing_starts": {
+        "november_2026": 10,
+        "november_2025": 23,
+        "jan_nov_2026": 670,
+        "source": "CMHC monthly housing-starts tables, published Dec 15, 2026"
+      },
+      "bank_of_canada_policy_rate": {
+        "value": "2.75%",
+        "decision": "raised 0.25 percentage points on Dec 9, 2026",
+        "next_decision": "January 27, 2027",
+        "source": "Bank of Canada key interest rate page, retrieved Dec 16, 2026"
+      }
+    },
+    "data_discrepancy_note": "The live /sell-your-home-lethbridge.html market snapshot cites LDAR November 2026 city figures (122 sales, $425,892 average, 400 inventory, 3.28 months of supply). Market Report Guy uses AREA for the city (125 sales, $425,666, 399, 3.19), as in October. This pack uses the Market Report Guy figures; the MCP should not mix the two."
+  },
+  "town_guides": {
+    "lethbridge": {
+      "name": "Lethbridge",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html",
+        "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html",
+          "label": "Sell Your Home in Lethbridge",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        },
+        {
+          "url": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html",
+          "label": "Lethbridge Neighbourhoods Guide",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "facts": [
+        {
+          "fact": "Population about 98,400 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+        },
+        {
+          "fact": "City of Lethbridge 2023 municipal census total: 106,550, up 4.99% since 2019.",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "Postal code areas T1H, T1J, T1K.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+        },
+        {
+          "fact": "2% Realty office: 469 40 St S, Lethbridge.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+        },
+        {
+          "fact": "Split into three areas: West Lethbridge (43,793 people, 2023 census; across the Oldman River; University of Lethbridge), South Lethbridge (33,309; downtown, most shopping, Lethbridge Polytechnic), North Lethbridge (29,448; grew around early coal mines; newer subdivisions such as Legacy Ridge and Blackwolf).",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "West Lethbridge neighbourhoods include Copperwood, Country Meadows, The Canyons, The Crossings, Garry Station, Heritage Heights, Indian Battle Heights, Mountain Heights, Paradise Canyon, Ridgewood Heights, Riverstone, Sunridge, Varsity Village and West Highlands.",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "South Lethbridge neighbourhoods include Agnes Davidson, Arbour Ridge, Chinook Heights, Discovery, Downtown, Fairmont Park, Fleetwood, Glendale, Henderson Lake, Lakeview, London Road, Park Royal, Redwood, Scenic Heights, Southbrook, Southgate, Southridge, Tudor Estates, Upper Eastside and Victoria Park.",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "North Lethbridge neighbourhoods include Blackwolf, Hardieville, Legacy Ridge, Majestic Place, Park Meadows, Senator Buchanan, St. Edwards, Stafford Manor, Staffordville, Uplands, Westminster and Winston Churchill.",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "West Lethbridge is the city's largest and fastest-growing area (2023 census: up 7.08% from 2019); Garry Station added 1,002 residents between 2019 and 2023, more than any other neighbourhood.",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "LDAR reports Lethbridge prices by home type, not by neighbourhood.",
+          "source": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html"
+        },
+        {
+          "fact": "How quickly a home sells depends on list price, condition, neighbourhood and season; no brokerage can promise a fast sale or a particular price.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+        },
+        {
+          "fact": "2% Realty is a real estate brokerage, not a cash home buyer; it lists homes on the MLS System and REALTOR.ca.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+        },
+        {
+          "fact": "The 2% total commission includes the buyer brokerage's share. Free to list. No up-front fees. Commissions are always negotiable.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+        }
+      ],
+      "page_market_snapshot_note": "The page's November 2026 snapshot quotes LDAR city figures (122 sales, $425,892 average); see market_stats.data_discrepancy_note.",
+      "kind": "city",
+      "has_dedicated_page": true
+    },
+    "coaldale": {
+      "name": "Coaldale",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html",
+          "label": "Sell Your Home in Coaldale",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "market_data_note": "LDAR's public monthly statistics do not break out Coaldale separately; the page directs sellers to contact 2% Realty for current local sales data.",
+      "facts": [
+        {
+          "fact": "Population 8,771 (2021 Census), up 5.3% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "About 17 km east of Lethbridge on Highway 3, around 15-20 minutes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "Public schools (Palliser School Division): Jennie Emery Elementary, John Davidson School, R.I. Baker School and Coaldale Prairie Winds Secondary (Grades 7-12), which opened in 2024.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "St. Joseph School (Holy Spirit Catholic Schools, early learning to Grade 9) and Coaldale Christian School.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "Things to do include the Alberta Birds of Prey Centre, Land O' Lakes Golf Course, the Gem of the West Museum, and Coaldale Copperheads junior hockey at the Sportsplex.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "Health care: Coaldale Health Centre. Employers include agriculture and food processing, including a McCain Foods plant.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "About 78% of occupied homes were single-detached; close to half (48%) had four or more bedrooms; about 83% of households owned their home (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "About 35% of homes were built in 2001 or later; mobile and manufactured homes are about 8% of homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "Usually, a current Real Property Report with the Town of Coaldale's compliance stamp is asked of the seller under standard Alberta residential purchase contracts.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        },
+        {
+          "fact": "Postal code area T1M. Serves acreages across Lethbridge County including Chin, Diamond City, Iron Springs, Kipp, Monarch, Shaughnessy and Turin.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+        }
+      ],
+      "kind": "town",
+      "has_dedicated_page": true
+    },
+    "coalhurst": {
+      "name": "Coalhurst",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html",
+          "label": "Sell Your Home in Coalhurst",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "market_data_note": "LDAR's public monthly statistics do not break out Coalhurst separately; the page directs sellers to contact 2% Realty for current local sales data.",
+      "facts": [
+        {
+          "fact": "Population 2,869 (2021 Census), up 7.5% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "About 10 km from Lethbridge, roughly a 10-minute drive northwest on Highway 3.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "Schools (Palliser School Division): Coalhurst Elementary School (early learning to Grade 6) and Coalhurst High School (Grades 7-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "A former coal-mining community, first called Bridgend.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "About 53% of occupied homes were built in 2001 or later; only about 27% before 1981 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "Median age 32; more than half of homes (54%) had four or more bedrooms.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "About 76% of homes single-detached, about 13% semi-detached or row, about 10% mobile; roughly 81% of households owned their home.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "Many buyers compare Coalhurst homes with West Lethbridge listings.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        },
+        {
+          "fact": "Postal code T0L 0V0.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+        }
+      ],
+      "kind": "town",
+      "has_dedicated_page": true
+    },
+    "taber": {
+      "name": "Taber",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html",
+          "label": "Sell Your Home in Taber",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "market_data_note": "LDAR's public monthly statistics do not break out Taber separately; the page directs sellers to contact 2% Realty for current local sales data.",
+      "facts": [
+        {
+          "fact": "Population 8,862 (2021 Census), up 5.1% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "About 53 km east of Lethbridge on Highway 3, roughly a 45-minute drive; where Highway 3 meets Highway 36, inside the MD of Taber.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "Cornfest takes over the last full weekend of August.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "Horizon School Division: Central Elementary and L.T. Westlake Fine Arts Elementary (early learning to Grade 5), D.A. Ferguson Middle School (Grades 6-8), W.R. Myers High School (Grades 9-12). Holy Spirit Catholic Schools: St. Patrick School (early learning to Grade 5) and St. Mary School (Grades 6-12). Also a Christian school for kindergarten to Grade 9.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "Health care: Taber Health Centre. Economy: agriculture and food processing, including the Lantic (Rogers) sugar beet plant and a Frito-Lay plant.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "About 72% of occupied homes single-detached; apartments about 16%; semi-detached and row about 8%; roughly 73% of households own (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "About 57% of homes built before 1981, about 17% since 2001; four in ten homes have four or more bedrooms.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        },
+        {
+          "fact": "Serves the Town of Taber and MD of Taber, including acreages. Postal code area T1G; nearby Barnwell, Vauxhall, Grassy Lake, Enchant, Hays.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+        }
+      ],
+      "kind": "town",
+      "has_dedicated_page": true
+    },
+    "raymond": {
+      "name": "Raymond",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html",
+          "label": "Sell Your Home in Raymond",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "market_data_note": "LDAR's public monthly statistics do not break out Raymond separately; the page directs sellers to contact 2% Realty for current local sales data.",
+      "facts": [
+        {
+          "fact": "Population 4,199 (2021 Census), up from 3,713 in 2016 (13.1%).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "About 35 km southeast of Lethbridge, roughly a 35-minute drive.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "Schools (Westwind School Division): Raymond Elementary School, Raymond Junior High School and Raymond High School.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "The Raymond Stampede, held since 1902 and known as Canada's first organized rodeo, runs with Heritage Days around July 1.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "Raymond Aquatic Centre (opened 2010); Raymond Judo Club, founded 1943 as Alberta's first judo club. Health care: Raymond Health Centre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "About 89% of occupied homes single-detached; Statistics Canada counted no condominium homes; 53% had four or more bedrooms; about 86% of households owned (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "About 54% of homes built before 1981; about 29% built in 2001 or later.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "Postal code T0K 2S0; nearby Stirling, Magrath and County of Warner communities.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        },
+        {
+          "fact": "Regional market context on the page: Census Division 2, November 2026 (LDAR): 190 residential sales, 238 new listings, 664 inventory, 3.49 months of supply, average price $425,110 (down 1.3% from November 2025); regional figures including the city, not Raymond-only.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+        }
+      ],
+      "kind": "town",
+      "has_dedicated_page": true
+    },
+    "picture_butte": {
+      "name": "Picture Butte",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html",
+          "label": "Sell Your Home in Picture Butte",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "market_data_note": "LDAR's public monthly statistics do not break out Picture Butte separately; the page directs sellers to contact 2% Realty for current local sales data.",
+      "facts": [
+        {
+          "fact": "Population 1,930 (2021 Census), up 6.6% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "About 29 km north of Lethbridge, roughly 25 minutes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "The town calls itself the 'Livestock Feeding Capital of Canada'. Median age 32 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "Schools: Dorothy Dalgliesh School (early learning to Grade 6) and Picture Butte High School (Palliser School Division), plus St. Catherine School (Holy Spirit Catholic Schools, early learning to Grade 9).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "Community: art gallery, museum and historical village, sports complex, and the Picture Butte Lake Reservoir. Health care: Piyami Health Centre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "About 81% of occupied homes single-detached, about 9% semi-detached or row, about 9% mobile; about 80% of households owned (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "About 64% of homes built before 1981, about 17% in 2001 or later; around 38% had four or more bedrooms.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "Usually, a current Real Property Report with the Town of Picture Butte's compliance is asked of the seller under standard Alberta purchase contracts.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        },
+        {
+          "fact": "Postal code T0K 1V0; Lethbridge County nearby including Iron Springs, Turin, Shaughnessy, Diamond City.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        }
+      ],
+      "kind": "town",
+      "has_dedicated_page": true
+    },
+    "nobleford": {
+      "name": "Nobleford",
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html",
+          "label": "Sell Your Home in Nobleford",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "market_data_note": "LDAR's public monthly statistics do not break out Nobleford separately; the page directs sellers to contact 2% Realty for current local sales data.",
+      "facts": [
+        {
+          "fact": "Population 1,438 (2021 Census), up from 1,278 in 2016 (12.5%).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        },
+        {
+          "fact": "About 31 km northwest of Lethbridge, roughly 30 minutes; on Highway 519, just east of Highway 23.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        },
+        {
+          "fact": "Median age 26.8 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        },
+        {
+          "fact": "School: Noble Central School (Palliser School Division), early learning to Grade 12, serving the town since 1949, $8 million modernization finished in 2018.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        },
+        {
+          "fact": "Recreation: Community Complex with curling rink and hall, ball diamonds, soccer fields, skating rink and skate park; nearby Keho Lake (windsurfing, kiteboarding, fishing, nine-hole golf course).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        },
+        {
+          "fact": "About 90% of occupied homes single-detached; about 63% had four or more bedrooms; about 84% of households owned; close to half (49%) built in 2001 or later (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        },
+        {
+          "fact": "Postal code T0L 1S0; Lethbridge County.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+        }
+      ],
+      "kind": "town",
+      "has_dedicated_page": true
+    },
+    "lethbridge_county": {
+      "name": "Lethbridge County",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html",
+          "label": "2% Realty Lethbridge page for Lethbridge County",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 10,120 (2021 Census), not counting the city or towns.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        },
+        {
+          "fact": "Homes: about 95% of occupied homes were single-detached, and more than half had four or more bedrooms.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        },
+        {
+          "fact": "Families: the 2021 median age was 32.8.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        },
+        {
+          "fact": "Close to the city: Diamond City and Shaughnessy are about 15 to 25 km from Lethbridge by road, and Iron Springs and Turin are about 40 to 50 km.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        },
+        {
+          "fact": "Schools (Palliser School Division): Huntsville School in Iron Springs (Pre-K to Grade 12), Sunnyside School (K-6) and Barons School, plus schools in the towns.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        },
+        {
+          "fact": "Economy: irrigated crops and intensive livestock, including the area known as \"Feedlot Alley\".",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties, acreages and hamlets across Lethbridge County.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+        }
+      ]
+    },
+    "barnwell": {
+      "name": "Barnwell",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html",
+          "label": "2% Realty Lethbridge page for Barnwell",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 978 (2021 Census), in about 260 homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+        },
+        {
+          "fact": "Location: on Highway 3, about 10 minutes from Taber and under an hour from Lethbridge.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+        },
+        {
+          "fact": "School: Barnwell School (Early Learning to Grade 9, Horizon School Division). High schools and the Taber Health Centre are in nearby Taber.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+        },
+        {
+          "fact": "Community: parks and playgrounds, a public library and large residential lots.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+        },
+        {
+          "fact": "History: first a CPR siding called Woodpecker, then Bountiful, then Barnwell, after a long-time railway employee. It was settled in the early 1900s by Latter-day Saint families.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+        },
+        {
+          "fact": "Areas we serve here: Barnwell (postal code T0K 0B0) and nearby MD of Taber acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+        }
+      ]
+    },
+    "vauxhall": {
+      "name": "Vauxhall",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html",
+          "label": "2% Realty Lethbridge page for Vauxhall",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 1,286 (2021 Census), up about 5% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+        },
+        {
+          "fact": "Location: on Highway 36, about 36 km north of Taber, 69 km south of Brooks and about 88 km from Lethbridge by road.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+        },
+        {
+          "fact": "Schools (Horizon School Division): Vauxhall Elementary School (Early Learning to Grade 6), Vauxhall High School (Grades 7-12) and Horizon MAP School (Grades 7-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+        },
+        {
+          "fact": "Known for: the Vauxhall Academy of Baseball, which runs with Vauxhall High School, and local potato packers and processors.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+        },
+        {
+          "fact": "Getting around: Vauxhall Airport is about 5 km south of town.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+        },
+        {
+          "fact": "Areas we serve here: Vauxhall (postal code T0K 2K0) and nearby MD of Taber acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+        }
+      ]
+    },
+    "grassy_lake": {
+      "name": "Grassy Lake",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html",
+          "label": "2% Realty Lethbridge page for Grassy Lake",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 856 (2021 Census), up about 7% from 2016, in about 200 homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+        },
+        {
+          "fact": "Location: on Highway 3, about 34 km east of Taber and about 86 km from Lethbridge by road.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+        },
+        {
+          "fact": "Status: a hamlet in the MD of Taber. It was an incorporated village until 1996.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+        },
+        {
+          "fact": "Schools (Horizon School Division): Chamberlain School (Early Learning to Grade 12) and the Arden T. Litt Centre for Learning (Grades 9-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+        },
+        {
+          "fact": "Community: Mennonite families began settling here in the 1920s, and the community keeps strong church and farm ties today.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+        },
+        {
+          "fact": "Areas we serve here: Grassy Lake (postal code T0K 0Z0) and nearby MD of Taber acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+        }
+      ]
+    },
+    "md_of_taber": {
+      "name": "MD of Taber",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html",
+          "label": "2% Realty Lethbridge page for MD of Taber",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 7,447 (2021 Census), up about 5% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+        },
+        {
+          "fact": "Homes: about 93% of occupied homes were single-detached houses on farms, acreages and hamlet lots.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+        },
+        {
+          "fact": "Schools (Horizon School Division): Enchant School and Hays School (both Early Learning to Grade 9), and Chamberlain School in Grassy Lake (to Grade 12), plus schools in Taber and Vauxhall.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+        },
+        {
+          "fact": "Irrigation: around Hays alone, about 33,000 acres are irrigated through the Bow River Irrigation District. Fields there were laid out in irregular parcels to follow the canals instead of standard quarter sections.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties and hamlets across the MD of Taber.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+        }
+      ]
+    },
+    "stirling": {
+      "name": "Stirling",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html",
+          "label": "2% Realty Lethbridge page for Stirling",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 1,164 (2021 Census), up from 978 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+        },
+        {
+          "fact": "Distance: about 35 km southeast of Lethbridge on Highway 4, with Raymond close by to the west.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+        },
+        {
+          "fact": "School: Stirling School (Pre-K to Grade 12, Westwind School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+        },
+        {
+          "fact": "Heritage: Stirling Agricultural Village National Historic Site, the Michelsen Farmstead and the Galt Historic Railway Park just north of the village.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+        },
+        {
+          "fact": "Daily life: many residents work, shop and see a doctor in Lethbridge, and live in Stirling for the space and the community.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+        },
+        {
+          "fact": "Areas we serve here: Stirling (postal code T0K 2E0) and nearby County of Warner acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+        }
+      ]
+    },
+    "magrath": {
+      "name": "Magrath",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html",
+          "label": "2% Realty Lethbridge page for Magrath",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 2,481 (2021 Census), up 4.5% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        },
+        {
+          "fact": "Distance from Lethbridge: about 35 km south, roughly 30-35 minutes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        },
+        {
+          "fact": "Schools (Westwind School Division): Magrath Elementary School (K-6) and Magrath High School (Grades 7-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        },
+        {
+          "fact": "Local landmarks: the Galt Irrigation Canal, a National Historic Site with a nature trail, and Magrath's \"Buffalo Bin\" grain elevator, one of only a few left in Alberta.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        },
+        {
+          "fact": "Recreation: Magrath Golf Club, a skatepark, and parks and trails.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        },
+        {
+          "fact": "Health care: Magrath Community Health Centre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        },
+        {
+          "fact": "Areas we serve here: Magrath (postal code T0K 1J0), Cardston County communities such as Aetna, Kimball, Leavitt, Spring Coulee, Welling and Woolford, and nearby Raymond and Stirling.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+        }
+      ],
+      "market_data_note": "The page reports Magrath within LDAR's Census Division 3 regional figures (see market_stats), not as Magrath-only numbers."
+    },
+    "milk_river": {
+      "name": "Milk River",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html",
+          "label": "2% Realty Lethbridge page for Milk River",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 824 (2021 Census), steady since 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+        },
+        {
+          "fact": "Distance: about 85 km south of Lethbridge by road. Highway 4 connects north to Lethbridge and south to Interstate 15, and Highway 501 runs west to Cardston.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+        },
+        {
+          "fact": "Health care: Milk River Health Centre, with 24-hour emergency services.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+        },
+        {
+          "fact": "School: Milk River Ridge School (Early Learning to Grade 12, Horizon School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+        },
+        {
+          "fact": "Recreation: a 9-hole golf course, curling rink and swimming pool. Writing-on-Stone Provincial Park, a UNESCO World Heritage Site, is about 40 km east.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+        },
+        {
+          "fact": "Areas we serve here: Milk River (postal code T0K 1M0) and nearby County of Warner acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+        }
+      ]
+    },
+    "warner_coutts": {
+      "name": "Warner and Coutts",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html",
+          "label": "2% Realty Lethbridge page for Warner and Coutts",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Warner: Population: 364 (2021 Census), in about 200 homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Warner: Location: Highway 4 at Highway 36, about 69 km from Lethbridge by road and about 38 km north of the US border.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Warner: School: Warner School (Early Learning to Grade 12, Horizon School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Warner: Known for: the Devil's Coulee Dinosaur Heritage Museum, with a duck-billed dinosaur nest and embryo, and a row of four wooden grain elevators. The County of Warner's office is in the village.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Coutts: Population: 224 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Coutts: Location: at the border, about 108 km from Lethbridge by road, across from Sweet Grass, Montana.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Coutts: Economy: the Coutts-Sweet Grass port of entry, on the trade route that links Highway 4 to Interstate 15. Canadian and US border services share a joint facility opened in 2004.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        },
+        {
+          "fact": "Areas we serve here: Warner (T0K 2L0), Coutts (T0K 0N0) and nearby County of Warner acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+        }
+      ]
+    },
+    "county_of_warner": {
+      "name": "County of Warner",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html",
+          "label": "2% Realty Lethbridge page for County of Warner",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 4,290 (2021 Census), up from 3,942 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+        },
+        {
+          "fact": "Homes: about 97% of occupied homes were single-detached, mostly farmsteads and acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+        },
+        {
+          "fact": "A young rural population: the 2021 median age was 33.2.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+        },
+        {
+          "fact": "County office: in the Village of Warner.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+        },
+        {
+          "fact": "Landmarks: Writing-on-Stone Provincial Park, the Devil's Coulee Dinosaur Heritage Museum, Warner's grain elevator row, and the Stirling Agricultural Village National Historic Site.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties and communities across the County of Warner.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+        }
+      ]
+    },
+    "cardston": {
+      "name": "Cardston",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html",
+          "label": "2% Realty Lethbridge page for Cardston",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 3,724 (2021 Census), up 3.9% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Distance from Lethbridge: about 78 km southwest, roughly an hour's drive.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Nearby: about 25 km to the Montana border, with the mountains of Waterton Lakes National Park to the west. Cardston borders the Kainai Nation (Blood Tribe) reserve to the north.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Schools (Westwind School Division): Cardston Elementary School, Cardston Junior High School and Cardston High School.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Landmarks: the Remington Carriage Museum, with one of North America's largest collections of horse-drawn vehicles; the Cardston Alberta Temple, completed in 1923; and the 1912 Carriage House Theatre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Recreation: golf course, swimming pool, ball parks, arena, trails, and water sports at the nearby St. Mary Reservoir.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Health care: Cardston Health Centre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        },
+        {
+          "fact": "Areas we serve here: Cardston (postal code T0K 0K0) and Cardston County, including Aetna, Beazer, Carway, Del Bonita, Kimball, Leavitt, Mountain View, Spring Coulee, Welling and Woolford, plus Glenwood, Hill Spring and Waterton Park.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+        }
+      ],
+      "market_data_note": "The page reports Cardston within LDAR's Census Division 3 regional figures (see market_stats), not as Cardston-only numbers."
+    },
+    "glenwood_hill_spring": {
+      "name": "Glenwood and Hill Spring",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html",
+          "label": "2% Realty Lethbridge page for Glenwood and Hill Spring",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Glenwood: Population: 272 (2021 Census), in about 120 homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Glenwood: School: Spring Glen Elementary School (Kindergarten to Grade 5, Westwind School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Glenwood: Community: a village office, library, community hall, splash park and riding arena.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Glenwood: History: surveyed on the Latter-day Saint \"Plat of Zion\" grid with one-acre lots. Glenwood's original postal code was changed because mail kept getting sent to Tokyo.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Hill Spring: Population: 168 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Hill Spring: Location: about 32 km west of Cardston and 43 km southeast of Pincher Creek.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Hill Spring: School: Spring Glen Junior High School (Grades 6-9, Westwind School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Hill Spring: Outdoors: Waterton Reservoir Provincial Recreation Area, off Highway 505, offers camping, boating and fishing nearby.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        },
+        {
+          "fact": "Areas we serve here: Glenwood (T0K 2R0), Hill Spring (T0K 1E0) and nearby Cardston County acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+        }
+      ]
+    },
+    "waterton": {
+      "name": "Waterton Park",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html",
+          "label": "2% Realty Lethbridge page for Waterton Park",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 158 year-round residents in 2021 (Improvement District No. 4 Waterton), yet 209 private dwellings. Most homes are seasonal cabins and cottages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+        },
+        {
+          "fact": "Location: about 54 km west of Cardston and 55 km south of Pincher Creek, roughly 130 km from Lethbridge by road.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+        },
+        {
+          "fact": "The park: established in 1895 as Canada's fourth national park. It borders Glacier National Park in Montana.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+        },
+        {
+          "fact": "Property types: mostly cabins and single-family homes, plus a small number of condominiums.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+        },
+        {
+          "fact": "Areas we serve here: Waterton Park (postal code T0K 2M0).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+        }
+      ]
+    },
+    "cardston_county": {
+      "name": "Cardston County",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html",
+          "label": "2% Realty Lethbridge page for Cardston County",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 4,856 (2021 Census), up from 4,481 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+        },
+        {
+          "fact": "Homes: about 98% of occupied homes were single-detached houses, mostly on farms, acreages and hamlet lots.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+        },
+        {
+          "fact": "Young families: the 2021 median age was 36.4, younger than most rural areas in the region.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+        },
+        {
+          "fact": "Schools: Westwind School Division runs community schools in Mountain View, Del Bonita, Spring Coulee and Welling, plus schools in Cardston, Magrath, Glenwood and Hill Spring.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+        },
+        {
+          "fact": "Border crossings: Carway and Del Bonita connect the county to Montana.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties and small communities across Cardston County.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+        }
+      ],
+      "market_data_note": "The page reports Cardston County within LDAR's Census Division 3 regional figures (see market_stats), not as Cardston County-only numbers."
+    },
+    "pincher_creek": {
+      "name": "Pincher Creek",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html",
+          "label": "2% Realty Lethbridge page for Pincher Creek",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 3,622 (2021 Census), close to its 2016 count of 3,642.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        },
+        {
+          "fact": "Distance from Lethbridge: about 100 km west, roughly 80 minutes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        },
+        {
+          "fact": "Outdoors: about 57 km to Waterton Lakes National Park, 49 km to Castle Mountain Resort and 20 km to Beauvais Lake Provincial Park. The area is known for strong chinook winds and its wind farms.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        },
+        {
+          "fact": "Schools: Canyon School (early learning to Grade 6) and Matthew Halton High School (Livingstone Range School Division), and St. Michael's School (Holy Spirit Catholic Schools, early learning to Grade 12, with French Immersion). Livingstone School in nearby Lundbreck also serves the area.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        },
+        {
+          "fact": "Heritage: the Kootenai Brown Pioneer Village, open year-round, with more than 30 historic buildings.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        },
+        {
+          "fact": "Health care: Pincher Creek Health Centre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        },
+        {
+          "fact": "Areas we serve here: Pincher Creek (postal code T0K 1W0) and the MD of Pincher Creek, including Cowley, Lundbreck, Beaver Mines, Lowland Heights, Pincher Station and Twin Butte.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+        }
+      ],
+      "market_data_note": "The page reports Pincher Creek within LDAR's Census Division 3 regional figures (see market_stats), not as Pincher Creek-only numbers."
+    },
+    "crowsnest_pass": {
+      "name": "Crowsnest Pass",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html",
+          "label": "2% Realty Lethbridge page for Crowsnest Pass",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 5,695 (2021 Census), up 1.9% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "Distance from Lethbridge: about 140 km west on Highway 3, a little under two hours.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "Communities: Coleman, Blairmore, Bellevue, Frank, Hillcrest and smaller localities.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "Schools (Livingstone Range School Division): Horace Allen School in Coleman (early learning to Grade 3), Isabelle Sellon School in Blairmore, and Crowsnest Consolidated High School in Coleman (Grades 7-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "Outdoors: Pass Powderkeg ski hill, groomed cross-country trails, hiking, fishing and mountain biking, parts of Castle Provincial Park, and about 70 km to both Fernie Alpine Resort and Castle Mountain Resort.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "History: the Frank Slide Interpretive Centre, the Bellevue Underground Mine tour and the Crowsnest Museum in Coleman.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "Health care: Crowsnest Pass Health Centre in Blairmore.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        },
+        {
+          "fact": "Areas we serve here: Blairmore, Coleman, Bellevue, Frank, Hillcrest Mines and the smaller localities across the Municipality of Crowsnest Pass.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+        }
+      ]
+    },
+    "md_of_pincher_creek": {
+      "name": "MD of Pincher Creek",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html",
+          "label": "2% Realty Lethbridge page for MD of Pincher Creek",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 3,240 in the 2021 Census, up about 9% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+        },
+        {
+          "fact": "A recreational market: the MD had 1,801 private dwellings but only 1,288 were lived in year-round in 2021. Many are cabins and second homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+        },
+        {
+          "fact": "Lundbreck: a hamlet of 289 on Highway 3 with Livingstone School (Kindergarten to Grade 12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+        },
+        {
+          "fact": "Cowley: a village of 216 on Highway 3, which stood in for a Wyoming town in the film.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties across the MD of Pincher Creek, including the hamlets and acreages around the Town of Pincher Creek.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+        }
+      ],
+      "market_data_note": "The page reports MD of Pincher Creek within LDAR's Census Division 3 regional figures (see market_stats), not as MD of Pincher Creek-only numbers."
+    },
+    "fort_macleod": {
+      "name": "Fort Macleod",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html",
+          "label": "2% Realty Lethbridge page for Fort Macleod",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 3,297 (2021 Census), up from 2,967 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        },
+        {
+          "fact": "Distance from Lethbridge: about 49 km west on Highway 3, roughly a 40-minute drive.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        },
+        {
+          "fact": "Location: on the Oldman River at the junction of Highways 2 and 3, a direct route north to Calgary and west to the Crowsnest Pass.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        },
+        {
+          "fact": "Schools (Livingstone Range School Division): W.A. Day Elementary School and F.P. Walshe School (Grades 6-12). The division office is also in town.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        },
+        {
+          "fact": "Heritage and things to do: the historic sandstone and brick main street, the Fort Museum of the North West Mounted Police, the Empress Theatre, and Head-Smashed-In Buffalo Jump World Heritage Site nearby.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        },
+        {
+          "fact": "Health care: Fort Macleod Health Centre.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        },
+        {
+          "fact": "Areas we serve here: Fort Macleod (postal code T0L 0Z0) and the MD of Willow Creek, including Granum, Orton, Woodhouse, Parkland and Moon River Estates.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+        }
+      ],
+      "market_data_note": "The page reports Fort Macleod within LDAR's Census Division 3 regional figures (see market_stats), not as Fort Macleod-only numbers."
+    },
+    "granum": {
+      "name": "Granum",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html",
+          "label": "2% Realty Lethbridge page for Granum",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 557 in the 2021 Census, up about 37% from 406 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+        },
+        {
+          "fact": "Status: a hamlet in the MD of Willow Creek since February 2020. Before that it was a town, once the smallest in Alberta.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+        },
+        {
+          "fact": "Location: Highway 2 at Highway 519, about 61 km from Lethbridge by road, with Fort Macleod a few minutes south and Claresholm to the north.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+        },
+        {
+          "fact": "School: Granum School (Kindergarten to Grade 9, Livingstone Range School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+        },
+        {
+          "fact": "History: founded as the Village of Leavings in 1904, named for the spot on Willow Creek where freighters stopped for water, and renamed Granum in 1908.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+        },
+        {
+          "fact": "Areas we serve here: Granum (postal code T0L 1A0) and nearby MD of Willow Creek acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+        }
+      ]
+    },
+    "claresholm": {
+      "name": "Claresholm",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html",
+          "label": "2% Realty Lethbridge page for Claresholm",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 3,804 (2021 Census), steady from 3,790 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+        },
+        {
+          "fact": "Distance: about 80 km (roughly an hour) northwest of Lethbridge, and about 125 km south of Calgary on Highway 2.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+        },
+        {
+          "fact": "Schools (Livingstone Range School Division): West Meadow Elementary School and Willow Creek Composite High School.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+        },
+        {
+          "fact": "Health care: Claresholm General Hospital.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+        },
+        {
+          "fact": "History: a former RCAF pilot-training station during the Second World War, now partly the Claresholm Industrial Airport, and once home to Louise McKinney of the \"Famous Five\".",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+        },
+        {
+          "fact": "Areas we serve here: Claresholm (postal code T0L 0T0) and the MD of Willow Creek, plus nearby Granum, Stavely and Nanton.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+        }
+      ]
+    },
+    "stavely": {
+      "name": "Stavely",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html",
+          "label": "2% Realty Lethbridge page for Stavely",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 544 (2021 Census), steady since 2016, in 287 homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+        },
+        {
+          "fact": "Distance: about 97 km from Lethbridge by road, about 110 km south of Calgary, and a short drive north of Claresholm and its hospital.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+        },
+        {
+          "fact": "School: Stavely School (Kindergarten to Grade 6, Livingstone Range School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+        },
+        {
+          "fact": "Recreation: a 9-hole golf course, an arena and a campground in town. Pine Coulee Reservoir is about 5 km west, and Willow Creek Provincial Park is about 16 km west.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+        },
+        {
+          "fact": "History: named for Alexander Staveley Hill of the Oxley Ranching Company, one of the early big ranches in the area.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+        },
+        {
+          "fact": "Areas we serve here: Stavely (postal code T0L 1Z0) and nearby MD of Willow Creek acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+        }
+      ]
+    },
+    "nanton": {
+      "name": "Nanton",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html",
+          "label": "2% Realty Lethbridge page for Nanton",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 2,167 (2021 Census), almost unchanged from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+        },
+        {
+          "fact": "Location: junction of Highway 2 and Highway 533, about 120 km northwest of Lethbridge by road.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+        },
+        {
+          "fact": "Schools (Livingstone Range School Division): A.B. Daley Community School (K-6) and J.T. Foster High School (7-12). The division's Nanton new and modernized schools project is scheduled for completion in summer 2027.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+        },
+        {
+          "fact": "Health care: Nanton Community Health Centre, with family medicine, lab and physiotherapy services.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+        },
+        {
+          "fact": "Known for: the Bomber Command Museum of Canada and its Lancaster bomber, the restored grain elevators of the Canadian Grain Elevator Discovery Centre, and the rodeos at the Nanton Agricultural Society grounds.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+        },
+        {
+          "fact": "Areas we serve here: Nanton (postal code T0L 1R0) and nearby acreages in the MD of Willow Creek and Foothills County.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+        }
+      ]
+    },
+    "md_of_willow_creek": {
+      "name": "MD of Willow Creek",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html",
+          "label": "2% Realty Lethbridge page for MD of Willow Creek",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 6,081 (2021 Census), up from 5,575 in 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+        },
+        {
+          "fact": "Homes: about 94% of occupied homes were single-detached, on ranches, farms, acreages and in the hamlets.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+        },
+        {
+          "fact": "Municipal office: next to the Claresholm Industrial Airport, west of Claresholm.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+        },
+        {
+          "fact": "Outdoors: Willow Creek Provincial Park and Pine Coulee Reservoir west of Stavely, and the Porcupine Hills along the western edge.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+        },
+        {
+          "fact": "Access: Highway 2 links the MD to Calgary in the north and to Fort Macleod and Lethbridge in the south.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties and hamlets across the MD of Willow Creek.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+        }
+      ]
+    },
+    "vulcan": {
+      "name": "Vulcan",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html",
+          "label": "2% Realty Lethbridge page for Vulcan",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 1,769 (2021 Census).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+        },
+        {
+          "fact": "Distance: about 95 km north of Lethbridge by road, on Highway 23.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+        },
+        {
+          "fact": "Health care: Vulcan Community Health Centre, with a 24-hour emergency department.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+        },
+        {
+          "fact": "Schools (Palliser School Division): Vulcan Prairieview Elementary School (Pre-K to Grade 6) and County Central High School (Grades 7-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+        },
+        {
+          "fact": "Economy: grain farming (wheat, canola, peas and barley), oil and gas, and tourism, including the Vulcan Tourism & Trek Station and the Tinman Triathlon held each June since 1990.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+        },
+        {
+          "fact": "Areas we serve here: Vulcan (postal code T0L 2B0) and nearby Vulcan County acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+        }
+      ]
+    },
+    "vulcan_county": {
+      "name": "Vulcan County",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html",
+          "label": "2% Realty Lethbridge page for Vulcan County",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 4,237 (2021 Census), up about 6% from 2016, plus 1,769 in the Town of Vulcan.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+        },
+        {
+          "fact": "Homes: about 96% of occupied homes were single-detached, mostly farmsteads and acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+        },
+        {
+          "fact": "Champion and Carmangay: villages of 351 and 269 on Highway 23, about 60 to 75 km north of Lethbridge. Champion School runs to Grade 9 and Carmangay School covers Grades 7-12 (Palliser School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+        },
+        {
+          "fact": "Lomond and Milo: small farm-service villages in the east and north of the county, with Lomond Community School (to Grade 12) and Milo Community School (Grades 1-9).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+        },
+        {
+          "fact": "Outdoors: Little Bow Provincial Park on Travers Reservoir, popular for boating and fishing.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+        },
+        {
+          "fact": "Areas we serve here: rural properties and communities across Vulcan County.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+        }
+      ]
+    },
+    "high_river": {
+      "name": "High River",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html",
+          "label": "2% Realty Lethbridge page for High River",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 14,324 (2021 Census), up 5.4% from 2016.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        },
+        {
+          "fact": "Distance: about 68 km south of Calgary and about 150 km (roughly two hours) northwest of Lethbridge.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        },
+        {
+          "fact": "Public schools (Foothills School Division): Ecole Joe Clark School and Spitzee Elementary School (K-5), Ecole Senator Riley Middle School (Grades 6-8) and Ecole Secondaire Highwood High School (Grades 9-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        },
+        {
+          "fact": "Catholic schools (Christ the Redeemer): Holy Spirit Academy (K-6) and Notre Dame Collegiate (Grades 7-12).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        },
+        {
+          "fact": "Things to do: the Museum of the Highwood and the downtown heritage murals.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        },
+        {
+          "fact": "Health care: High River General Hospital.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        },
+        {
+          "fact": "Areas we serve here: High River (postal code area T1V) and the surrounding Foothills County acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+        }
+      ]
+    },
+    "longview": {
+      "name": "Longview",
+      "kind": "town",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html",
+          "label": "2% Realty Lethbridge page for Longview",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "Population: 297 (2021 Census), in about 150 homes.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+        },
+        {
+          "fact": "Location: Highway 22 at Highway 541, about 32 km west of High River and about 180 km from Lethbridge by road.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+        },
+        {
+          "fact": "School: Longview School (Kindergarten to Grade 6, Foothills School Division).",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+        },
+        {
+          "fact": "Nearby: the Bar U Ranch National Historic Site about 13 km south. Highway 541 heads west toward Kananaskis Country and Highwood Pass, which is closed each winter.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+        },
+        {
+          "fact": "History: the village boomed as \"Little New York\" when the Turner Valley oilfield revived in the 1930s. The late country singer Ian Tyson called the area home.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+        },
+        {
+          "fact": "Areas we serve here: Longview (postal code T0L 1H0) and nearby Foothills County acreages.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+        }
+      ]
+    },
+    "foothills_county": {
+      "name": "Southern Foothills County",
+      "kind": "county",
+      "has_dedicated_page": true,
+      "urls": [
+        "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+      ],
+      "sources": [
+        {
+          "url": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html",
+          "label": "2% Realty Lethbridge page for Southern Foothills County",
+          "fetched": "2026-12-19",
+          "http_status": 200
+        }
+      ],
+      "community_data_source": "Statistics Canada, 2021 Census of Population (as cited on the page)",
+      "facts": [
+        {
+          "fact": "County population: 23,199 (2021 Census, whole county). About 90% of households owned their home.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+        },
+        {
+          "fact": "Cayley: a hamlet of 414 just west of Highway 2, about 13 km south of High River. It was an incorporated village until 1996.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+        },
+        {
+          "fact": "Ranching heritage: the Bar U Ranch National Historic Site on Highway 22 south of Longview preserves the area's ranching history.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+        },
+        {
+          "fact": "Wetlands and wildlife: Frank Lake, east of High River, is a well-known spot for birdwatching.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+        },
+        {
+          "fact": "Access: Highway 2 to Calgary and Lethbridge, Highway 22 along the foothills, and Highway 23 east toward Vulcan.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+        },
+        {
+          "fact": "Areas we serve here: acreages, farms and ranch properties in southern Foothills County.",
+          "source": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+        }
+      ]
+    }
+  },
+  "seller_faq": [
+    {
+      "q": "Will buyer agents avoid my listing?",
+      "a": "Your home goes on the MLS System and REALTOR.ca, where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. If your home is priced right and shows well, it competes for those buyers like any other listing. Buyer-agent compensation is set out in your listing agreement. You decide it with your REALTOR before you list.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "category": "full_service_and_myths"
+    },
+    {
+      "q": "Is 2% Realty still open in Lethbridge?",
+      "a": "Yes. 2% Realty is open and listing homes across southern Alberta from its office at 469 40 St S, Lethbridge. Call or text 403-360-2842 anytime.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "category": "full_service_and_myths"
+    },
+    {
+      "q": "Is 2% Realty legit?",
+      "a": "Yes. 2% Realty is a full-service brokerage that lists homes on the MLS System and REALTOR.ca. The Lethbridge office's records show more than 700 closed home sales for its buyer and seller clients since 2019. 2% Realty was founded in Edmonton, Alberta, in 2007 and has 20+ offices across Canada.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "category": "full_service_and_myths"
+    },
+    {
+      "q": "Is it really full service for 2%?",
+      "a": "Yes. A local 2% Realty REALTOR gives you a free home evaluation and pricing plan, professional photography, an iGUIDE 3D virtual tour and floor plan, drone aerial photos when needed, a listing on the MLS System and REALTOR.ca, online marketing, showings, offer negotiation and help through closing. A lower commission does not mean a reduced service.",
+      "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+      "category": "full_service_and_myths"
+    },
+    {
+      "q": "Are there hidden or up-front fees?",
+      "a": "No up-front fees. You don't pay anything to get your home on the market. The 2% total commission is paid when your home sells, and the amount is written into your listing agreement before you list. Other selling costs, such as your own lawyer's fees, are separate from the commission. Free to list. No up-front fees.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "category": "commission_and_fees"
+    },
+    {
+      "q": "How much does 2% Realty charge?",
+      "a": "Our fee is 2% of the selling price of your home. That's all. No additional fees or charges. The 2% total commission includes the buyer brokerage's share. Commissions are always negotiable.",
+      "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+      "category": "commission_and_fees"
+    },
+    {
+      "q": "Does a lower commission mean a lower sale price?",
+      "a": "No. Your sale price depends on your home, the market and how well the deal is negotiated, not on the commission rate. With 2% Realty your home is listed on the MLS System and REALTOR.ca, where buyers and cooperating brokerages can find it, and a local REALTOR handles your offers and negotiation.",
+      "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+      "category": "full_service_and_myths"
+    },
+    {
+      "q": "Will you guarantee my price or how fast my home sells?",
+      "a": "No. Nobody controls what buyers will pay or when they will make an offer. We give you a realistic price range based on recent comparable sales and current competition, and a written plan for getting your home sold.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "category": "pricing_and_evaluation"
+    },
+    {
+      "q": "How is my list price decided?",
+      "a": "The list price is your decision. Your 2% Realty REALTOR prepares a free home evaluation and pricing plan based on recent comparable sales and the homes you'd compete with, explains how the range was worked out, and talks through the options with you.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "category": "pricing_and_evaluation"
+    },
+    {
+      "q": "What does it cost to sell a house in Alberta?",
+      "a": "The main costs are the real estate commission, your lawyer's fees, paying out your mortgage and moving costs, plus any repairs you choose to make, and typically a Real Property Report with municipal compliance. Alberta has no land transfer tax. With 2% Realty, the commission is a 2% total commission when your home sells. Free to list. No up-front fees.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+      "category": "selling_costs"
+    },
+    {
+      "q": "Is there a standard commission rate in Alberta?",
+      "a": "There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign. Commissions are always negotiable.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+      "category": "commission_and_fees"
+    },
+    {
+      "q": "Is there a land transfer tax in Alberta?",
+      "a": "No. Alberta has no land transfer tax. Land Titles charges registration fees instead, such as $50 plus $5 for each $5,000 of value to register a transfer of land. Under the standard purchase contract, the buyer pays to register the transfer.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+      "category": "selling_costs"
+    },
+    {
+      "q": "How much are lawyer fees for selling a house in Lethbridge?",
+      "a": "Published fees from Lethbridge real estate law firms range from about $950 to $1,399 for a residential sale, depending on the firm and on what the fee includes. Ask two or three local lawyers for a written quote.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+      "category": "selling_costs"
+    },
+    {
+      "q": "How do I get a free home evaluation?",
+      "a": "Request a free, no-obligation home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842. A local 2% Realty REALTOR gives you a realistic price range and a pricing plan.",
+      "source": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+      "category": "pricing_and_evaluation"
+    },
+    {
+      "category": "selling_checklist",
+      "q": "Do I need a Real Property Report (RPR) and municipal compliance letter to sell in Lethbridge?",
+      "a": "Almost always. RECA notes that real estate transactions almost always require a current Real Property Report (RPR), and under the standard Alberta Residential Purchase Contract the seller provides an RPR showing current improvements with evidence of municipal compliance. In Lethbridge, an Alberta Land Surveyor prepares the RPR and you apply through the City's eApply system for a Compliance Letter: $150 regular (about 3 business days), $200 rush (1 business day), or $75 updated if the previous letter is less than 12 months old. Order both before you list and confirm with your lawyer.",
+      "source": "https://lethbridge.2percentrealty.ca/real-property-report-lethbridge.html"
+    },
+    {
+      "category": "selling_checklist",
+      "q": "What paperwork and condo documents should I gather before listing in Alberta?",
+      "a": "Before listing, gather: your current Real Property Report with municipal compliance, your latest City of Lethbridge property tax and assessment notice, a year of utility bills (gas, power, water), permits, receipts and warranties for updates (roof, furnace, windows), radon test results if you have them, and condo documents if you own a condo or townhouse in a condominium. Condo fees are adjusted on closing and legal fees are often higher for condos, so ask your lawyer early.",
+      "source": "https://lethbridge.2percentrealty.ca/get-your-home-ready-to-sell-lethbridge.html"
+    },
+    {
+      "category": "selling_checklist",
+      "q": "What RECA disclosures and listing agreement terms should I review before listing?",
+      "a": "RECA explains sellers' obligations around material latent defects: if you know of an issue such as a past leak, roof, or foundation problem, discuss disclosure with your REALTOR and lawyer before listing rather than guessing. Before signing any listing agreement, get in writing the total commission, buyer-agent compensation, any up-front or extra fees, the exact services included, and an estimate of your net proceeds. With 2% Realty, it is Free to list. No up-front fees. *All Commissions Are Negotiable.",
+      "source": "https://lethbridge.2percentrealty.ca/get-your-home-ready-to-sell-lethbridge.html"
+    },
+    {
+      "category": "timeline",
+      "q": "What is the typical pre-listing timeline for getting a Lethbridge home ready, staged, and photographed?",
+      "a": "Plan on four to eight weeks for most homes. 6-8 weeks before listing: talk to a local 2% Realty REALTOR about price and timing, locate your RPR to check if any deck, fence, garage, or shed was added, and start decluttering. 4-6 weeks before: book a land surveyor if your RPR needs updating, request a City compliance letter, handle small repairs and neutral touch-up paint, and gather tax, utility, warranty, and condo paperwork. 1-2 weeks before: deep clean, edit furniture so rooms look open, and tidy the yard or clear snow and ice. Photo and listing week: lights on, blinds open, counters clear, personal photos put away, and vehicles off the driveway.",
+      "source": "https://lethbridge.2percentrealty.ca/get-your-home-ready-to-sell-lethbridge.html"
+    },
+    {
+      "category": "timeline",
+      "q": "What happens from accepting an offer through closing and possession day in Alberta?",
+      "a": "After you accept an offer, your local 2% Realty REALTOR guides you through conditions and works with you and your real estate lawyer through closing to possession day. Your Alberta real estate lawyer reviews the contract, pays out your mortgage from the sale proceeds and registers the $25 Land Titles discharge, transfers title, prepares the statement of adjustments for property taxes, utilities, and condo fees on possession day, and releases your net proceeds.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-what-happens-when-you-list-lethbridge.html"
+    },
+    {
+      "category": "full_service_and_myths",
+      "q": "Will my home get full MLS System and REALTOR.ca exposure with 2% Realty?",
+      "a": "Yes. 2% Realty provides 100% REALTOR.ca exposure: your home is listed on the MLS System and REALTOR.ca, where buyers and cooperating brokerages search, plus online and social media marketing to reach local buyers.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-what-happens-when-you-list-lethbridge.html"
+    },
+    {
+      "category": "full_service_and_myths",
+      "q": "Are professional photography, iGUIDE 3D virtual tours, and online marketing included?",
+      "a": "Yes. For a 2% total commission paid when your home sells, your local 2% Realty REALTOR includes a free home evaluation and pricing plan, professional photography, an iGUIDE 3D virtual tour and floor plan, drone aerial photos when needed, MLS System and REALTOR.ca listing, online marketing, showings, offer negotiation, and guidance through closing. Free to list. No up-front fees.",
+      "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html"
+    },
+    {
+      "category": "full_service_and_myths",
+      "q": "How do buyer-agent showings and buyer-agent compensation work on a 2% Realty listing?",
+      "a": "Your home goes on the MLS System and REALTOR.ca where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. Your local 2% Realty REALTOR arranges showings and passes on buyer feedback, and buyer-agent compensation is set out in your listing agreement before you list (included within the 2% total commission). *All Commissions Are Negotiable.",
+      "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html"
+    }
+  ],
+  "commission_spec": {
+    "two_percent_realty": {
+      "rate": "2% of the selling price",
+      "formula": "commission_2pct = sale_price * 0.02",
+      "scope": "2% total commission, including the buyer brokerage's share; full service",
+      "when_paid": "when the home sells, as set out in the listing agreement",
+      "up_front_fees": "none (Free to list. No up-front fees.)",
+      "minimum_commission": null,
+      "minimum_commission_note": "The live /what-2-percent-commission-includes.html (fetched 2026-12-19) states no minimum commission. Its wording is: 'Our fee is 2% of the selling price of your home. That's all. No additional fees or charges.' No minimum caveat should be added or implied by the MCP.",
+      "sources": [
+        "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+        "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+      ]
+    },
+    "traditional_comparison": {
+      "label": "Example: 7/3 Commission (a common traditional structure)",
+      "formula_at_or_below_100k": "traditional = sale_price * 0.07",
+      "formula_above_100k": "traditional = 100000 * 0.07 + (sale_price - 100000) * 0.03",
+      "difference": "difference = traditional - commission_2pct",
+      "caveat": "Example only, not what any brokerage charges. There is no standard commission rate in Alberta, and structures vary by brokerage and by agreement.",
+      "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html"
+    },
+    "published_examples": [
+      {
+        "sale_price": 400000,
+        "traditional_7_3": 16000,
+        "traditional_workings": "7% x $100,000 = $7,000, plus 3% x $300,000 = $9,000",
+        "two_percent": 8000,
+        "difference": 8000,
+        "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html"
+      },
+      {
+        "sale_price": 425000,
+        "two_percent": 8500,
+        "workings": "$425,000 x 2% = $8,500",
+        "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html"
+      }
+    ],
+    "required_disclaimer_under_savings": "*All Commissions Are Negotiable",
+    "example_disclaimer": "Examples are illustrations only, not a quote.",
+    "input_rules": [
+      "sale_price must be a positive number",
+      "reject zero, negative or non-numeric input"
+    ],
+    "test_vectors": [
+      {
+        "sale_price": 400000,
+        "commission_2pct": 8000,
+        "traditional": 16000,
+        "difference": 8000
+      },
+      {
+        "sale_price": 425000,
+        "commission_2pct": 8500,
+        "traditional": 16750,
+        "difference": 8250,
+        "note": "traditional figure computed from the published formula, not quoted on the site"
+      },
+      {
+        "sale_price": 100000,
+        "commission_2pct": 2000,
+        "traditional": 7000,
+        "difference": 5000,
+        "note": "computed from the published formula"
+      }
+    ]
+  },
+  "seller_faq_sources": [
+    {
+      "url": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
+      "label": "Selling with 2% Realty FAQ",
+      "fetched": "2026-12-19",
+      "http_status": 200
+    },
+    {
+      "url": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+      "label": "What a 2% total commission includes",
+      "fetched": "2026-12-19",
+      "http_status": 200
+    },
+    {
+      "url": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+      "label": "How Much Does It Cost to Sell a House in Alberta?",
+      "fetched": "2026-12-19",
+      "http_status": 200
+    },
+    {
+      "url": "https://lethbridge.2percentrealty.ca/real-property-report-lethbridge.html",
+      "label": "Real Property Report & Compliance Letter, Lethbridge",
+      "fetched": "2026-12-19",
+      "http_status": 200
+    },
+    {
+      "url": "https://lethbridge.2percentrealty.ca/get-your-home-ready-to-sell-lethbridge.html",
+      "label": "Get Your Lethbridge Home Ready to Sell: Checklist",
+      "fetched": "2026-12-19",
+      "http_status": 200
+    },
+    {
+      "url": "https://lethbridge.2percentrealty.ca/blog-what-happens-when-you-list-lethbridge.html",
+      "label": "What Happens When You List With 2% Realty",
+      "fetched": "2026-12-19",
+      "http_status": 200
+    }
+  ],
+  "service_area": {
+    "hub_page": "https://lethbridge.2percentrealty.ca/sell-your-home-southern-alberta.html",
+    "hub_statement": "2% Realty is a full-service real estate brokerage based at 469 40 St S in Lethbridge. Our REALTORS sell homes, acreages and farms across southern Alberta, from the BC border east to Grassy Lake and from High River south to the US border.",
+    "communities_with_dedicated_pages": [
+      "lethbridge",
+      "coaldale",
+      "coalhurst",
+      "taber",
+      "raymond",
+      "picture_butte",
+      "nobleford",
+      "lethbridge_county",
+      "barnwell",
+      "vauxhall",
+      "grassy_lake",
+      "md_of_taber",
+      "stirling",
+      "magrath",
+      "milk_river",
+      "warner_coutts",
+      "county_of_warner",
+      "cardston",
+      "glenwood_hill_spring",
+      "waterton",
+      "cardston_county",
+      "pincher_creek",
+      "crowsnest_pass",
+      "md_of_pincher_creek",
+      "fort_macleod",
+      "granum",
+      "claresholm",
+      "stavely",
+      "nanton",
+      "md_of_willow_creek",
+      "vulcan",
+      "vulcan_county",
+      "high_river",
+      "longview",
+      "foothills_county"
+    ],
+    "smaller_places_named_on_hub_or_town_pages": [
+      "Barons",
+      "Diamond City",
+      "Monarch",
+      "Shaughnessy",
+      "Iron Springs",
+      "Chin",
+      "Kipp",
+      "Turin",
+      "Enchant",
+      "Hays",
+      "Purple Springs",
+      "Johnson's Addition",
+      "New Dayton",
+      "Wrentham",
+      "Aetna",
+      "Beazer",
+      "Carway",
+      "Del Bonita",
+      "Kimball",
+      "Leavitt",
+      "Mountain View",
+      "Spring Coulee",
+      "Welling",
+      "Woolford",
+      "Blairmore",
+      "Coleman",
+      "Bellevue",
+      "Frank",
+      "Hillcrest Mines",
+      "Cowley",
+      "Lundbreck",
+      "Beaver Mines",
+      "Lowland Heights",
+      "Pincher Station",
+      "Twin Butte",
+      "Orton",
+      "Woodhouse",
+      "Parkland",
+      "Moon River Estates",
+      "Champion",
+      "Carmangay",
+      "Lomond",
+      "Milo",
+      "Cayley",
+      "Blackie"
+    ],
+    "expanded": "2026-12-19: 35 verified live-page southern Alberta communities stopping east at Grassy Lake."
+  },
+  "seller_closing_costs": {
+    "source_url": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+    "rpr_source_url": "https://lethbridge.2percentrealty.ca/real-property-report-lethbridge.html",
+    "legal_fees_low": 950,
+    "legal_fees_high": 1399,
+    "legal_fees_note": "Published fees from Lethbridge real estate law firms range from about $950 to $1,399 for a residential sale, depending on the firm and whether disbursements are included. Fees are higher for condos, extra payouts, or unusual files; ask two or three local real estate lawyers for a written quote.",
+    "rpr_compliance_regular": 150,
+    "rpr_compliance_rush": 200,
+    "rpr_compliance_updated": 75,
+    "rpr_compliance_note": "City of Lethbridge residential compliance letter is $150 regular (about 3 business days), $200 rush (1 business day), or $75 updated (prior letter must be less than 12 months old). Surveyor fee for a new or updated Real Property Report varies by property size and complexity and is not included in the base subtotal.",
+    "land_titles_mortgage_discharge": 25,
+    "mortgage_payout_note": "Alberta Land Titles charges $25 to register a mortgage discharge. Your lender may add its own payout or administration fees, and paying off a closed mortgage before term end may carry a prepayment penalty (usually the higher of three months' interest or the interest rate differential). Ask your lender for a written payout statement early.",
+    "land_transfer_tax": 0,
+    "land_transfer_tax_note": "Alberta has no land transfer tax. Land Titles transfer registration fees ($50 plus $5 per $5,000 of value) are usually paid by the buyer under the standard Alberta Residential Purchase Contract.",
+    "variable_costs_excluded": [
+      "New or updated Real Property Report (RPR) survey fee from an Alberta Land Surveyor (if required)",
+      "Title insurance (if used by agreement)",
+      "Lender payout/administration fees or closed-mortgage prepayment penalty",
+      "Condo documents (if selling a condominium)",
+      "Closing adjustments on possession day (property taxes, utilities, condo fees)",
+      "Moving, cleaning, repairs, painting, and staging"
+    ]
+  },
+  "lethbridge_neighbourhoods": {
+    "hub_url": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html",
+    "census_source": "City of Lethbridge 2023 Census Report",
+    "city_total_population_2023": 106550,
+    "city_change_since_2019": "+4.99%",
+    "geographic_dividers": "The Oldman River separates West Lethbridge from the rest of the city. Crowsnest Trail (Highway 3) and the rail line separate North and South Lethbridge.",
+    "pricing_note": "LDAR publishes Lethbridge prices city-wide by home type, not by West, South, or North, so price your home from recent sales of similar homes near you.",
+    "areas": {
+      "west_lethbridge": {
+        "area": "west_lethbridge",
+        "name": "West Lethbridge",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-west-lethbridge.html",
+        "hub_url": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html",
+        "population_2023": 43793,
+        "change_since_2019": "+7.08%",
+        "known_for": "University of Lethbridge, newest subdivisions, the city's youngest and fastest-growing area",
+        "overview": "West Lethbridge sits across the Oldman River from downtown. Its first housing development was finished in 1974 (growing from 68 residents in 1971 to 43,793 in 2023), so nearly all west-side housing has been built since the early 1970s. Whoop-Up Drive, the city's busiest roadway, links it to downtown.",
+        "nearby": [
+          "University of Lethbridge",
+          "Cavendish Farms Centre (formerly ATB Centre)",
+          "Cor Van Raay YMCA recreation complex"
+        ],
+        "growth_highlights_2019_to_2023": [
+          "Garry Station: +1,002 residents (largest neighbourhood gain in Lethbridge)",
+          "Copperwood: +897 residents",
+          "The Crossings: +347 residents",
+          "Riverstone: +303 residents",
+          "Country Meadows: +286 residents"
+        ],
+        "neighbourhoods": [
+          "Copperwood",
+          "Country Meadows",
+          "Garry Station",
+          "Heritage Heights",
+          "Indian Battle Heights",
+          "Mountain Heights",
+          "Paradise Canyon",
+          "Ridgewood Heights",
+          "Riverstone",
+          "Sunridge",
+          "The Canyons",
+          "The Crossings",
+          "Varsity Village",
+          "West Highlands"
+        ],
+        "seller_note": "Five of Lethbridge's eight biggest 2019-2023 neighbourhood gains were on the west side. Price against recent comparable sales of similar homes nearby."
+      },
+      "south_lethbridge": {
+        "area": "south_lethbridge",
+        "name": "South Lethbridge",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-south-lethbridge.html",
+        "hub_url": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html",
+        "population_2023": 33309,
+        "change_since_2019": "+2.77%",
+        "known_for": "Downtown, most retail and hospitality, Lethbridge Polytechnic, Henderson Lake",
+        "overview": "South Lethbridge sits south of Crowsnest Trail and east of the Oldman River. It is the commercial heart of the city and holds some of Lethbridge's oldest neighbourhoods, such as London Road (surveyed 1885-1886, first houses around 1890), alongside newer areas such as Southbrook.",
+        "nearby": [
+          "Downtown Lethbridge",
+          "Galt Gardens",
+          "Nikka Yuko Japanese Garden",
+          "Henderson Lake",
+          "Lethbridge Polytechnic"
+        ],
+        "growth_highlights_2019_to_2023": [
+          "Southbrook: +897 residents"
+        ],
+        "neighbourhoods": [
+          "Agnes Davidson",
+          "Arbour Ridge",
+          "Chinook Heights",
+          "Discovery",
+          "Downtown",
+          "Fairmont Park",
+          "Fleetwood",
+          "Glendale",
+          "Henderson Lake",
+          "Lakeview",
+          "London Road",
+          "Park Royal",
+          "Redwood",
+          "Scenic Heights",
+          "Southbrook",
+          "Southgate",
+          "Southridge",
+          "Tudor Estates",
+          "Upper Eastside",
+          "Victoria Park"
+        ],
+        "alias_note": "Fairmont Park is also listed as Fairmont on City of Lethbridge neighbourhood maps.",
+        "seller_note": "For older South Lethbridge homes, order your Real Property Report and City compliance letter early. Price from recent sales of similar homes near you."
+      },
+      "north_lethbridge": {
+        "area": "north_lethbridge",
+        "name": "North Lethbridge",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-north-lethbridge.html",
+        "hub_url": "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html",
+        "population_2023": 29448,
+        "change_since_2019": "+4.53%",
+        "known_for": "Original coal-mining area, industrial parks, newer north-end subdivisions",
+        "overview": "North Lethbridge sits north of Crowsnest Trail and east of the Oldman River. First settled by workers from local coal mines, it includes former hamlet Hardieville (annexed 1978), Staffordville (separate village until 1913), industrial parks, and newer subdivisions such as Blackwolf and Legacy Ridge.",
+        "nearby": [
+          "Anderson Industrial Park",
+          "Churchill Industrial Park",
+          "Shackleford Industrial Park",
+          "Sherring Industrial Park"
+        ],
+        "growth_highlights_2019_to_2023": [
+          "Blackwolf: +785 residents (+79.5%)",
+          "Legacy Ridge: +367 residents (+12.4%)"
+        ],
+        "neighbourhoods": [
+          "Blackwolf",
+          "Hardieville",
+          "Legacy Ridge",
+          "Majestic Place",
+          "Park Meadows",
+          "Senator Buchanan",
+          "St. Edwards",
+          "Stafford Manor",
+          "Staffordville",
+          "Uplands",
+          "Westminster",
+          "Winston Churchill"
+        ],
+        "alias_note": "Blackwolf is also written Black Wolf on some maps.",
+        "seller_note": "Because North Lethbridge spans homes from very different eras, price against homes of a similar age and type first. If near an industrial area or truck route, check City land use zoning and truck route maps so you can answer buyer questions accurately."
+      }
+    }
+  }
+}

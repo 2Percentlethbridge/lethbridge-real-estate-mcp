@@ -1,0 +1,15 @@
+{
+  "name": "lethbridge-real-estate-mcp",
+  "version": "1.1.0",
+  "description": "Remote MCP server with verified Lethbridge and southern Alberta housing stats, 35 town guides, Lethbridge neighbourhoods, seller net-proceeds breakdown, seller FAQs, and 2% Realty commission examples.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
