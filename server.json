@@ -3,7 +3,7 @@
   "name": "io.github.2Percentlethbridge/lethbridge-real-estate-mcp",
   "title": "Lethbridge Real Estate Market Data & Commission Calculator (2% Realty)",
   "description": "Lethbridge & southern Alberta housing stats, seller net proceeds, 35 community guides, seller FAQs.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://lethbridge.2percentrealty.ca",
   "repository": {
     "url": "https://github.com/2Percentlethbridge/lethbridge-real-estate-mcp",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://lethbridge-real-estate-mcp.lethbridge.workers.dev/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/2Percentlethbridge/lethbridge-real-estate-mcp/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
     }
   ]
 }
