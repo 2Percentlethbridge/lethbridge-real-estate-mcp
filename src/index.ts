@@ -8,7 +8,7 @@ function logRequest(request, path) {
     })
   );
 }
-async function route(request, env) {
+async function route(request, env, ctx) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/";
   if (!(path === "/mcp" && request.method === "POST")) logRequest(request, path);
@@ -20,7 +20,7 @@ async function route(request, env) {
   }
   if (path === "/mcp") {
     if (request.method === "POST") {
-      return handleMcpPost(request, env);
+      return handleMcpPost(request, env, ctx);
     }
     if (request.method === "GET") {
       return handleMcpGet(request);
@@ -101,9 +101,8 @@ var worker = {
     ctx.waitUntil(ExtraTools.deleteExpiredFeedback(env));
   },
   async fetch(request, env, ctx) {
-    void ctx;
     try {
-      return await route(request, env || {});
+      return await route(request, env || {}, ctx);
     } catch (error) {
       console.error(
         JSON.stringify({

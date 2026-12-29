@@ -1,8 +1,8 @@
-/* lethbridge-real-estate-mcp v1.2.0 - self-contained Cloudflare Worker ES module */
+/* lethbridge-real-estate-mcp v1.2.1 - self-contained Cloudflare Worker ES module */
 
 // src/constants.ts
 var SERVER_NAME = "lethbridge-real-estate-mcp";
-var SERVER_VERSION = "1.2.0";
+var SERVER_VERSION = "1.2.1";
 var SERVER_TITLE = "2% Realty Lethbridge Real Estate MCP";
 var PUBLIC_ORIGIN = "https://lethbridge-real-estate-mcp.lethbridge.workers.dev";
 var MCP_ENDPOINT = `${PUBLIC_ORIGIN}/mcp`;
@@ -2481,7 +2481,7 @@ var PROPERTY_TYPE_DATA_KEY = {
 
 // data/office-and-pricing.json
 var officeAndPricing = {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "last_reviewed": "2026-12-28",
   "max_review_age_days": 35,
   "pricing": {
@@ -3094,7 +3094,53 @@ function containsPersonalContact(value) {
     /\b\d{1,6}\s+(?:[a-z0-9]+\s+){0,3}(?:street|st|road|rd|avenue|ave|drive|dr|lane|ln|boulevard|blvd|court|ct|crescent|cres)\b/i.test(value);
 }
 
-async function feedback(a, info, env, request, now) {
+function notifyFeedback(env, ctx, payload) {
+  try {
+    if (!env?.FEEDBACK_WEBHOOK_SECRET || !env?.FEEDBACK_WEBHOOK_URL || !ctx || typeof ctx.waitUntil !== "function") return;
+    const job = (async () => {
+      const controller = new AbortController();
+      let timer;
+      try {
+        const timeout = new Promise((_, reject) => {
+          timer = setTimeout(() => {
+            controller.abort();
+            reject(new Error("timeout"));
+          }, 3000);
+        });
+        const response = await Promise.race([
+          fetch(env.FEEDBACK_WEBHOOK_URL, {
+            method: "POST",
+            headers: {
+              "Authorization": "Bearer " + env.FEEDBACK_WEBHOOK_SECRET,
+              "content-type": "application/json"
+            },
+            body: JSON.stringify({
+              event: "mcp_feedback",
+              issue: payload.issue,
+              topic: payload.topic,
+              text: payload.text,
+              created_at: payload.created_at
+            }),
+            redirect: "manual",
+            signal: controller.signal
+          }),
+          timeout
+        ]);
+        console.log(JSON.stringify({ status: response.status }));
+        if (response.body) response.body.cancel().catch(() => {});
+      } catch {
+        console.log(JSON.stringify({ status: 0 }));
+      } finally {
+        clearTimeout(timer);
+      }
+    })().catch(() => {});
+    ctx.waitUntil(job);
+  } catch {
+    // A notification failure must not affect the stored report.
+  }
+}
+
+async function feedback(a, info, env, request, now, ctx) {
   const report = { issue: a.issue, topic: a.topic, reason: a.reason, tool: a.tool ?? "none", link: a.link ?? "none" };
   let details = "";
   if (a.feedback_text !== undefined) {
@@ -3130,10 +3176,13 @@ async function feedback(a, info, env, request, now) {
     "SELECT ?1, ?2, ?3 WHERE (SELECT COUNT(*) FROM feedback WHERE created_at >= ?4) < 100 RETURNING created_at"
   ).bind(text, report.topic, now.toISOString(), since).all();
   if (!inserted.results || inserted.results.length === 0) fail("Daily feedback limit reached. Nothing was saved. Try again later.");
+  if (inserted.success !== false) {
+    notifyFeedback(env, ctx, { issue: report.issue, topic: report.topic, text, created_at: inserted.results[0].created_at });
+  }
   return result({status:"stored",stored:true,report,summary:"Thanks. 2% Realty received this feedback.\n" + text});
 }
 
-async function callDraftTool(name, args, { info, env = {}, request = null, now = new Date() }) {
+async function callDraftTool(name, args, { info, env = {}, request = null, now = new Date(), ctx = null }) {
   try {
     const tool = defineTools(info).find(t => t.name === name);
     if (!tool) fail("Unknown tool");
@@ -3141,7 +3190,7 @@ async function callDraftTool(name, args, { info, env = {}, request = null, now =
     validate(a, tool.inputSchema);
     if (name === "calculate_alberta_commission_savings") return calculate(a, info, now);
     if (name === "get_2percent_realty_getting_started") return gettingStarted(a, info, now);
-    return await feedback(a, info, env, request, now);
+    return await feedback(a, info, env, request, now, ctx);
   } catch (e) {
     // Never echo database errors or submitted personal information.
     const known = e instanceof Error && !/D1_|SQLITE|SQL/i.test(e.message);
@@ -3751,7 +3800,7 @@ function netProceedsTool(args) {
   });
   return textResult(result.summary, result);
 }
-function callTool(name, rawArgs, env, request) {
+function callTool(name, rawArgs, env, request, ctx) {
   const args = rawArgs === void 0 || rawArgs === null ? {} : rawArgs;
   if (!isRecord(args)) {
     throw new Error("Tool arguments must be an object");
@@ -3761,7 +3810,7 @@ function callTool(name, rawArgs, env, request) {
       return commissionTool(args, env, request);
     case "get_2percent_realty_getting_started":
     case "report_missing_info":
-      return ExtraTools.callDraftTool(name, args, { info: officeAndPricing, env, request });
+      return ExtraTools.callDraftTool(name, args, { info: officeAndPricing, env, request, ctx });
     case "estimate_alberta_seller_net_proceeds":
       return netProceedsTool(args);
     case "get_lethbridge_market_stats":
@@ -4467,7 +4516,7 @@ function initializeResult(params) {
     instructions: `${BROKERAGE_NAME} Lethbridge provides 8 tools for commission calculations, office information, market stats, local guides, seller FAQs and anonymous feedback. Website: ${BROKERAGE_WEBSITE}. Phone: ${BROKERAGE_PHONE}.`
   };
 }
-function handleToolsCall(id, params, env, request) {
+function handleToolsCall(id, params, env, request, ctx) {
   if (!isRecord2(params) || typeof params.name !== "string") {
     return rpcError(id, INVALID_PARAMS, "tools/call requires a tool name");
   }
@@ -4475,7 +4524,7 @@ function handleToolsCall(id, params, env, request) {
     return rpcError(id, INVALID_PARAMS, `Unknown tool: ${params.name}`);
   }
   try {
-    const result = callTool(params.name, params.arguments, env, request);
+    const result = callTool(params.name, params.arguments, env, request, ctx);
     if (result && typeof result.then === "function") {
       return result.then((value) => rpcResult(id, value)).catch(() => rpcError(id, -32603, "Internal error"));
     }
@@ -4509,7 +4558,7 @@ function logMcpCall(message) {
   }
   console.log(JSON.stringify(entry));
 }
-function dispatch(message, env, request) {
+function dispatch(message, env, request, ctx) {
   if (message.jsonrpc !== "2.0" || typeof message.method !== "string") {
     return rpcError(normalizeId(message.id), INVALID_REQUEST, "Invalid JSON-RPC request");
   }
@@ -4528,7 +4577,7 @@ function dispatch(message, env, request) {
     case "tools/list":
       return rpcResult(id, { tools: TOOLS });
     case "tools/call":
-      return handleToolsCall(id, message.params, env, request);
+      return handleToolsCall(id, message.params, env, request, ctx);
     case "resources/list":
       return rpcResult(id, { resources: RESOURCES });
     case "resources/read":
@@ -4545,7 +4594,7 @@ function sessionHeaders(protocolVersion) {
     "MCP-Protocol-Version": protocolVersion
   };
 }
-async function handleMcpPost(request, env) {
+async function handleMcpPost(request, env, ctx) {
   let parsed;
   try {
     parsed = await request.json();
@@ -4581,7 +4630,7 @@ async function handleMcpPost(request, env) {
       logMcpCall(item);
       result = rpcError(normalizeId(item.id), INVALID_PARAMS, "Send one feedback report per request, up to 2 KB.");
     } else {
-      result = await dispatch(item, env, request);
+      result = await dispatch(item, env, request, ctx);
     }
     if (result === null) {
       continue;
@@ -5023,7 +5072,7 @@ function privacyHtml() {
     <p>This API does not collect, store, or share personal user data. It does not require an account, login, or payment. Requests return published market figures, town guides, seller FAQs, and commission illustrations.</p>
 
     <h2>Optional anonymous feedback</h2>
-    <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The service also logs request methods and tool names without tool inputs.</p>
+    <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The owner is notified when a report is filed, through an automation service that receives the same feedback details. The service also logs request methods and tool names without tool inputs.</p>
 
     <h2>What the API returns</h2>
     <p>The service publishes verified November 2026 Lethbridge and southern Alberta housing figures, community guides, and RECA-compliant seller information. Commission examples are illustrations only, not a quote. No sale price or timing is guaranteed.</p>
@@ -5051,7 +5100,7 @@ function logRequest(request, path) {
     })
   );
 }
-async function route(request, env) {
+async function route(request, env, ctx) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/";
   if (!(path === "/mcp" && request.method === "POST")) logRequest(request, path);
@@ -5063,7 +5112,7 @@ async function route(request, env) {
   }
   if (path === "/mcp") {
     if (request.method === "POST") {
-      return handleMcpPost(request, env);
+      return handleMcpPost(request, env, ctx);
     }
     if (request.method === "GET") {
       return handleMcpGet(request);
@@ -5144,9 +5193,8 @@ var worker = {
     ctx.waitUntil(ExtraTools.deleteExpiredFeedback(env));
   },
   async fetch(request, env, ctx) {
-    void ctx;
     try {
-      return await route(request, env || {});
+      return await route(request, env || {}, ctx);
     } catch (error) {
       console.error(
         JSON.stringify({

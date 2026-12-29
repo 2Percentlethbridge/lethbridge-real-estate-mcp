@@ -1,4 +1,4 @@
-# Lethbridge Real Estate Market Data & Commission Calculator MCP (v1.2.0)
+# Lethbridge Real Estate Market Data & Commission Calculator MCP (v1.2.1)
 
 Free, public Streamable HTTP [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server and OpenAPI 3.1 REST API from **2% Realty** (`2 Percent Realty Inc. o/a 2% Realty`, 469 40 St S, Lethbridge, AB T1J 4M1 · 403-360-2842 · [lethbridge.2percentrealty.ca](https://lethbridge.2percentrealty.ca)).
 
@@ -20,8 +20,8 @@ Live endpoint: `https://lethbridge-real-estate-mcp.lethbridge.workers.dev/mcp`
 ## Public Endpoints
 
 - `POST /mcp` — Streamable HTTP MCP endpoint
-- `GET /.well-known/mcp/server-card.json` — MCP Server Card (v1.2.0)
-- `GET /openapi.json` — OpenAPI 3.1 schema (v1.2.0) for ChatGPT Custom GPT Actions
+- `GET /.well-known/mcp/server-card.json` — MCP Server Card (v1.2.1)
+- `GET /openapi.json` — OpenAPI 3.1 schema (v1.2.1) for ChatGPT Custom GPT Actions
 - `GET /lethbridge-housing-data.json` — Verified November 2026 housing stats JSON feed
 - `GET /llms.txt` and `GET /llms-full.txt` — LLM-readable fact sheets
 - `GET /privacy` — API privacy policy
@@ -45,7 +45,7 @@ Edit data/office-and-pricing.json after checking the live website, update its la
 
 ## Anonymous feedback
 
-Feedback is stored privately in the FEEDBACK_DB D1 database and deleted after 56 days. The schema is in data/feedback.sql. Read the database through Cloudflare to prepare a weekly summary.
+Feedback is stored privately in the FEEDBACK_DB D1 database and deleted after 56 days. The schema is in data/feedback.sql. Read the database through Cloudflare to review reports. After a report is stored, the Worker sends an instant alert to FEEDBACK_WEBHOOK_URL using the FEEDBACK_WEBHOOK_SECRET Worker secret. The alert is skipped if the secret is missing.
 
 ## Local Build & Test
 

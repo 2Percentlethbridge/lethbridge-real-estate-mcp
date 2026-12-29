@@ -10,7 +10,7 @@ const init = await rpc({ jsonrpc: "2.0", id: 1, method: "initialize", params: { 
 assert.equal(init.status, 200);
 const initJson = await init.json();
 assert.equal(initJson.result.protocolVersion, "2025-03-26");
-assert.equal(initJson.result.serverInfo.version, "1.2.0");
+assert.equal(initJson.result.serverInfo.version, "1.2.1");
 
 const list = await (await rpc({ jsonrpc: "2.0", id: 2, method: "tools/list", params: {} })).json();
 const names = list.result.tools.map((t) => t.name).sort();
@@ -111,8 +111,8 @@ for (const p of [
   assert.doesNotMatch(body, /406[-.\s]?\d{3}[-.\s]?\d{4}/, p + " has 406 phone");
 }
 const openapi = await (await worker.fetch(new Request(base + "/openapi.json"))).json();
-assert.equal(openapi.info.version, "1.2.0");
+assert.equal(openapi.info.version, "1.2.1");
 assert.ok(openapi.paths["/api/seller-net-proceeds"]);
 assert.ok(openapi.paths["/api/neighbourhood-guide"]);
 
-console.log("smoke test passed (v1.2.0, 8 tools, 35 communities, 22 FAQs, 0 Bow Island, 0 Medicine Hat, 0 GST/HST)");
+console.log("smoke test passed (v1.2.1, 8 tools, 35 communities, 22 FAQs, 0 Bow Island, 0 Medicine Hat, 0 GST/HST)");

@@ -25,7 +25,7 @@ function privacyHtml() {
     <p>This API does not collect, store, or share personal user data. It does not require an account, login, or payment. Requests return published market figures, town guides, seller FAQs, and commission illustrations.</p>
 
     <h2>Optional anonymous feedback</h2>
-    <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The service also logs request methods and tool names without tool inputs.</p>
+    <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The owner is notified when a report is filed, through an automation service that receives the same feedback details. The service also logs request methods and tool names without tool inputs.</p>
 
     <h2>What the API returns</h2>
     <p>The service publishes verified November 2026 Lethbridge and southern Alberta housing figures, community guides, and RECA-compliant seller information. Commission examples are illustrations only, not a quote. No sale price or timing is guaranteed.</p>

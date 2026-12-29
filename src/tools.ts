@@ -452,7 +452,7 @@ function netProceedsTool(args) {
   });
   return textResult(result.summary, result);
 }
-function callTool(name, rawArgs, env, request) {
+function callTool(name, rawArgs, env, request, ctx) {
   const args = rawArgs === void 0 || rawArgs === null ? {} : rawArgs;
   if (!isRecord(args)) {
     throw new Error("Tool arguments must be an object");
@@ -462,7 +462,7 @@ function callTool(name, rawArgs, env, request) {
       return commissionTool(args, env, request);
     case "get_2percent_realty_getting_started":
     case "report_missing_info":
-      return ExtraTools.callDraftTool(name, args, { info: officeAndPricing, env, request });
+      return ExtraTools.callDraftTool(name, args, { info: officeAndPricing, env, request, ctx });
     case "estimate_alberta_seller_net_proceeds":
       return netProceedsTool(args);
     case "get_lethbridge_market_stats":

@@ -14,6 +14,7 @@ head_sampling_rate = 1
 
 [vars]
 FEEDBACK_ENABLED = "true"
+FEEDBACK_WEBHOOK_URL = "https://api2.cursor.sh/automations/webhook/ee87a03c-755f-546a-b3e3-957a9264f6bd"
 
 [[d1_databases]]
 binding = "FEEDBACK_DB"

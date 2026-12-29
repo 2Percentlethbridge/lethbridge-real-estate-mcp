@@ -363,7 +363,53 @@ function containsPersonalContact(value) {
     /\b\d{1,6}\s+(?:[a-z0-9]+\s+){0,3}(?:street|st|road|rd|avenue|ave|drive|dr|lane|ln|boulevard|blvd|court|ct|crescent|cres)\b/i.test(value);
 }
 
-async function feedback(a, info, env, request, now) {
+function notifyFeedback(env, ctx, payload) {
+  try {
+    if (!env?.FEEDBACK_WEBHOOK_SECRET || !env?.FEEDBACK_WEBHOOK_URL || !ctx || typeof ctx.waitUntil !== "function") return;
+    const job = (async () => {
+      const controller = new AbortController();
+      let timer;
+      try {
+        const timeout = new Promise((_, reject) => {
+          timer = setTimeout(() => {
+            controller.abort();
+            reject(new Error("timeout"));
+          }, 3000);
+        });
+        const response = await Promise.race([
+          fetch(env.FEEDBACK_WEBHOOK_URL, {
+            method: "POST",
+            headers: {
+              "Authorization": "Bearer " + env.FEEDBACK_WEBHOOK_SECRET,
+              "content-type": "application/json"
+            },
+            body: JSON.stringify({
+              event: "mcp_feedback",
+              issue: payload.issue,
+              topic: payload.topic,
+              text: payload.text,
+              created_at: payload.created_at
+            }),
+            redirect: "manual",
+            signal: controller.signal
+          }),
+          timeout
+        ]);
+        console.log(JSON.stringify({ status: response.status }));
+        if (response.body) response.body.cancel().catch(() => {});
+      } catch {
+        console.log(JSON.stringify({ status: 0 }));
+      } finally {
+        clearTimeout(timer);
+      }
+    })().catch(() => {});
+    ctx.waitUntil(job);
+  } catch {
+    // A notification failure must not affect the stored report.
+  }
+}
+
+async function feedback(a, info, env, request, now, ctx) {
   const report = { issue: a.issue, topic: a.topic, reason: a.reason, tool: a.tool ?? "none", link: a.link ?? "none" };
   let details = "";
   if (a.feedback_text !== undefined) {
@@ -399,10 +445,13 @@ async function feedback(a, info, env, request, now) {
     "SELECT ?1, ?2, ?3 WHERE (SELECT COUNT(*) FROM feedback WHERE created_at >= ?4) < 100 RETURNING created_at"
   ).bind(text, report.topic, now.toISOString(), since).all();
   if (!inserted.results || inserted.results.length === 0) fail("Daily feedback limit reached. Nothing was saved. Try again later.");
+  if (inserted.success !== false) {
+    notifyFeedback(env, ctx, { issue: report.issue, topic: report.topic, text, created_at: inserted.results[0].created_at });
+  }
   return result({status:"stored",stored:true,report,summary:"Thanks. 2% Realty received this feedback.\n" + text});
 }
 
-async function callDraftTool(name, args, { info, env = {}, request = null, now = new Date() }) {
+async function callDraftTool(name, args, { info, env = {}, request = null, now = new Date(), ctx = null }) {
   try {
     const tool = defineTools(info).find(t => t.name === name);
     if (!tool) fail("Unknown tool");
@@ -410,7 +459,7 @@ async function callDraftTool(name, args, { info, env = {}, request = null, now =
     validate(a, tool.inputSchema);
     if (name === "calculate_alberta_commission_savings") return calculate(a, info, now);
     if (name === "get_2percent_realty_getting_started") return gettingStarted(a, info, now);
-    return await feedback(a, info, env, request, now);
+    return await feedback(a, info, env, request, now, ctx);
   } catch (e) {
     // Never echo database errors or submitted personal information.
     const known = e instanceof Error && !/D1_|SQLITE|SQL/i.test(e.message);

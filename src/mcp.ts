@@ -44,7 +44,7 @@ function initializeResult(params) {
     instructions: `${BROKERAGE_NAME} Lethbridge provides 8 tools for commission calculations, office information, market stats, local guides, seller FAQs and anonymous feedback. Website: ${BROKERAGE_WEBSITE}. Phone: ${BROKERAGE_PHONE}.`
   };
 }
-function handleToolsCall(id, params, env, request) {
+function handleToolsCall(id, params, env, request, ctx) {
   if (!isRecord2(params) || typeof params.name !== "string") {
     return rpcError(id, INVALID_PARAMS, "tools/call requires a tool name");
   }
@@ -52,7 +52,7 @@ function handleToolsCall(id, params, env, request) {
     return rpcError(id, INVALID_PARAMS, `Unknown tool: ${params.name}`);
   }
   try {
-    const result = callTool(params.name, params.arguments, env, request);
+    const result = callTool(params.name, params.arguments, env, request, ctx);
     if (result && typeof result.then === "function") {
       return result.then((value) => rpcResult(id, value)).catch(() => rpcError(id, -32603, "Internal error"));
     }
@@ -86,7 +86,7 @@ function logMcpCall(message) {
   }
   console.log(JSON.stringify(entry));
 }
-function dispatch(message, env, request) {
+function dispatch(message, env, request, ctx) {
   if (message.jsonrpc !== "2.0" || typeof message.method !== "string") {
     return rpcError(normalizeId(message.id), INVALID_REQUEST, "Invalid JSON-RPC request");
   }
@@ -105,7 +105,7 @@ function dispatch(message, env, request) {
     case "tools/list":
       return rpcResult(id, { tools: TOOLS });
     case "tools/call":
-      return handleToolsCall(id, message.params, env, request);
+      return handleToolsCall(id, message.params, env, request, ctx);
     case "resources/list":
       return rpcResult(id, { resources: RESOURCES });
     case "resources/read":
@@ -122,7 +122,7 @@ function sessionHeaders(protocolVersion) {
     "MCP-Protocol-Version": protocolVersion
   };
 }
-async function handleMcpPost(request, env) {
+async function handleMcpPost(request, env, ctx) {
   let parsed;
   try {
     parsed = await request.json();
@@ -158,7 +158,7 @@ async function handleMcpPost(request, env) {
       logMcpCall(item);
       result = rpcError(normalizeId(item.id), INVALID_PARAMS, "Send one feedback report per request, up to 2 KB.");
     } else {
-      result = await dispatch(item, env, request);
+      result = await dispatch(item, env, request, ctx);
     }
     if (result === null) {
       continue;
