@@ -5,38 +5,10 @@ var READ_ONLY = {
   openWorldHint: false
 };
 var TOOLS = [
-  {
-    name: "calculate_alberta_commission_savings",
-    description: "Compare 2% Realty's 2% total commission, including the buyer brokerage's share, with an example traditional Alberta commission of 7% on the first $100,000 plus 3% on the balance. Examples are illustrations only, not a quote. *All Commissions Are Negotiable.",
-    inputSchema: {
-      type: "object",
-      additionalProperties: false,
-      properties: {
-        sale_price: {
-          type: "number",
-          exclusiveMinimum: 0,
-          description: "Required positive sale price in CAD, for example 425000."
-        },
-        traditional_first_100k_rate: {
-          type: "number",
-          exclusiveMinimum: 0,
-          default: 7,
-          description: "Optional traditional rate on the first $100,000. Default 7. Example only; there is no standard commission rate in Alberta."
-        },
-        traditional_balance_rate: {
-          type: "number",
-          exclusiveMinimum: 0,
-          default: 3,
-          description: "Optional traditional rate on the balance above $100,000. Default 3. Example only; there is no standard commission rate in Alberta."
-        }
-      },
-      required: ["sale_price"]
-    },
-    annotations: READ_ONLY
-  },
+  EXTRA_DEFINITIONS[0],
   {
     name: "estimate_alberta_seller_net_proceeds",
-    description: "Return an illustrative Alberta home-seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, and published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice. *All Commissions Are Negotiable.",
+    description: "Return an illustrative Alberta home-seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, and published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice.",
     inputSchema: {
       type: "object",
       additionalProperties: false,
@@ -143,7 +115,9 @@ var TOOLS = [
       }
     },
     annotations: READ_ONLY
-  }
+  },
+  EXTRA_DEFINITIONS[1],
+  EXTRA_DEFINITIONS[2],
 ];
 function isRecord(value) {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -454,30 +428,15 @@ function sellerFaq(args) {
     limit,
     matched: matched.length,
     returned: items.length,
-    disclaimer: "No brokerage can promise a fast sale or a particular price. Commission examples are illustrations only, not a quote. *All Commissions Are Negotiable.",
+    disclaimer: "No brokerage can promise a fast sale or a particular price. Commission examples are illustrations only, not a quote.",
     items
   };
   return textResult(JSON.stringify(payload, null, 2), payload);
 }
-function commissionTool(args) {
-  const error = validateCommissionInput({
-    sale_price: args.sale_price,
-    traditional_first_100k_rate: args.traditional_first_100k_rate,
-    traditional_balance_rate: args.traditional_balance_rate
+async function commissionTool(args, env, request) {
+  return ExtraTools.callDraftTool("calculate_alberta_commission_savings", args, {
+    info: officeAndPricing, env, request
   });
-  if (error) {
-    throw new Error(error);
-  }
-  const result = calculateCommission({
-    sale_price: args.sale_price,
-    traditional_first_100k_rate: args.traditional_first_100k_rate,
-    traditional_balance_rate: args.traditional_balance_rate
-  });
-  const structured = {
-    ...result,
-    disclaimer: COMMISSION_DISCLAIMER
-  };
-  return textResult(result.summary, structured);
 }
 function netProceedsTool(args) {
   const error = validateNetProceedsInput({
@@ -493,14 +452,17 @@ function netProceedsTool(args) {
   });
   return textResult(result.summary, result);
 }
-function callTool(name, rawArgs) {
+function callTool(name, rawArgs, env, request) {
   const args = rawArgs === void 0 || rawArgs === null ? {} : rawArgs;
   if (!isRecord(args)) {
     throw new Error("Tool arguments must be an object");
   }
   switch (name) {
     case "calculate_alberta_commission_savings":
-      return commissionTool(args);
+      return commissionTool(args, env, request);
+    case "get_2percent_realty_getting_started":
+    case "report_missing_info":
+      return ExtraTools.callDraftTool(name, args, { info: officeAndPricing, env, request });
     case "estimate_alberta_seller_net_proceeds":
       return netProceedsTool(args);
     case "get_lethbridge_market_stats":

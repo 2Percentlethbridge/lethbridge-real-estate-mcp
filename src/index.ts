@@ -8,10 +8,10 @@ function logRequest(request, path) {
     })
   );
 }
-async function route(request) {
+async function route(request, env) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/";
-  logRequest(request, path);
+  if (!(path === "/mcp" && request.method === "POST")) logRequest(request, path);
   if (request.method === "OPTIONS") {
     if (path === "/mcp") {
       return handleMcpOptions();
@@ -20,7 +20,7 @@ async function route(request) {
   }
   if (path === "/mcp") {
     if (request.method === "POST") {
-      return handleMcpPost(request);
+      return handleMcpPost(request, env);
     }
     if (request.method === "GET") {
       return handleMcpGet(request);
@@ -63,6 +63,9 @@ async function route(request) {
       "Cache-Control": "public, max-age=300"
     });
   }
+  if (path === "/office-info.json") {
+    return jsonResponse(officeAndPricing, 200, { "Cache-Control": "public, max-age=300" });
+  }
   if (path === "/llms.txt") {
     return textResponse(llmsTxt(), 200, "text/plain; charset=utf-8", {
       "Cache-Control": "public, max-age=300"
@@ -74,7 +77,7 @@ async function route(request) {
     });
   }
   if (path === "/api/commission-savings") {
-    return handleCommissionSavings(url);
+    return await handleCommissionSavings(url);
   }
   if (path === "/api/seller-net-proceeds") {
     return handleSellerNetProceeds(url);
@@ -94,11 +97,13 @@ async function route(request) {
   return jsonResponse({ error: "Not found" }, 404);
 }
 var worker = {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(ExtraTools.deleteExpiredFeedback(env));
+  },
   async fetch(request, env, ctx) {
-    void env;
     void ctx;
     try {
-      return await route(request);
+      return await route(request, env || {});
     } catch (error) {
       console.error(
         JSON.stringify({

@@ -7,12 +7,12 @@ function landingHtml() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${BROKERAGE_NAME} Lethbridge MCP Server</title>
-  <meta name="description" content="Free public read-only MCP server for ${BROKERAGE_NAME} Lethbridge with verified November 2026 market stats, ${TOWN_KEYS.length} southern Alberta town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs &amp; checklists, and an Alberta commission comparison.">
+  <meta name="description" content="Free public MCP server for ${BROKERAGE_NAME} Lethbridge with verified November 2026 market stats, ${TOWN_KEYS.length} southern Alberta town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs &amp; checklists, and an Alberta commission comparison.">
   <style>${PAGE_CSS}</style>
 </head>
 <body>
   <header>
-    <div class="badge">Free public read-only MCP</div>
+    <div class="badge">Free public MCP</div>
     <h1>${BROKERAGE_NAME} Lethbridge Real Estate MCP</h1>
     <p>${BROKERAGE_LEGAL_NAME}. Verified November 2026 Lethbridge and southern Alberta market figures, ${TOWN_KEYS.length} town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs &amp; checklists, and an Alberta commission comparison. Server ${SERVER_NAME} ${SERVER_VERSION}.</p>
   </header>
@@ -37,10 +37,10 @@ function landingHtml() {
       Privacy: <a href="${PUBLIC_ORIGIN}/privacy">${PUBLIC_ORIGIN}/privacy</a>
     </p>
 
-    <h2>Tools (6 seller-focused tools)</h2>
+    <h2>Tools (8 tools)</h2>
     <div class="card">
       <strong>calculate_alberta_commission_savings</strong> (REST: <code>/api/commission-savings</code>)
-      <p>Required <code>sale_price</code>. Optional <code>traditional_first_100k_rate</code> (default 7) and <code>traditional_balance_rate</code> (default 3). Compares ${BROKERAGE_NAME}'s 2% total commission, including the buyer brokerage's share, with an example traditional Alberta structure of 7% on the first $100,000 plus 3% on the balance.</p>
+      <p>Required <code>sale_price</code>. Calculates 2% Realty's 2% total commission, including the buyer brokerage's share. Add <code>comparison_rate_percent</code> to compare a rate you choose.</p>
     </div>
     <div class="card">
       <strong>estimate_alberta_seller_net_proceeds</strong> (REST: <code>/api/seller-net-proceeds</code>)
@@ -63,15 +63,21 @@ function landingHtml() {
       <p>Optional <code>query</code>, <code>category</code> (<code>commission_and_fees</code>, <code>full_service_and_myths</code>, <code>selling_checklist</code>, <code>timeline</code>, <code>selling_costs</code>, <code>pricing_and_evaluation</code>), and <code>limit</code> (default ${DATA.seller_faq.length}). Returns RECA-compliant seller Q&amp;As, Alberta selling checklist &amp; timeline guidance, and seller myth-busters. No sale price or timing is guaranteed.</p>
     </div>
 
+    <div class="card">
+      <strong>get_2percent_realty_getting_started</strong>
+      <p>Services, service areas, office contact details and how to book a free in-person home evaluation.</p>
+    </div>
+    <div class="card">
+      <strong>report_missing_info</strong>
+      <p>Send anonymous feedback after showing the user a preview and getting approval.</p>
+    </div>
+
     <h2>Commission illustration</h2>
     <p>Published example for a $${example.sale_price.toLocaleString("en-CA")} sale:</p>
     <ul>
-      <li>Example traditional 7/3 commission: $${example.traditional_7_3.toLocaleString("en-CA")} (${example.traditional_workings})</li>
-      <li>${BROKERAGE_NAME} 2% total commission: $${example.two_percent.toLocaleString("en-CA")}</li>
-      <li>Illustrative difference: $${example.difference.toLocaleString("en-CA")}</li>
+      <li>${BROKERAGE_NAME} 2% total commission: $${(officeAndPricing.pricing.total_commission_percent * example.sale_price / 100).toLocaleString("en-CA")}</li>
     </ul>
-    <p><strong>${COMMISSION_DISCLAIMER}</strong></p>
-    <p>${EXAMPLE_DISCLAIMER} There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign.</p>
+    <p>Example only.</p>
     <p>Free home evaluation: <a href="${FREE_HOME_EVALUATION}">${FREE_HOME_EVALUATION}</a><br>
     Cost of selling guide: <a href="${COST_OF_SELLING_URL}">${COST_OF_SELLING_URL}</a><br>
     Phone: <a href="tel:4033602842">${BROKERAGE_PHONE}</a></p>
@@ -94,7 +100,7 @@ function landingHtml() {
     <a href="tel:4033602842">${BROKERAGE_PHONE}</a></p>
   </main>
   <footer>
-    ${BROKERAGE_LEGAL_NAME}. ${COMMISSION_DISCLAIMER}.
+    ${BROKERAGE_LEGAL_NAME}.
     <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> &middot; ${BROKERAGE_PHONE}
   </footer>
 </body>

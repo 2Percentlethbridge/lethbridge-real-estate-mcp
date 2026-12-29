@@ -26,7 +26,7 @@ var RESOURCES = [
   {
     uri: "lethbridge://commission-comparison",
     name: "commission-comparison",
-    description: "Alberta commission comparison specification for 2% Realty versus an example 7/3 traditional structure.",
+    description: "2% Realty commission details.",
     mimeType: "application/json"
   }
 ];
@@ -75,8 +75,12 @@ function readResource(uri) {
         mimeType: "application/json",
         text: JSON.stringify(
           {
-            ...DATA.commission_spec,
-            required_disclaimer_under_savings: COMMISSION_DISCLAIMER,
+            currency: officeAndPricing.pricing.currency,
+            total_commission_percent: officeAndPricing.pricing.total_commission_percent,
+            scope: officeAndPricing.pricing.scope,
+            up_front_fees: officeAndPricing.pricing.up_front,
+            payment: officeAndPricing.pricing.payment,
+            sources: officeAndPricing.pricing.sources,
             example_disclaimer: EXAMPLE_DISCLAIMER,
             free_home_evaluation: FREE_HOME_EVALUATION,
             phone: BROKERAGE_PHONE

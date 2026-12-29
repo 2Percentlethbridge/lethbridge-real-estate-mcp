@@ -1,0 +1,247 @@
+{
+  "version": "1.2.0",
+  "last_reviewed": "2026-12-28",
+  "max_review_age_days": 35,
+  "pricing": {
+    "currency": "CAD",
+    "total_commission_percent": 2,
+    "scope": "2% Realty charges a 2% total commission including the buyer brokerage's share.",
+    "up_front": "Free to list. No up-front fees.",
+    "payment": "Paid when your home sells, as set out in your listing agreement.",
+    "agreement": "Commission is agreed in writing before listing.",
+    "other_costs": "Other selling costs, such as your own lawyer's fees, are separate from the commission.",
+    "supported_property_types": [
+      "residential",
+      "agricultural"
+    ],
+    "sources": {
+      "residential": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+      "agricultural": "https://lethbridge.2percentrealty.ca/sell-your-farm-or-acreage.html"
+    }
+  },
+  "contact": {
+    "name": "2% Realty",
+    "address": "469 40 St S, Lethbridge, AB T1J 4M1",
+    "phone": "403-360-2842",
+    "email": "Lethbridge@2PercentRealty.ca",
+    "hours": "7 AM to 9 PM daily, Monday to Sunday (Mountain Time)",
+    "website": "https://lethbridge.2percentrealty.ca/",
+    "contact_url": "https://lethbridge.2percentrealty.ca/contact-us.html"
+  },
+  "services": {
+    "selling": [
+      "Free home evaluation and pricing plan",
+      "Professional photography, plus an iGUIDE 3D virtual tour and floor plan (drone aerial photos available)",
+      "Listing on the MLS\u00ae System and REALTOR.ca",
+      "Online marketing",
+      "Showings for buyers and their agents",
+      "Review and negotiation of every offer",
+      "Help through conditions and closing to possession day"
+    ],
+    "buying": [
+      "Help finding a home",
+      "Market analysis for buyers",
+      "Making an offer and closing"
+    ],
+    "agricultural": [
+      "Marketing and selling farms, ranches and acreages"
+    ],
+    "commercial": [
+      "Commercial inquiries with Dillon Rochon"
+    ]
+  },
+  "areas": {
+    "summary": "Lethbridge and southern Alberta, from the BC border east to Grassy Lake and from High River south to the US border.",
+    "communities": [
+      {
+        "name": "Lethbridge",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+      },
+      {
+        "name": "Coaldale",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+      },
+      {
+        "name": "Coalhurst",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+      },
+      {
+        "name": "Taber",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+      },
+      {
+        "name": "Raymond",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+      },
+      {
+        "name": "Picture Butte",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+      },
+      {
+        "name": "Nobleford",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+      },
+      {
+        "name": "Lethbridge County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+      },
+      {
+        "name": "Barnwell",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+      },
+      {
+        "name": "Vauxhall",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+      },
+      {
+        "name": "Grassy Lake",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+      },
+      {
+        "name": "MD of Taber",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+      },
+      {
+        "name": "Stirling",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+      },
+      {
+        "name": "Magrath",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+      },
+      {
+        "name": "Milk River",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+      },
+      {
+        "name": "Warner and Coutts",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+      },
+      {
+        "name": "County of Warner",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+      },
+      {
+        "name": "Cardston",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+      },
+      {
+        "name": "Glenwood and Hill Spring",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+      },
+      {
+        "name": "Waterton Park",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+      },
+      {
+        "name": "Cardston County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+      },
+      {
+        "name": "Pincher Creek",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+      },
+      {
+        "name": "Crowsnest Pass",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+      },
+      {
+        "name": "MD of Pincher Creek",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+      },
+      {
+        "name": "Fort Macleod",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+      },
+      {
+        "name": "Granum",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+      },
+      {
+        "name": "Claresholm",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+      },
+      {
+        "name": "Stavely",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+      },
+      {
+        "name": "Nanton",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+      },
+      {
+        "name": "MD of Willow Creek",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+      },
+      {
+        "name": "Vulcan",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+      },
+      {
+        "name": "Vulcan County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+      },
+      {
+        "name": "High River",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+      },
+      {
+        "name": "Longview",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+      },
+      {
+        "name": "Southern Foothills County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+      }
+    ],
+    "unlisted_town": "If your town isn't listed, call 403-360-2842 to check whether 2% Realty can help."
+  },
+  "evaluation": {
+    "url": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+    "steps": [
+      "Request a free home evaluation using the online form, or call 403-360-2842.",
+      "A local 2% Realty REALTOR\u00ae will contact you to arrange the visit.",
+      "A 2% Realty REALTOR\u00ae will see your home in person, review recent comparable sales and competing homes, and go over a pricing plan with you."
+    ],
+    "terms": "The home evaluation is free, with no obligation to list. The evaluation is done in person; this tool does not provide a home value estimate."
+  },
+  "routing": {
+    "agricultural": {
+      "agents": [
+        "Jaimie Slingerland",
+        "Dillon Rochon"
+      ],
+      "text": "For buying or selling farms, ranches and other agricultural property, call 403-360-2842 and ask for Jaimie Slingerland or Dillon Rochon."
+    },
+    "commercial": {
+      "agents": [
+        "Dillon Rochon"
+      ],
+      "text": "For commercial property, call 403-360-2842 and ask for Dillon Rochon."
+    },
+    "residential_selling": {
+      "agents": [],
+      "text": "To sell a home, request a free home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842."
+    },
+    "residential_buying": {
+      "agents": [],
+      "text": "To buy a home, call 403-360-2842 or see the buying guide at https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html."
+    }
+  },
+  "links": {
+    "pricing": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+    "buying_guide": "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html",
+    "selling_guide": "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/selling-guide.html",
+    "areas": "https://lethbridge.2percentrealty.ca/sell-your-home-southern-alberta.html",
+    "farms": "https://lethbridge.2percentrealty.ca/sell-your-farm-or-acreage.html"
+  },
+  "sources": {
+    "services_and_pricing": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+    "buying": "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html",
+    "areas": "https://lethbridge.2percentrealty.ca/sell-your-home-southern-alberta.html",
+    "hours": "https://lethbridge.2percentrealty.ca/lethbridge-realtors.html",
+    "evaluation": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+    "team": "https://lethbridge.2percentrealty.ca/meet-our-team.html",
+    "farm_sales": "https://lethbridge.2percentrealty.ca/sell-your-farm-or-acreage.html"
+  }
+}

@@ -5,7 +5,7 @@ function privacyHtml() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | ${BROKERAGE_NAME} Lethbridge</title>
-  <meta name="description" content="Privacy policy for the read-only ${BROKERAGE_NAME} Lethbridge real estate data and calculator API.">
+  <meta name="description" content="Privacy policy for the ${BROKERAGE_NAME} Lethbridge real estate data and calculator API.">
   <style>${PAGE_CSS}</style>
 </head>
 <body>
@@ -16,13 +16,16 @@ function privacyHtml() {
   </header>
   <main>
     <h2>Who provides this service</h2>
-    <p><code>lethbridge-real-estate-mcp.lethbridge.workers.dev</code> is a 100% read-only public real estate data and calculator API provided by ${BROKERAGE_LEGAL_NAME}.</p>
+    <p><code>lethbridge-real-estate-mcp.lethbridge.workers.dev</code> is a public real estate data and calculator API provided by ${BROKERAGE_LEGAL_NAME}.</p>
     <p>Website: <a href="${BROKERAGE_WEBSITE}">${BROKERAGE_WEBSITE}</a><br>
     Phone: <a href="tel:4033602842">${BROKERAGE_PHONE}</a><br>
     Office: ${BROKERAGE_ADDRESS}</p>
 
     <h2>Personal user data</h2>
     <p>This API does not collect, store, or share personal user data. It does not require an account, login, or payment. Requests return published market figures, town guides, seller FAQs, and commission illustrations.</p>
+
+    <h2>Optional anonymous feedback</h2>
+    <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The service also logs request methods and tool names without tool inputs.</p>
 
     <h2>What the API returns</h2>
     <p>The service publishes verified November 2026 Lethbridge and southern Alberta housing figures, community guides, and RECA-compliant seller information. Commission examples are illustrations only, not a quote. No sale price or timing is guaranteed.</p>

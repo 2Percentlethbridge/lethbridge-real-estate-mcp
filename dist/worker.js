@@ -1,8 +1,8 @@
-/* lethbridge-real-estate-mcp v1.1.0 - self-contained Cloudflare Worker ES module */
+/* lethbridge-real-estate-mcp v1.2.0 - self-contained Cloudflare Worker ES module */
 
 // src/constants.ts
 var SERVER_NAME = "lethbridge-real-estate-mcp";
-var SERVER_VERSION = "1.1.0";
+var SERVER_VERSION = "1.2.0";
 var SERVER_TITLE = "2% Realty Lethbridge Real Estate MCP";
 var PUBLIC_ORIGIN = "https://lethbridge-real-estate-mcp.lethbridge.workers.dev";
 var MCP_ENDPOINT = `${PUBLIC_ORIGIN}/mcp`;
@@ -16,7 +16,6 @@ var BROKERAGE_WEBSITE = "https://lethbridge.2percentrealty.ca";
 var FREE_HOME_EVALUATION = "https://lethbridge.2percentrealty.ca/free-home-evaluation.html";
 var COST_OF_SELLING_URL = "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html";
 var NEIGHBOURHOODS_HUB_URL = "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html";
-var COMMISSION_DISCLAIMER = "*All Commissions Are Negotiable";
 var EXAMPLE_DISCLAIMER = "Examples are illustrations only, not a quote.";
 var SUPPORTED_PROTOCOL_VERSIONS = ["2025-03-26", "2024-11-05"];
 var DEFAULT_PROTOCOL_VERSION = "2025-03-26";
@@ -76,7 +75,7 @@ var verifiedData = {
       "rules": [
         "Every figure below is copied from the cited verified source; none are estimated.",
         "Averages reflect the mix of homes sold, not the value of any one home.",
-        "Commission examples are illustrations only, not a quote. *All Commissions Are Negotiable."
+        "Commission examples are illustrations only, not a quote."
       ]
     },
     "market_stats": {
@@ -369,7 +368,7 @@ var verifiedData = {
             "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
           },
           {
-            "fact": "The 2% total commission includes the buyer brokerage's share. Free to list. No up-front fees. Commissions are always negotiable.",
+            "fact": "The 2% total commission includes the buyer brokerage's share. Free to list. No up-front fees.",
             "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
           }
         ],
@@ -1993,7 +1992,7 @@ var verifiedData = {
       },
       {
         "q": "How much does 2% Realty charge?",
-        "a": "Our fee is 2% of the selling price of your home. That's all. No additional fees or charges. The 2% total commission includes the buyer brokerage's share. Commissions are always negotiable.",
+        "a": "Our fee is 2% of the selling price of your home. That's all. No additional fees or charges. The 2% total commission includes the buyer brokerage's share.",
         "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
         "category": "commission_and_fees"
       },
@@ -2023,7 +2022,7 @@ var verifiedData = {
       },
       {
         "q": "Is there a standard commission rate in Alberta?",
-        "a": "There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign. Commissions are always negotiable.",
+        "a": "There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign.",
         "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
         "category": "commission_and_fees"
       },
@@ -2060,7 +2059,7 @@ var verifiedData = {
       {
         "category": "selling_checklist",
         "q": "What RECA disclosures and listing agreement terms should I review before listing?",
-        "a": "RECA explains sellers' obligations around material latent defects: if you know of an issue such as a past leak, roof, or foundation problem, discuss disclosure with your REALTOR and lawyer before listing rather than guessing. Before signing any listing agreement, get in writing the total commission, buyer-agent compensation, any up-front or extra fees, the exact services included, and an estimate of your net proceeds. With 2% Realty, it is Free to list. No up-front fees. *All Commissions Are Negotiable.",
+        "a": "RECA explains sellers' obligations around material latent defects: if you know of an issue such as a past leak, roof, or foundation problem, discuss disclosure with your REALTOR and lawyer before listing rather than guessing. Before signing any listing agreement, get in writing the total commission, buyer-agent compensation, any up-front or extra fees, the exact services included, and an estimate of your net proceeds. With 2% Realty, it is Free to list. No up-front fees.",
         "source": "https://lethbridge.2percentrealty.ca/get-your-home-ready-to-sell-lethbridge.html"
       },
       {
@@ -2090,7 +2089,7 @@ var verifiedData = {
       {
         "category": "full_service_and_myths",
         "q": "How do buyer-agent showings and buyer-agent compensation work on a 2% Realty listing?",
-        "a": "Your home goes on the MLS System and REALTOR.ca where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. Your local 2% Realty REALTOR arranges showings and passes on buyer feedback, and buyer-agent compensation is set out in your listing agreement before you list (included within the 2% total commission). *All Commissions Are Negotiable.",
+        "a": "Your home goes on the MLS System and REALTOR.ca where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. Your local 2% Realty REALTOR arranges showings and passes on buyer feedback, and buyer-agent compensation is set out in your listing agreement before you list (included within the 2% total commission).",
         "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html"
       }
     ],
@@ -2101,8 +2100,6 @@ var verifiedData = {
         "scope": "2% total commission, including the buyer brokerage's share; full service",
         "when_paid": "when the home sells, as set out in the listing agreement",
         "up_front_fees": "none (Free to list. No up-front fees.)",
-        "minimum_commission": null,
-        "minimum_commission_note": "The live /what-2-percent-commission-includes.html (fetched 2026-12-19) states no minimum commission. Its wording is: 'Our fee is 2% of the selling price of your home. That's all. No additional fees or charges.' No minimum caveat should be added or implied by the MCP.",
         "sources": [
           "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
           "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
@@ -2132,7 +2129,6 @@ var verifiedData = {
           "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html"
         }
       ],
-      "required_disclaimer_under_savings": "*All Commissions Are Negotiable",
       "example_disclaimer": "Examples are illustrations only, not a quote.",
       "input_rules": [
         "sale_price must be a positive number",
@@ -2483,6 +2479,698 @@ var PROPERTY_TYPE_DATA_KEY = {
   apartment: "apartment_condo"
 };
 
+// data/office-and-pricing.json
+var officeAndPricing = {
+  "version": "1.2.0",
+  "last_reviewed": "2026-12-28",
+  "max_review_age_days": 35,
+  "pricing": {
+    "currency": "CAD",
+    "total_commission_percent": 2,
+    "scope": "2% Realty charges a 2% total commission including the buyer brokerage's share.",
+    "up_front": "Free to list. No up-front fees.",
+    "payment": "Paid when your home sells, as set out in your listing agreement.",
+    "agreement": "Commission is agreed in writing before listing.",
+    "other_costs": "Other selling costs, such as your own lawyer's fees, are separate from the commission.",
+    "supported_property_types": [
+      "residential",
+      "agricultural"
+    ],
+    "sources": {
+      "residential": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+      "agricultural": "https://lethbridge.2percentrealty.ca/sell-your-farm-or-acreage.html"
+    }
+  },
+  "contact": {
+    "name": "2% Realty",
+    "address": "469 40 St S, Lethbridge, AB T1J 4M1",
+    "phone": "403-360-2842",
+    "email": "Lethbridge@2PercentRealty.ca",
+    "hours": "7 AM to 9 PM daily, Monday to Sunday (Mountain Time)",
+    "website": "https://lethbridge.2percentrealty.ca/",
+    "contact_url": "https://lethbridge.2percentrealty.ca/contact-us.html"
+  },
+  "services": {
+    "selling": [
+      "Free home evaluation and pricing plan",
+      "Professional photography, plus an iGUIDE 3D virtual tour and floor plan (drone aerial photos available)",
+      "Listing on the MLS® System and REALTOR.ca",
+      "Online marketing",
+      "Showings for buyers and their agents",
+      "Review and negotiation of every offer",
+      "Help through conditions and closing to possession day"
+    ],
+    "buying": [
+      "Help finding a home",
+      "Market analysis for buyers",
+      "Making an offer and closing"
+    ],
+    "agricultural": [
+      "Marketing and selling farms, ranches and acreages"
+    ],
+    "commercial": [
+      "Commercial inquiries with Dillon Rochon"
+    ]
+  },
+  "areas": {
+    "summary": "Lethbridge and southern Alberta, from the BC border east to Grassy Lake and from High River south to the US border.",
+    "communities": [
+      {
+        "name": "Lethbridge",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
+      },
+      {
+        "name": "Coaldale",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+      },
+      {
+        "name": "Coalhurst",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-coalhurst.html"
+      },
+      {
+        "name": "Taber",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+      },
+      {
+        "name": "Raymond",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-raymond.html"
+      },
+      {
+        "name": "Picture Butte",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+      },
+      {
+        "name": "Nobleford",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-nobleford.html"
+      },
+      {
+        "name": "Lethbridge County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge-county.html"
+      },
+      {
+        "name": "Barnwell",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-barnwell.html"
+      },
+      {
+        "name": "Vauxhall",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vauxhall.html"
+      },
+      {
+        "name": "Grassy Lake",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-grassy-lake.html"
+      },
+      {
+        "name": "MD of Taber",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+      },
+      {
+        "name": "Stirling",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-stirling.html"
+      },
+      {
+        "name": "Magrath",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-magrath.html"
+      },
+      {
+        "name": "Milk River",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-milk-river.html"
+      },
+      {
+        "name": "Warner and Coutts",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-warner-coutts.html"
+      },
+      {
+        "name": "County of Warner",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-county-of-warner.html"
+      },
+      {
+        "name": "Cardston",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston.html"
+      },
+      {
+        "name": "Glenwood and Hill Spring",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-glenwood-hill-spring.html"
+      },
+      {
+        "name": "Waterton Park",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-waterton.html"
+      },
+      {
+        "name": "Cardston County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-cardston-county.html"
+      },
+      {
+        "name": "Pincher Creek",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-pincher-creek.html"
+      },
+      {
+        "name": "Crowsnest Pass",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-crowsnest-pass.html"
+      },
+      {
+        "name": "MD of Pincher Creek",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-pincher-creek.html"
+      },
+      {
+        "name": "Fort Macleod",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-fort-macleod.html"
+      },
+      {
+        "name": "Granum",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-granum.html"
+      },
+      {
+        "name": "Claresholm",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-claresholm.html"
+      },
+      {
+        "name": "Stavely",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-stavely.html"
+      },
+      {
+        "name": "Nanton",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-nanton.html"
+      },
+      {
+        "name": "MD of Willow Creek",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-willow-creek.html"
+      },
+      {
+        "name": "Vulcan",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan.html"
+      },
+      {
+        "name": "Vulcan County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-vulcan-county.html"
+      },
+      {
+        "name": "High River",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-high-river.html"
+      },
+      {
+        "name": "Longview",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-longview.html"
+      },
+      {
+        "name": "Southern Foothills County",
+        "url": "https://lethbridge.2percentrealty.ca/sell-your-home-foothills-county.html"
+      }
+    ],
+    "unlisted_town": "If your town isn't listed, call 403-360-2842 to check whether 2% Realty can help."
+  },
+  "evaluation": {
+    "url": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+    "steps": [
+      "Request a free home evaluation using the online form, or call 403-360-2842.",
+      "A local 2% Realty REALTOR® will contact you to arrange the visit.",
+      "A 2% Realty REALTOR® will see your home in person, review recent comparable sales and competing homes, and go over a pricing plan with you."
+    ],
+    "terms": "The home evaluation is free, with no obligation to list. The evaluation is done in person; this tool does not provide a home value estimate."
+  },
+  "routing": {
+    "agricultural": {
+      "agents": [
+        "Jaimie Slingerland",
+        "Dillon Rochon"
+      ],
+      "text": "For buying or selling farms, ranches and other agricultural property, call 403-360-2842 and ask for Jaimie Slingerland or Dillon Rochon."
+    },
+    "commercial": {
+      "agents": [
+        "Dillon Rochon"
+      ],
+      "text": "For commercial property, call 403-360-2842 and ask for Dillon Rochon."
+    },
+    "residential_selling": {
+      "agents": [],
+      "text": "To sell a home, request a free home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842."
+    },
+    "residential_buying": {
+      "agents": [],
+      "text": "To buy a home, call 403-360-2842 or see the buying guide at https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html."
+    }
+  },
+  "links": {
+    "pricing": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+    "buying_guide": "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html",
+    "selling_guide": "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/selling-guide.html",
+    "areas": "https://lethbridge.2percentrealty.ca/sell-your-home-southern-alberta.html",
+    "farms": "https://lethbridge.2percentrealty.ca/sell-your-farm-or-acreage.html"
+  },
+  "sources": {
+    "services_and_pricing": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
+    "buying": "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html",
+    "areas": "https://lethbridge.2percentrealty.ca/sell-your-home-southern-alberta.html",
+    "hours": "https://lethbridge.2percentrealty.ca/lethbridge-realtors.html",
+    "evaluation": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+    "team": "https://lethbridge.2percentrealty.ca/meet-our-team.html",
+    "farm_sales": "https://lethbridge.2percentrealty.ca/sell-your-farm-or-acreage.html"
+  }
+};
+
+// src/extra-tools.ts
+var ExtraTools = (() => {
+
+
+const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+const obj = (properties, required = []) => ({ type: "object", properties, required, additionalProperties: false });
+const str = (description, extra = {}) => ({ type: "string", ...(description ? { description } : {}), ...extra });
+const num = (description, extra = {}) => ({ type: "number", ...(description ? { description } : {}), ...extra });
+const arr = (items) => ({ type: "array", items });
+
+const FEEDBACK = {
+  issue: {
+    missing_information: "Information was missing",
+    incorrect_information: "Information appeared incorrect",
+    outdated_information: "Information appeared outdated",
+    broken_link: "A link did not work",
+    tool_error: "A tool returned an error"
+  },
+  topic: {
+    commission: "Commission or comparison calculations",
+    services: "Selling or buying services",
+    service_areas: "Service areas",
+    contact_or_hours: "Contact details or office hours",
+    home_evaluation: "Booking a home evaluation",
+    agricultural: "Agricultural property",
+    commercial: "Commercial property",
+    listings: "Current listings",
+    market_data: "Market data",
+    local_guides: "Town or neighbourhood guides",
+    other: "Other"
+  },
+  reason: {
+    no_tool_for_topic: "No tool covers this topic",
+    incomplete_result: "The tool result did not include the needed detail",
+    conflicting_sources: "Sources disagreed",
+    invalid_or_unavailable: "A value, page or tool was invalid or unavailable",
+    needed_to_take_next_step: "The user needed this information to decide or take the next step"
+  }
+};
+
+function defineTools(info) {
+  const linkKeys = Object.keys(feedbackLinks(info));
+  return [
+    {
+      name: "calculate_alberta_commission_savings",
+      title: "2% Realty commission calculator",
+      description: "Calculate 2% Realty's 2% total commission, including the buyer brokerage's share. Add comparison_rate_percent only if the user gives a rate to compare.",
+      inputSchema: obj({
+        sale_price: num("Required positive sale price in CAD, entered by the user or taken from a stated sale price. Use dollars, for example 425000. Maximum two decimal places.", { minimum: 0.01, maximum: 100000000 }),
+        property_type: str("Property type. Defaults to residential. Agricultural means farms, ranches and acreage sales. Commercial pricing is not calculated; the user is directed to Dillon Rochon.", { enum: ["residential", "agricultural", "commercial"], default: "residential" }),
+        comparison_rate_percent: num("Optional flat total commission rate to compare, as a percentage: 4 means 4%, not 0.04. Use only a rate the user supplied or selected.", { minimum: 0, maximum: 20 }),
+        comparison_tiers: {
+          ...obj({
+            first_rate_percent: num("Comparison percentage on the first $100,000.", { minimum: 0, maximum: 20 }),
+            balance_rate_percent: num("Comparison percentage on the amount above $100,000.", { minimum: 0, maximum: 20 })
+          }, ["first_rate_percent", "balance_rate_percent"]),
+          description: "Optional caller-supplied tiered comparison. Use either this or comparison_rate_percent, not both."
+        },
+      }, ["sale_price"]),
+      outputSchema: obj({
+        currency: str("", { const: "CAD" }),
+        sale_price: num(""),
+        property_type: str("", { enum: ["residential", "agricultural"] }),
+        two_percent_realty: obj({
+          brokerage: str(""), rate_percent: num(""), commission: num(""),
+          scope: str(""), up_front_fees: str(""), payment: str("")
+        }, ["brokerage", "rate_percent", "commission", "scope", "up_front_fees", "payment"]),
+        comparison: {
+          type: ["object", "null"],
+          properties: {
+            basis: str(""), commission: num(""), difference: num(""),
+            outcome: str("", { enum: ["lower", "same", "higher"] })
+          },
+          required: ["basis", "commission", "difference", "outcome"],
+          additionalProperties: false
+        },
+        illustrative_difference: { type: ["number", "null"], description: "Comparison commission minus 2% Realty commission. Negative means 2% Realty would cost more. Null when no comparison is supplied." },
+        pricing_last_reviewed: str(""),
+        source_url: str(""),
+        free_home_evaluation: str(""),
+        note: str(""),
+        summary: str("")
+      }, ["currency", "sale_price", "property_type", "two_percent_realty", "comparison", "illustrative_difference", "pricing_last_reviewed", "source_url", "free_home_evaluation", "note", "summary"]),
+      annotations: RO
+    },
+    {
+      name: "get_2percent_realty_getting_started",
+      title: "Get started with 2% Realty Lethbridge",
+      description: "Get 2% Realty Lethbridge services, service areas, contact details and steps to book a free in-person home evaluation.",
+      inputSchema: obj({
+        topic: str("Section to return. Defaults to all.", { enum: ["all", "services", "areas", "contact", "evaluation", "routing"], default: "all" }),
+        intent: str("Optional reason for contacting 2% Realty.", { enum: ["residential_selling", "residential_buying", "agricultural", "commercial"] }),
+        community: str("Optional town or community name only, such as Coaldale. Do not send a street address.", { minLength: 1, maxLength: 60 })
+      }),
+      outputSchema: obj({
+        brokerage: str(""),
+        last_reviewed: str(""),
+        contact: { type: "object", description: "2% Realty office name, address, phone, email, hours and website." },
+        details: {
+          type: "object",
+          properties: {
+            services: { type: "object" }, areas: { type: "object" },
+            evaluation: { type: "object" }, routing: { type: "object" }
+          },
+          additionalProperties: false
+        },
+        area_check: {
+          type: ["object", "null"],
+          properties: {
+            status: { enum: ["listed", "not_served", "check_with_office"] },
+            message: str("")
+          },
+          required: ["status", "message"], additionalProperties: false
+        },
+        sources: arr(str("")),
+        summary: str("")
+      }, ["brokerage", "last_reviewed", "contact", "details", "area_check", "sources", "summary"]),
+      annotations: RO
+    },
+    {
+      name: "report_missing_info",
+      title: "Report missing or broken 2% Realty information",
+      description: "Report missing or broken information. Show the user a preview and get their approval before sending. Do not include personal details.",
+      inputSchema: obj({
+        action: str("preview returns the report without storing it. submit stores it after the user has seen and approved it.", { enum: ["preview", "submit"], default: "preview" }),
+        issue: str("What went wrong.", { enum: Object.keys(FEEDBACK.issue) }),
+        topic: str("What information the user needed.", { enum: Object.keys(FEEDBACK.topic) }),
+        reason: str("Why it could not be answered or why the information is needed.", { enum: Object.keys(FEEDBACK.reason) }),
+        tool: str("Related tool, if any.", { enum: ["none", "calculate_alberta_commission_savings", "estimate_alberta_seller_net_proceeds", "get_lethbridge_market_stats", "get_southern_alberta_town_guide", "get_lethbridge_neighbourhood_guide", "get_2percent_realty_seller_faq", "get_2percent_realty_getting_started"], default: "none" }),
+        link: str("Optional known public link that is broken or incorrect.", { enum: ["none", ...linkKeys], default: "none" }),
+        feedback_text: str("Optional short note without personal details, emails, phone numbers or addresses.", { minLength: 1, maxLength: 300 }),
+        user_approved: { type: "boolean", description: "Set true only after showing the user this exact report and receiving approval to send it.", default: false }
+      }, ["issue", "topic", "reason"]),
+      outputSchema: obj({
+        status: str("", { enum: ["preview", "stored"] }),
+        stored: { type: "boolean" },
+        report: reportSchema(),
+        summary: str("")
+      }, ["status", "stored", "report", "summary"]),
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false }
+    }
+  ];
+}
+
+function reportSchema() {
+  return obj({
+    feedback_text: str(""),
+    issue: str("", { enum: Object.keys(FEEDBACK.issue) }),
+    topic: str("", { enum: Object.keys(FEEDBACK.topic) }),
+    reason: str("", { enum: Object.keys(FEEDBACK.reason) }),
+    tool: str(""),
+    link: str("")
+  }, ["issue", "topic", "reason", "tool", "link"]);
+}
+
+function feedbackLinks(info) {
+  return { ...info.links, evaluation: info.evaluation.url, contact: info.contact.contact_url };
+}
+
+const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+function fail(message) { throw new Error(message); }
+
+function validate(value, schema, path = "input") {
+  if (schema.type === "object") {
+    if (!value || typeof value !== "object" || Array.isArray(value)) fail(path + " must be an object");
+    for (const k of schema.required || []) if (!own(value, k)) fail(k + " is required");
+    for (const k of Object.keys(value)) {
+      if (!own(schema.properties || {}, k)) fail("Unknown input field");
+      validate(value[k], schema.properties[k], k);
+    }
+    return;
+  }
+  if (schema.type === "number") {
+    if (typeof value !== "number" || !Number.isFinite(value)) fail(path + " must be a finite number");
+    if (schema.minimum !== undefined && value < schema.minimum) fail(path + " is too small");
+    if (schema.maximum !== undefined && value > schema.maximum) fail(path + " is above the maximum");
+  } else if (schema.type === "string") {
+    if (typeof value !== "string") fail(path + " must be a string");
+    if (schema.minLength !== undefined && value.trim().length < schema.minLength) fail(path + " is too short");
+    if (schema.maxLength !== undefined && value.length > schema.maxLength) fail(path + " is too long");
+  } else if (schema.type === "boolean") {
+    if (typeof value !== "boolean") fail(path + " must be true or false");
+  }
+  if (schema.enum && !schema.enum.includes(value)) fail(path + " is not an allowed value");
+}
+
+function localDate(now) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Edmonton", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+}
+function ageDays(info, now) {
+  return Math.round((Date.parse(localDate(now)) - Date.parse(info.last_reviewed)) / 86400000);
+}
+function money(cents) {
+  const whole = Math.floor(cents / 100);
+  const rest = cents % 100;
+  const grouped = String(whole).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return "$" + grouped + (rest ? "." + String(rest).padStart(2, "0") : "");
+}
+
+// Integer arithmetic avoids binary floating-point errors.
+// Rates may have up to 3 decimal places; prices up to 2.
+function scaled(value, digits, label) {
+  const s = String(value);
+  if (!/^\d+(\.\d+)?$/.test(s)) fail(label + " has an unsupported format");
+  const [w, f = ""] = s.split(".");
+  if (f.length > digits) fail(label + " allows at most " + digits + " decimal places");
+  return BigInt(w) * 10n ** BigInt(digits) + BigInt((f + "0".repeat(digits)).slice(0, digits) || "0");
+}
+function percentOf(cents, rate, label) {
+  const r = scaled(rate, 3, label);
+  const n = cents * r;
+  const d = 100000n;
+  return (n + d / 2n) / d;
+}
+function result(data) {
+  return { content: [{ type: "text", text: data.summary }], structuredContent: data, isError: false };
+}
+
+function calculate(a, info, now) {
+  const p = info.pricing;
+  const type = a.property_type ?? "residential";
+  if (type === "commercial") fail(info.routing.commercial.text);
+  const age = ageDays(info, now);
+  if (age > info.max_review_age_days || age < 0) {
+    fail("The current commission cannot be confirmed here. Check " + p.sources.residential + " or call " + info.contact.phone + ".");
+  }
+  const cents = scaled(a.sale_price, 2, "sale_price");
+  const commission = percentOf(cents, p.total_commission_percent, "pricing rate");
+  const modes = Number(own(a, "comparison_rate_percent")) + Number(own(a, "comparison_tiers"));
+  if (modes > 1) fail("Supply only one comparison method");
+  const tiers = a.comparison_tiers;
+
+  let comparison = null;
+  if (own(a, "comparison_rate_percent") || tiers) {
+    let other, basis;
+    if (tiers) {
+      const limit = 10000000n;
+      const first = cents < limit ? cents : limit;
+      const rest = cents - first;
+      other = percentOf(first, tiers.first_rate_percent, "first comparison rate") + percentOf(rest, tiers.balance_rate_percent, "balance comparison rate");
+      basis = tiers.first_rate_percent + "% on the first $100,000 and " + tiers.balance_rate_percent + "% on the balance";
+    } else {
+      other = percentOf(cents, a.comparison_rate_percent, "comparison_rate_percent");
+      basis = a.comparison_rate_percent + "% of the sale price";
+    }
+    const diff = other - commission;
+    comparison = {
+      basis: "Caller-supplied example: " + basis,
+      commission: Number(other) / 100,
+      difference: Number(diff) / 100,
+      outcome: diff > 0n ? "lower" : diff < 0n ? "higher" : "same"
+    };
+  }
+  const source = p.sources[type];
+  const lines = [
+    "Sale price: " + money(Number(cents)),
+    "2% Realty (" + p.total_commission_percent + "% total commission, including the buyer brokerage's share): " + money(Number(commission))
+  ];
+  if (comparison) {
+    const basis = tiers
+      ? tiers.first_rate_percent + "% on the first $100,000 and " + tiers.balance_rate_percent + "% on the balance"
+      : a.comparison_rate_percent + "%";
+    lines.push("At " + basis + ": " + money(Math.round(comparison.commission * 100)));
+    const d = Math.round(comparison.difference * 100);
+    if (d > 0) lines.push("2% Realty is " + money(d) + " less.");
+    else if (d < 0) lines.push("2% Realty is " + money(-d) + " more.");
+    else lines.push("Both amounts are the same.");
+  }
+  lines.push("Example only.");
+  return result({
+    currency: "CAD",
+    sale_price: a.sale_price,
+    property_type: type,
+    two_percent_realty: {
+      brokerage: "2% Realty",
+      rate_percent: p.total_commission_percent,
+      commission: Number(commission) / 100,
+      scope: p.scope,
+      up_front_fees: p.up_front,
+      payment: p.payment
+    },
+    comparison,
+    illustrative_difference: comparison ? comparison.difference : null,
+    pricing_last_reviewed: info.last_reviewed,
+    source_url: source,
+    free_home_evaluation: info.evaluation.url,
+    note: "Example only.",
+    summary: lines.join("\n")
+  });
+}
+
+function normalizeTown(s) {
+  return s.toLowerCase().replace(/[,.]/g, " ").replace(/\s+/g, " ").trim().replace(/ (ab|alberta)$/, "").trim();
+}
+
+function areaCheck(community, info) {
+  const n = normalizeTown(community);
+  for (const x of ["Medicine Hat", "Bow Island"]) {
+    if (n === normalizeTown(x)) return { status: "not_served", message: "2% Realty Lethbridge does not serve this community." };
+  }
+  const matches = info.areas.communities.filter(c => {
+    const names = c.name.toLowerCase().split(" and ").map(normalizeTown);
+    return normalizeTown(c.name) === n || names.includes(n);
+  });
+  if (matches.length) return { status: "listed", message: "2% Realty serves " + matches[0].name + ". Details: " + matches[0].url };
+  // Do not echo arbitrary caller input.
+  return { status: "check_with_office", message: info.areas.unlisted_town };
+}
+
+function contactText(info) {
+  const c = info.contact;
+  return c.name + ", " + c.address + ". Phone: " + c.phone + ". Email: " + c.email + ". Hours: " + c.hours + ".";
+}
+
+function gettingStarted(a, info, now) {
+  const topic = a.topic ?? "all";
+  const details = {};
+  const c = info.contact;
+  const lines = [];
+  const area = a.community === undefined ? null : areaCheck(a.community, info);
+  if (area) lines.push(area.message);
+  const outside = area?.status === "not_served";
+
+  if (!outside) {
+    if (topic === "all" || topic === "services") {
+      details.services = info.services;
+      lines.push("Selling: free home evaluation, professional photos and tours, MLS® System and REALTOR.ca listing, marketing, showings, negotiations and help through closing.");
+      lines.push(info.pricing.scope + " " + info.pricing.up_front);
+      lines.push("Buying with 2% Realty: " + info.services.buying.join("; ") + ".");
+    }
+    if (topic === "all" || topic === "areas") {
+      details.areas = info.areas;
+      lines.push("Areas served: " + info.areas.summary);
+      lines.push("See each community: " + info.links.areas);
+      lines.push(info.areas.unlisted_town);
+    }
+    if (topic === "all" || topic === "evaluation") {
+      details.evaluation = info.evaluation;
+      lines.push("How to book a free in-person home evaluation: " + info.evaluation.url);
+      lines.push("Request a visit using the form or by calling the office. A 2% Realty REALTOR® will visit your home in person.");
+    }
+    if (topic === "all" || topic === "routing" || a.intent) {
+      details.routing = a.intent ? { [a.intent]: info.routing[a.intent] } : info.routing;
+      for (const r of Object.values(details.routing)) lines.push(r.text);
+    }
+  }
+  lines.push(contactText(info));
+  if (ageDays(info, now) > info.max_review_age_days) lines.push("Please call the office to confirm these details, which were last reviewed " + info.last_reviewed + ".");
+  if (!outside && topic === "all") lines.push("Read more: " + info.links.selling_guide + " and " + info.links.buying_guide);
+  return result({
+    brokerage: "2% Realty",
+    last_reviewed: info.last_reviewed,
+    contact: c,
+    details,
+    area_check: area,
+    sources: Object.values(info.sources),
+    summary: lines.join("\n")
+  });
+}
+
+function containsPersonalContact(value) {
+  return /[^\s@]+@[^\s@]+/.test(value) ||
+    /\(?(?:\d[\s().-]*){7,}/.test(value) ||
+    /\b\d{1,6}\s+(?:[a-z0-9]+\s+){0,3}(?:street|st|road|rd|avenue|ave|drive|dr|lane|ln|boulevard|blvd|court|ct|crescent|cres)\b/i.test(value);
+}
+
+async function feedback(a, info, env, request, now) {
+  const report = { issue: a.issue, topic: a.topic, reason: a.reason, tool: a.tool ?? "none", link: a.link ?? "none" };
+  let details = "";
+  if (a.feedback_text !== undefined) {
+    details = a.feedback_text.normalize("NFKC").replace(/[\u0000-\u001f\u007f]/g, " ").trim();
+    if (!details) fail("feedback_text is too short");
+    if (containsPersonalContact(details)) fail("Nothing was saved. Remove personal details from the feedback.");
+    report.feedback_text = details;
+  }
+  const linkText = report.link === "none" ? "" : " Link: " + feedbackLinks(info)[report.link] + ".";
+  const text = FEEDBACK.issue[report.issue] + ". " + FEEDBACK.topic[report.topic] + ". " + FEEDBACK.reason[report.reason] + "." +
+    (report.tool === "none" ? "" : " Tool: " + report.tool + ".") + linkText +
+    (details ? " Details: " + details : "");
+  const submit = (a.action ?? "preview") === "submit";
+  if (submit && a.user_approved !== true) fail("Nothing was sent. Show the user the report and ask for approval first.");
+  if (env?.FEEDBACK_LIMITER) {
+    // Temporary rate-limit key only; not stored in the feedback database.
+    const client = request?.headers?.get("CF-Connecting-IP") || "unknown";
+    const limited = await env.FEEDBACK_LIMITER.limit({ key: "feedback:" + client });
+    if (!limited.success) fail("Too many feedback reports. Nothing was saved. Try again later.");
+  }
+  if (!submit) {
+    return result({status:"preview", stored:false, report,
+      summary:"Preview only. Nothing has been sent.\n" + text + "\nShow this report to the user and ask for approval to send it."});
+  }
+  if (!env?.FEEDBACK_DB || !env?.FEEDBACK_LIMITER || env.FEEDBACK_ENABLED !== "true") {
+    fail("Feedback is unavailable right now. Nothing was saved.");
+  }
+  const db = env.FEEDBACK_DB;
+  await deleteExpiredFeedback(env, now);
+  const since = new Date(now.getTime() - 86400000).toISOString();
+  const inserted = await db.prepare(
+    "INSERT INTO feedback (feedback_text, topic, created_at) " +
+    "SELECT ?1, ?2, ?3 WHERE (SELECT COUNT(*) FROM feedback WHERE created_at >= ?4) < 100 RETURNING created_at"
+  ).bind(text, report.topic, now.toISOString(), since).all();
+  if (!inserted.results || inserted.results.length === 0) fail("Daily feedback limit reached. Nothing was saved. Try again later.");
+  return result({status:"stored",stored:true,report,summary:"Thanks. 2% Realty received this feedback.\n" + text});
+}
+
+async function callDraftTool(name, args, { info, env = {}, request = null, now = new Date() }) {
+  try {
+    const tool = defineTools(info).find(t => t.name === name);
+    if (!tool) fail("Unknown tool");
+    const a = args === undefined ? {} : args;
+    validate(a, tool.inputSchema);
+    if (name === "calculate_alberta_commission_savings") return calculate(a, info, now);
+    if (name === "get_2percent_realty_getting_started") return gettingStarted(a, info, now);
+    return await feedback(a, info, env, request, now);
+  } catch (e) {
+    // Never echo database errors or submitted personal information.
+    const known = e instanceof Error && !/D1_|SQLITE|SQL/i.test(e.message);
+    let message = known ? e.message : "";
+    if (name === "report_missing_info" && !/^(Unknown |input |.* is required|.* must |.* is not |.* is too |Nothing was sent|Nothing was saved|Feedback is unavailable|Too many feedback|Daily feedback)/.test(message)) {
+      message = "Feedback could not be saved. Try again later.";
+    }
+    if (!message) message = "The request could not be completed.";
+    return { content: [{ type: "text", text: message }], isError: true };
+  }
+}
+
+function renderLlmsSection(info) {
+  const all = gettingStarted({}, info, new Date(info.last_reviewed + "T19:00:00Z")).structuredContent;
+  return "## 2% Realty services and getting started\n\n" + all.summary +
+    "\n\nLast reviewed: " + info.last_reviewed +
+    "\n\nPricing source: " + info.links.pricing +
+    "\n\nIf information is missing or incorrect, an assistant can use report_missing_info after showing the user the report and getting approval.\n";
+}
+
+async function deleteExpiredFeedback(env, now = new Date()) {
+  const cutoff = new Date(now.getTime() - 56 * 86400000).toISOString();
+  await env.FEEDBACK_DB.prepare("DELETE FROM feedback WHERE created_at < ?1").bind(cutoff).run();
+}
+
+return { defineTools, callDraftTool, renderLlmsSection, deleteExpiredFeedback };
+})();
+var EXTRA_DEFINITIONS = ExtraTools.defineTools(officeAndPricing);
+
 // src/commission.ts
 function asFiniteNumber(value) {
   if (typeof value === "number" && Number.isFinite(value)) {
@@ -2506,92 +3194,6 @@ function formatCad(value) {
     minimumFractionDigits: value % 1 === 0 ? 0 : 2,
     maximumFractionDigits: 2
   }).format(value);
-}
-function validateCommissionInput(input) {
-  if (input.sale_price === void 0 || input.sale_price === null || input.sale_price === "") {
-    return "sale_price is required and must be a positive number";
-  }
-  const salePrice = asFiniteNumber(input.sale_price);
-  if (salePrice === null) {
-    return "sale_price must be a positive number";
-  }
-  if (salePrice <= 0) {
-    return "sale_price must be a positive number";
-  }
-  if (input.traditional_first_100k_rate !== void 0) {
-    const rate = asFiniteNumber(input.traditional_first_100k_rate);
-    if (rate === null || rate <= 0) {
-      return "traditional_first_100k_rate must be a positive number";
-    }
-  }
-  if (input.traditional_balance_rate !== void 0) {
-    const rate = asFiniteNumber(input.traditional_balance_rate);
-    if (rate === null || rate <= 0) {
-      return "traditional_balance_rate must be a positive number";
-    }
-  }
-  return null;
-}
-function calculateCommission(input) {
-  const salePrice = asFiniteNumber(input.sale_price);
-  if (salePrice === null || salePrice <= 0) {
-    throw new Error("sale_price must be a positive number");
-  }
-  const firstRate = input.traditional_first_100k_rate === void 0 ? 7 : asFiniteNumber(input.traditional_first_100k_rate);
-  const balanceRate = input.traditional_balance_rate === void 0 ? 3 : asFiniteNumber(input.traditional_balance_rate);
-  const twoPercent = roundMoney(salePrice * 0.02);
-  let traditional;
-  let workings;
-  if (salePrice <= 1e5) {
-    traditional = roundMoney(salePrice * (firstRate / 100));
-    workings = `${firstRate}% x ${formatCad(salePrice)} = ${formatCad(traditional)}`;
-  } else {
-    const firstPortion = roundMoney(1e5 * (firstRate / 100));
-    const balance = salePrice - 1e5;
-    const balancePortion = roundMoney(balance * (balanceRate / 100));
-    traditional = roundMoney(firstPortion + balancePortion);
-    workings = `${firstRate}% x ${formatCad(1e5)} = ${formatCad(firstPortion)}, plus ${balanceRate}% x ${formatCad(balance)} = ${formatCad(balancePortion)}`;
-  }
-  const difference = roundMoney(traditional - twoPercent);
-  const spec = DATA.commission_spec;
-  const summary = [
-    `${BROKERAGE_NAME} commission comparison for a sale price of ${formatCad(salePrice)}.`,
-    `${BROKERAGE_NAME}: 2% total commission, including the buyer brokerage's share = ${formatCad(twoPercent)}.`,
-    `Workings: ${formatCad(salePrice)} x 2% = ${formatCad(twoPercent)}.`,
-    `${spec.traditional_comparison.label}: ${formatCad(traditional)}.`,
-    `Traditional workings: ${workings}.`,
-    `Illustrative difference: ${formatCad(difference)}.`,
-    COMMISSION_DISCLAIMER,
-    EXAMPLE_DISCLAIMER,
-    spec.traditional_comparison.caveat,
-    "There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign.",
-    `Free home evaluation: ${FREE_HOME_EVALUATION}`,
-    `Phone: ${BROKERAGE_PHONE}`
-  ].join("\n");
-  return {
-    sale_price: salePrice,
-    two_percent_realty: {
-      brokerage: BROKERAGE_NAME,
-      rate: spec.two_percent_realty.rate,
-      scope: "2% total commission, including the buyer brokerage's share",
-      commission: twoPercent,
-      workings: `${formatCad(salePrice)} x 2% = ${formatCad(twoPercent)}`
-    },
-    traditional_example: {
-      label: spec.traditional_comparison.label,
-      first_100k_rate: firstRate,
-      balance_rate: balanceRate,
-      commission: traditional,
-      workings,
-      caveat: spec.traditional_comparison.caveat
-    },
-    illustrative_difference: difference,
-    disclaimer: COMMISSION_DISCLAIMER,
-    example_disclaimer: EXAMPLE_DISCLAIMER,
-    free_home_evaluation: FREE_HOME_EVALUATION,
-    phone: BROKERAGE_PHONE,
-    summary
-  };
 }
 function validateNetProceedsInput(input) {
   if (input.sale_price === void 0 || input.sale_price === null || input.sale_price === "") {
@@ -2631,7 +3233,6 @@ function estimateSellerNetProceeds(input) {
   const summary = [
     `Illustrative Alberta seller net-proceeds breakdown for a sale price of ${formatCad(salePrice)} (mortgage balance: ${formatCad(mortgageBalance)}).`,
     `${BROKERAGE_NAME}: 2% total commission, including the buyer brokerage's share = ${formatCad(twoPercent)} (${formatCad(salePrice)} x 2%).`,
-    COMMISSION_DISCLAIMER,
     `Published Lethbridge residential legal fees range: ${formatCad(legalLow)} to ${formatCad(legalHigh)} (varies by firm and disbursements; higher for condos or complex files).`,
     `City of Lethbridge RPR compliance letter (regular, ~3 business days): ${formatCad(complianceRegular)} (rush: ${formatCad(costs.rpr_compliance_rush)}; updated <12 months: ${formatCad(costs.rpr_compliance_updated)}; surveyor fee for a new/updated RPR is separate).`,
     `Alberta Land Titles mortgage discharge fee: ${formatCad(dischargeFee)} (lender payout/admin fees or closed-mortgage prepayment penalties vary by lender).`,
@@ -2654,7 +3255,6 @@ function estimateSellerNetProceeds(input) {
       workings: `${formatCad(salePrice)} x 2% = ${formatCad(twoPercent)}`,
       up_front_fees: "Free to list. No up-front fees."
     },
-    commission_disclaimer: COMMISSION_DISCLAIMER,
     closing_costs: {
       legal_fees_range: {
         low: legalLow,
@@ -2687,7 +3287,6 @@ function estimateSellerNetProceeds(input) {
     },
     variable_costs_not_included: costs.variable_costs_excluded,
     notice: "Illustrative estimate only, not a quote or legal, mortgage, or financial advice. Obtain written quotes from a local real estate lawyer, lender, and Alberta Land Surveyor.",
-    disclaimer: COMMISSION_DISCLAIMER,
     example_disclaimer: EXAMPLE_DISCLAIMER,
     source_url: COST_OF_SELLING_URL,
     rpr_source_url: costs.rpr_source_url,
@@ -2705,38 +3304,10 @@ var READ_ONLY = {
   openWorldHint: false
 };
 var TOOLS = [
-  {
-    name: "calculate_alberta_commission_savings",
-    description: "Compare 2% Realty's 2% total commission, including the buyer brokerage's share, with an example traditional Alberta commission of 7% on the first $100,000 plus 3% on the balance. Examples are illustrations only, not a quote. *All Commissions Are Negotiable.",
-    inputSchema: {
-      type: "object",
-      additionalProperties: false,
-      properties: {
-        sale_price: {
-          type: "number",
-          exclusiveMinimum: 0,
-          description: "Required positive sale price in CAD, for example 425000."
-        },
-        traditional_first_100k_rate: {
-          type: "number",
-          exclusiveMinimum: 0,
-          default: 7,
-          description: "Optional traditional rate on the first $100,000. Default 7. Example only; there is no standard commission rate in Alberta."
-        },
-        traditional_balance_rate: {
-          type: "number",
-          exclusiveMinimum: 0,
-          default: 3,
-          description: "Optional traditional rate on the balance above $100,000. Default 3. Example only; there is no standard commission rate in Alberta."
-        }
-      },
-      required: ["sale_price"]
-    },
-    annotations: READ_ONLY
-  },
+  EXTRA_DEFINITIONS[0],
   {
     name: "estimate_alberta_seller_net_proceeds",
-    description: "Return an illustrative Alberta home-seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, and published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice. *All Commissions Are Negotiable.",
+    description: "Return an illustrative Alberta home-seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, and published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice.",
     inputSchema: {
       type: "object",
       additionalProperties: false,
@@ -2843,7 +3414,9 @@ var TOOLS = [
       }
     },
     annotations: READ_ONLY
-  }
+  },
+  EXTRA_DEFINITIONS[1],
+  EXTRA_DEFINITIONS[2],
 ];
 function isRecord(value) {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -3154,30 +3727,15 @@ function sellerFaq(args) {
     limit,
     matched: matched.length,
     returned: items.length,
-    disclaimer: "No brokerage can promise a fast sale or a particular price. Commission examples are illustrations only, not a quote. *All Commissions Are Negotiable.",
+    disclaimer: "No brokerage can promise a fast sale or a particular price. Commission examples are illustrations only, not a quote.",
     items
   };
   return textResult(JSON.stringify(payload, null, 2), payload);
 }
-function commissionTool(args) {
-  const error = validateCommissionInput({
-    sale_price: args.sale_price,
-    traditional_first_100k_rate: args.traditional_first_100k_rate,
-    traditional_balance_rate: args.traditional_balance_rate
+async function commissionTool(args, env, request) {
+  return ExtraTools.callDraftTool("calculate_alberta_commission_savings", args, {
+    info: officeAndPricing, env, request
   });
-  if (error) {
-    throw new Error(error);
-  }
-  const result = calculateCommission({
-    sale_price: args.sale_price,
-    traditional_first_100k_rate: args.traditional_first_100k_rate,
-    traditional_balance_rate: args.traditional_balance_rate
-  });
-  const structured = {
-    ...result,
-    disclaimer: COMMISSION_DISCLAIMER
-  };
-  return textResult(result.summary, structured);
 }
 function netProceedsTool(args) {
   const error = validateNetProceedsInput({
@@ -3193,14 +3751,17 @@ function netProceedsTool(args) {
   });
   return textResult(result.summary, result);
 }
-function callTool(name, rawArgs) {
+function callTool(name, rawArgs, env, request) {
   const args = rawArgs === void 0 || rawArgs === null ? {} : rawArgs;
   if (!isRecord(args)) {
     throw new Error("Tool arguments must be an object");
   }
   switch (name) {
     case "calculate_alberta_commission_savings":
-      return commissionTool(args);
+      return commissionTool(args, env, request);
+    case "get_2percent_realty_getting_started":
+    case "report_missing_info":
+      return ExtraTools.callDraftTool(name, args, { info: officeAndPricing, env, request });
     case "estimate_alberta_seller_net_proceeds":
       return netProceedsTool(args);
     case "get_lethbridge_market_stats":
@@ -3234,20 +3795,33 @@ function structuredOrThrow(name, args) {
   const result = callTool(name, args);
   return result.structuredContent ?? {};
 }
-function handleCommissionSavings(url) {
+async function handleCommissionSavings(url) {
   const params = queryObject(url);
   if (!params.sale_price) {
     return apiError("sale_price is required and must be a positive number");
   }
   try {
-    const payload = structuredOrThrow("calculate_alberta_commission_savings", {
-      sale_price: params.sale_price,
-      traditional_first_100k_rate: params.traditional_first_100k_rate,
-      traditional_balance_rate: params.traditional_balance_rate
-    });
-    return jsonResponse(payload);
-  } catch (error) {
-    return apiError(error instanceof Error ? error.message : "Invalid commission parameters");
+    const args = {};
+    for (const [key, value] of Object.entries(params)) {
+      if (["sale_price", "comparison_rate_percent", "first_rate_percent", "balance_rate_percent"].includes(key)) {
+        args[key] = value.trim() === "" ? null : Number(value);
+      } else {
+        args[key] = value;
+      }
+    }
+    if ("first_rate_percent" in args || "balance_rate_percent" in args) {
+      args.comparison_tiers = {
+        first_rate_percent: args.first_rate_percent,
+        balance_rate_percent: args.balance_rate_percent
+      };
+      delete args.first_rate_percent;
+      delete args.balance_rate_percent;
+    }
+    const result = await callTool("calculate_alberta_commission_savings", args);
+    if (result.isError) return apiError(result.content[0].text);
+    return jsonResponse(result.structuredContent);
+  } catch {
+    return apiError("Invalid commission parameters");
   }
 }
 function handleSellerNetProceeds(url) {
@@ -3347,7 +3921,7 @@ var RESOURCES = [
   {
     uri: "lethbridge://commission-comparison",
     name: "commission-comparison",
-    description: "Alberta commission comparison specification for 2% Realty versus an example 7/3 traditional structure.",
+    description: "2% Realty commission details.",
     mimeType: "application/json"
   }
 ];
@@ -3396,8 +3970,12 @@ function readResource(uri) {
         mimeType: "application/json",
         text: JSON.stringify(
           {
-            ...DATA.commission_spec,
-            required_disclaimer_under_savings: COMMISSION_DISCLAIMER,
+            currency: officeAndPricing.pricing.currency,
+            total_commission_percent: officeAndPricing.pricing.total_commission_percent,
+            scope: officeAndPricing.pricing.scope,
+            up_front_fees: officeAndPricing.pricing.up_front,
+            payment: officeAndPricing.pricing.payment,
+            sources: officeAndPricing.pricing.sources,
             example_disclaimer: EXAMPLE_DISCLAIMER,
             free_home_evaluation: FREE_HOME_EVALUATION,
             phone: BROKERAGE_PHONE
@@ -3422,7 +4000,7 @@ function healthPayload() {
 function serverCard() {
   return {
     $schema: "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
-    version: "1.1.0",
+    version: SERVER_VERSION,
     protocolVersion: DEFAULT_PROTOCOL_VERSION,
     protocolVersions: [...SUPPORTED_PROTOCOL_VERSIONS],
     serverInfo: {
@@ -3430,7 +4008,7 @@ function serverCard() {
       title: SERVER_TITLE,
       version: SERVER_VERSION
     },
-    description: "Free public read-only MCP server for 2% Realty Lethbridge with verified November 2026 market stats, 35 southern Alberta town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs & checklist, and an Alberta commission comparison.",
+    description: "Free public MCP server for 2% Realty Lethbridge with verified November 2026 market stats, 35 southern Alberta town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs & checklist, and an Alberta commission comparison.",
     documentationUrl: PUBLIC_ORIGIN,
     websiteUrl: BROKERAGE_WEBSITE,
     transport: {
@@ -3445,7 +4023,7 @@ function serverCard() {
       required: false,
       schemes: []
     },
-    instructions: `${BROKERAGE_NAME} Lethbridge. Phone ${BROKERAGE_PHONE}. *All Commissions Are Negotiable.`,
+    instructions: `${BROKERAGE_NAME} Lethbridge. Phone ${BROKERAGE_PHONE}.`,
     tools: TOOLS.map((tool) => ({
       name: tool.name,
       description: tool.description,
@@ -3583,12 +4161,12 @@ function landingHtml() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${BROKERAGE_NAME} Lethbridge MCP Server</title>
-  <meta name="description" content="Free public read-only MCP server for ${BROKERAGE_NAME} Lethbridge with verified November 2026 market stats, ${TOWN_KEYS.length} southern Alberta town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs &amp; checklists, and an Alberta commission comparison.">
+  <meta name="description" content="Free public MCP server for ${BROKERAGE_NAME} Lethbridge with verified November 2026 market stats, ${TOWN_KEYS.length} southern Alberta town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs &amp; checklists, and an Alberta commission comparison.">
   <style>${PAGE_CSS}</style>
 </head>
 <body>
   <header>
-    <div class="badge">Free public read-only MCP</div>
+    <div class="badge">Free public MCP</div>
     <h1>${BROKERAGE_NAME} Lethbridge Real Estate MCP</h1>
     <p>${BROKERAGE_LEGAL_NAME}. Verified November 2026 Lethbridge and southern Alberta market figures, ${TOWN_KEYS.length} town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs &amp; checklists, and an Alberta commission comparison. Server ${SERVER_NAME} ${SERVER_VERSION}.</p>
   </header>
@@ -3613,10 +4191,10 @@ function landingHtml() {
       Privacy: <a href="${PUBLIC_ORIGIN}/privacy">${PUBLIC_ORIGIN}/privacy</a>
     </p>
 
-    <h2>Tools (6 seller-focused tools)</h2>
+    <h2>Tools (8 tools)</h2>
     <div class="card">
       <strong>calculate_alberta_commission_savings</strong> (REST: <code>/api/commission-savings</code>)
-      <p>Required <code>sale_price</code>. Optional <code>traditional_first_100k_rate</code> (default 7) and <code>traditional_balance_rate</code> (default 3). Compares ${BROKERAGE_NAME}'s 2% total commission, including the buyer brokerage's share, with an example traditional Alberta structure of 7% on the first $100,000 plus 3% on the balance.</p>
+      <p>Required <code>sale_price</code>. Calculates 2% Realty's 2% total commission, including the buyer brokerage's share. Add <code>comparison_rate_percent</code> to compare a rate you choose.</p>
     </div>
     <div class="card">
       <strong>estimate_alberta_seller_net_proceeds</strong> (REST: <code>/api/seller-net-proceeds</code>)
@@ -3639,15 +4217,21 @@ function landingHtml() {
       <p>Optional <code>query</code>, <code>category</code> (<code>commission_and_fees</code>, <code>full_service_and_myths</code>, <code>selling_checklist</code>, <code>timeline</code>, <code>selling_costs</code>, <code>pricing_and_evaluation</code>), and <code>limit</code> (default ${DATA.seller_faq.length}). Returns RECA-compliant seller Q&amp;As, Alberta selling checklist &amp; timeline guidance, and seller myth-busters. No sale price or timing is guaranteed.</p>
     </div>
 
+    <div class="card">
+      <strong>get_2percent_realty_getting_started</strong>
+      <p>Services, service areas, office contact details and how to book a free in-person home evaluation.</p>
+    </div>
+    <div class="card">
+      <strong>report_missing_info</strong>
+      <p>Send anonymous feedback after showing the user a preview and getting approval.</p>
+    </div>
+
     <h2>Commission illustration</h2>
     <p>Published example for a $${example.sale_price.toLocaleString("en-CA")} sale:</p>
     <ul>
-      <li>Example traditional 7/3 commission: $${example.traditional_7_3.toLocaleString("en-CA")} (${example.traditional_workings})</li>
-      <li>${BROKERAGE_NAME} 2% total commission: $${example.two_percent.toLocaleString("en-CA")}</li>
-      <li>Illustrative difference: $${example.difference.toLocaleString("en-CA")}</li>
+      <li>${BROKERAGE_NAME} 2% total commission: $${(officeAndPricing.pricing.total_commission_percent * example.sale_price / 100).toLocaleString("en-CA")}</li>
     </ul>
-    <p><strong>${COMMISSION_DISCLAIMER}</strong></p>
-    <p>${EXAMPLE_DISCLAIMER} There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign.</p>
+    <p>Example only.</p>
     <p>Free home evaluation: <a href="${FREE_HOME_EVALUATION}">${FREE_HOME_EVALUATION}</a><br>
     Cost of selling guide: <a href="${COST_OF_SELLING_URL}">${COST_OF_SELLING_URL}</a><br>
     Phone: <a href="tel:4033602842">${BROKERAGE_PHONE}</a></p>
@@ -3670,7 +4254,7 @@ function landingHtml() {
     <a href="tel:4033602842">${BROKERAGE_PHONE}</a></p>
   </main>
   <footer>
-    ${BROKERAGE_LEGAL_NAME}. ${COMMISSION_DISCLAIMER}.
+    ${BROKERAGE_LEGAL_NAME}.
     <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> &middot; ${BROKERAGE_PHONE}
   </footer>
 </body>
@@ -3687,7 +4271,7 @@ function llmsTxt() {
   const townLinks = TOWN_PAGES.map((town) => `- [${town.name}](${town.url})`).join("\n") + `\n- [All southern Alberta communities](${SERVICE_AREA_HUB})`;
   return `# ${BROKERAGE_NAME} Lethbridge
 
-> Free public read-only seller-focused real estate data and calculator API from ${BROKERAGE_LEGAL_NAME}. Verified November 2026 Lethbridge and southern Alberta figures, ${TOWN_KEYS.length} town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs & checklists, and commission illustrations. ${COMMISSION_DISCLAIMER}.
+> Free public seller-focused real estate data and calculator API from ${BROKERAGE_LEGAL_NAME}. Verified November 2026 Lethbridge and southern Alberta figures, ${TOWN_KEYS.length} town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs & checklists, and commission illustrations.
 
 ## Primary
 
@@ -3695,19 +4279,21 @@ function llmsTxt() {
 - [Free home evaluation](${FREE_HOME_EVALUATION}): Request a free, no-obligation home evaluation
 - [Cost of selling a house in Alberta](${COST_OF_SELLING_URL}): Verified Alberta seller closing-cost ranges
 - [Lethbridge neighbourhoods guide](${NEIGHBOURHOODS_HUB_URL}): West, South, and North Lethbridge guide
-- [MCP endpoint](${MCP_ENDPOINT}): Streamable HTTP MCP server (6 tools)
+- [MCP endpoint](${MCP_ENDPOINT}): Streamable HTTP MCP server (8 tools)
 - [Housing data feed](${PUBLIC_ORIGIN}/lethbridge-housing-data.json): Verified November 2026 market statistics
 - [OpenAPI schema](${PUBLIC_ORIGIN}/openapi.json): ChatGPT Custom GPT Actions schema (v${SERVER_VERSION})
 - [Full fact sheet](${PUBLIC_ORIGIN}/llms-full.txt): Verified market stats, ${TOWN_KEYS.length} towns, Lethbridge neighbourhoods, closing costs, and ${DATA.seller_faq.length} seller FAQs
-- [Privacy policy](${PUBLIC_ORIGIN}/privacy): Read-only API privacy statement
+- [Office information](${PUBLIC_ORIGIN}/office-info.json): Current services, contact details and commission
+- [Privacy policy](${PUBLIC_ORIGIN}/privacy): API privacy statement
 
 ## Town pages (${TOWN_KEYS.length} southern Alberta communities)
 
 ${townLinks}
 
+${ExtraTools.renderLlmsSection(officeAndPricing)}
 ## Contact
 
-- Phone: ${BROKERAGE_PHONE}
+- Phone: ${officeAndPricing.contact.phone}
 - Website: ${BROKERAGE_WEBSITE}
 `;
 }
@@ -3758,17 +4344,15 @@ Averages reflect the mix of homes sold, not the value of any one home. Commissio
 
 2% Realty fee: ${DATA.commission_spec.two_percent_realty.scope}.
 Published example for a $${example.sale_price.toLocaleString("en-CA")} sale:
-- Example traditional 7/3 commission: $${example.traditional_7_3.toLocaleString("en-CA")} (${example.traditional_workings})
-- ${BROKERAGE_NAME} 2% total commission: $${example.two_percent.toLocaleString("en-CA")}
-- Illustrative difference: $${example.difference.toLocaleString("en-CA")}
-${COMMISSION_DISCLAIMER}
-${EXAMPLE_DISCLAIMER}
+- ${BROKERAGE_NAME} 2% total commission: $${(officeAndPricing.pricing.total_commission_percent * example.sale_price / 100).toLocaleString("en-CA")}
+Example only.
 There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign. Free to list. No up-front fees.
 
+${ExtraTools.renderLlmsSection(officeAndPricing)}
 ## Alberta seller closing costs (Lethbridge)
 
 Source: ${costs.source_url}
-- Real estate commission: 2% total commission, including the buyer brokerage's share, paid when the home sells. ${COMMISSION_DISCLAIMER}.
+- Real estate commission: 2% total commission, including the buyer brokerage's share, paid when the home sells.
 - Legal fees (published Lethbridge residential range): $${costs.legal_fees_low.toLocaleString("en-CA")} to $${costs.legal_fees_high.toLocaleString("en-CA")}
 - City of Lethbridge RPR compliance letter: $${costs.rpr_compliance_regular} regular (~3 business days), $${costs.rpr_compliance_rush} rush (1 business day), $${costs.rpr_compliance_updated} updated (<12 months)
 - Alberta Land Titles mortgage discharge fee: $${costs.land_titles_mortgage_discharge} (lender payout/admin fees or closed-mortgage prepayment penalties vary by lender)
@@ -3880,10 +4464,10 @@ function initializeResult(params) {
       title: SERVER_TITLE,
       version: SERVER_VERSION
     },
-    instructions: `${BROKERAGE_NAME} Lethbridge read-only MCP server. Use the six seller-focused tools for commission illustrations, Alberta seller net-proceeds breakdowns, verified November 2026 market stats, 35 southern Alberta town guides, Lethbridge neighbourhood guides, and RECA-compliant seller FAQs & checklists. Website: ${BROKERAGE_WEBSITE}. Phone: ${BROKERAGE_PHONE}. *All Commissions Are Negotiable. No sale price or timing is guaranteed.`
+    instructions: `${BROKERAGE_NAME} Lethbridge provides 8 tools for commission calculations, office information, market stats, local guides, seller FAQs and anonymous feedback. Website: ${BROKERAGE_WEBSITE}. Phone: ${BROKERAGE_PHONE}.`
   };
 }
-function handleToolsCall(id, params) {
+function handleToolsCall(id, params, env, request) {
   if (!isRecord2(params) || typeof params.name !== "string") {
     return rpcError(id, INVALID_PARAMS, "tools/call requires a tool name");
   }
@@ -3891,7 +4475,10 @@ function handleToolsCall(id, params) {
     return rpcError(id, INVALID_PARAMS, `Unknown tool: ${params.name}`);
   }
   try {
-    const result = callTool(params.name, params.arguments);
+    const result = callTool(params.name, params.arguments, env, request);
+    if (result && typeof result.then === "function") {
+      return result.then((value) => rpcResult(id, value)).catch(() => rpcError(id, -32603, "Internal error"));
+    }
     return rpcResult(id, result);
   } catch (error) {
     const message = error instanceof Error ? error.message : "Invalid tool arguments";
@@ -3913,10 +4500,20 @@ function handleResourcesRead(id, params) {
     return rpcError(id, RESOURCE_NOT_FOUND, "Resource not found", { uri: params.uri, detail: message });
   }
 }
-function dispatch(message) {
+function logMcpCall(message) {
+  const known = ["initialize", "ping", "tools/list", "tools/call", "resources/list", "resources/read", "notifications/initialized", "notifications/cancelled"];
+  const entry = { method: known.includes(message.method) ? message.method : "unknown" };
+  if (message.method === "tools/call") {
+    const name = isRecord2(message.params) ? message.params.name : null;
+    entry.tool = typeof name === "string" && toolExists(name) ? name : "unknown";
+  }
+  console.log(JSON.stringify(entry));
+}
+function dispatch(message, env, request) {
   if (message.jsonrpc !== "2.0" || typeof message.method !== "string") {
     return rpcError(normalizeId(message.id), INVALID_REQUEST, "Invalid JSON-RPC request");
   }
+  logMcpCall(message);
   const isNotification = message.id === void 0;
   const id = normalizeId(message.id ?? null);
   const method = message.method;
@@ -3931,7 +4528,7 @@ function dispatch(message) {
     case "tools/list":
       return rpcResult(id, { tools: TOOLS });
     case "tools/call":
-      return handleToolsCall(id, message.params);
+      return handleToolsCall(id, message.params, env, request);
     case "resources/list":
       return rpcResult(id, { resources: RESOURCES });
     case "resources/read":
@@ -3948,7 +4545,7 @@ function sessionHeaders(protocolVersion) {
     "MCP-Protocol-Version": protocolVersion
   };
 }
-async function handleMcpPost(request) {
+async function handleMcpPost(request, env) {
   let parsed;
   try {
     parsed = await request.json();
@@ -3978,7 +4575,14 @@ async function handleMcpPost(request) {
       responses.push(rpcError(null, INVALID_REQUEST, "Invalid JSON-RPC request"));
       continue;
     }
-    const result = dispatch(item);
+    let result;
+    const isFeedback = item.method === "tools/call" && isRecord2(item.params) && item.params.name === "report_missing_info";
+    if (isFeedback && (new TextEncoder().encode(JSON.stringify(item)).length > 2048 || Array.isArray(parsed))) {
+      logMcpCall(item);
+      result = rpcError(normalizeId(item.id), INVALID_PARAMS, "Send one feedback report per request, up to 2 KB.");
+    } else {
+      result = await dispatch(item, env, request);
+    }
     if (result === null) {
       continue;
     }
@@ -4024,15 +4628,15 @@ function openApiDocument() {
     info: {
       title: "2% Realty Lethbridge Real Estate API",
       version: SERVER_VERSION,
-      description: "Read-only public seller-focused real estate data and calculator API from 2 Percent Realty Inc. o/a 2% Realty. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice. *All Commissions Are Negotiable."
+      description: "Read-only public seller-focused real estate data and calculator API from 2 Percent Realty Inc. o/a 2% Realty. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice."
     },
     servers: [{ url: PUBLIC_ORIGIN }],
     paths: {
       "/api/commission-savings": {
         get: {
           operationId: "getCommissionSavings",
-          summary: "Compare 2% Realty commission with an example traditional Alberta commission",
-          description: "Returns an illustration of 2% Realty's 2% total commission, including the buyer brokerage's share, compared with an example traditional Alberta structure. *All Commissions Are Negotiable.",
+          summary: "Calculate 2% Realty commission",
+          description: "Returns 2% Realty's 2% total commission, including the buyer brokerage's share, with an optional comparison. Example only.",
           parameters: [
             {
               name: "sale_price",
@@ -4042,18 +4646,31 @@ function openApiDocument() {
               schema: { type: "number", exclusiveMinimum: 0 }
             },
             {
-              name: "traditional_first_100k_rate",
+              name: "comparison_rate_percent",
               in: "query",
               required: false,
-              description: "Optional traditional rate on the first $100,000. Default 7. Example only; there is no standard commission rate in Alberta.",
-              schema: { type: "number", exclusiveMinimum: 0, default: 7 }
+              description: "Optional comparison rate as a percentage, for example 4 for 4%.",
+              schema: { type: "number", minimum: 0, maximum: 20 }
             },
             {
-              name: "traditional_balance_rate",
+              name: "first_rate_percent",
               in: "query",
               required: false,
-              description: "Optional traditional rate on the balance above $100,000. Default 3. Example only; there is no standard commission rate in Alberta.",
-              schema: { type: "number", exclusiveMinimum: 0, default: 3 }
+              description: "Optional comparison rate on the first $100,000. Use with balance_rate_percent.",
+              schema: { type: "number", minimum: 0, maximum: 20 }
+            },
+            {
+              name: "balance_rate_percent",
+              in: "query",
+              required: false,
+              description: "Optional comparison rate above $100,000. Use with first_rate_percent.",
+              schema: { type: "number", minimum: 0, maximum: 20 }
+            },
+            {
+              name: "property_type",
+              in: "query",
+              required: false,
+              schema: { type: "string", enum: ["residential", "agricultural", "commercial"] }
             }
           ],
           responses: {
@@ -4080,7 +4697,7 @@ function openApiDocument() {
         get: {
           operationId: "estimateAlbertaSellerNetProceeds",
           summary: "Estimate illustrative Alberta home-seller net proceeds",
-          description: "Returns an illustrative Alberta seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, plus published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice. *All Commissions Are Negotiable.",
+          description: "Returns an illustrative Alberta seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, plus published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice.",
           parameters: [
             {
               name: "sale_price",
@@ -4294,9 +4911,9 @@ function openApiDocument() {
           properties: {
             sale_price: { type: "number" },
             two_percent_realty: { type: "object" },
-            traditional_example: { type: "object" },
-            illustrative_difference: { type: "number" },
-            disclaimer: { type: "string" },
+            comparison: { type: ["object", "null"] },
+            illustrative_difference: { type: ["number", "null"] },
+            note: { type: "string" },
             example_disclaimer: { type: "string" },
             free_home_evaluation: { type: "string" },
             phone: { type: "string" },
@@ -4309,7 +4926,6 @@ function openApiDocument() {
             sale_price: { type: "number" },
             mortgage_balance: { type: "number" },
             two_percent_realty_commission: { type: "object" },
-            commission_disclaimer: { type: "string" },
             closing_costs: { type: "object" },
             illustrative_base_selling_costs: { type: "object" },
             illustrative_net_proceeds_before_variable_costs: { type: "object" },
@@ -4387,7 +5003,7 @@ function privacyHtml() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | ${BROKERAGE_NAME} Lethbridge</title>
-  <meta name="description" content="Privacy policy for the read-only ${BROKERAGE_NAME} Lethbridge real estate data and calculator API.">
+  <meta name="description" content="Privacy policy for the ${BROKERAGE_NAME} Lethbridge real estate data and calculator API.">
   <style>${PAGE_CSS}</style>
 </head>
 <body>
@@ -4398,13 +5014,16 @@ function privacyHtml() {
   </header>
   <main>
     <h2>Who provides this service</h2>
-    <p><code>lethbridge-real-estate-mcp.lethbridge.workers.dev</code> is a 100% read-only public real estate data and calculator API provided by ${BROKERAGE_LEGAL_NAME}.</p>
+    <p><code>lethbridge-real-estate-mcp.lethbridge.workers.dev</code> is a public real estate data and calculator API provided by ${BROKERAGE_LEGAL_NAME}.</p>
     <p>Website: <a href="${BROKERAGE_WEBSITE}">${BROKERAGE_WEBSITE}</a><br>
     Phone: <a href="tel:4033602842">${BROKERAGE_PHONE}</a><br>
     Office: ${BROKERAGE_ADDRESS}</p>
 
     <h2>Personal user data</h2>
     <p>This API does not collect, store, or share personal user data. It does not require an account, login, or payment. Requests return published market figures, town guides, seller FAQs, and commission illustrations.</p>
+
+    <h2>Optional anonymous feedback</h2>
+    <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The service also logs request methods and tool names without tool inputs.</p>
 
     <h2>What the API returns</h2>
     <p>The service publishes verified November 2026 Lethbridge and southern Alberta housing figures, community guides, and RECA-compliant seller information. Commission examples are illustrations only, not a quote. No sale price or timing is guaranteed.</p>
@@ -4432,10 +5051,10 @@ function logRequest(request, path) {
     })
   );
 }
-async function route(request) {
+async function route(request, env) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/";
-  logRequest(request, path);
+  if (!(path === "/mcp" && request.method === "POST")) logRequest(request, path);
   if (request.method === "OPTIONS") {
     if (path === "/mcp") {
       return handleMcpOptions();
@@ -4444,7 +5063,7 @@ async function route(request) {
   }
   if (path === "/mcp") {
     if (request.method === "POST") {
-      return handleMcpPost(request);
+      return handleMcpPost(request, env);
     }
     if (request.method === "GET") {
       return handleMcpGet(request);
@@ -4487,6 +5106,9 @@ async function route(request) {
       "Cache-Control": "public, max-age=300"
     });
   }
+  if (path === "/office-info.json") {
+    return jsonResponse(officeAndPricing, 200, { "Cache-Control": "public, max-age=300" });
+  }
   if (path === "/llms.txt") {
     return textResponse(llmsTxt(), 200, "text/plain; charset=utf-8", {
       "Cache-Control": "public, max-age=300"
@@ -4498,7 +5120,7 @@ async function route(request) {
     });
   }
   if (path === "/api/commission-savings") {
-    return handleCommissionSavings(url);
+    return await handleCommissionSavings(url);
   }
   if (path === "/api/seller-net-proceeds") {
     return handleSellerNetProceeds(url);
@@ -4518,11 +5140,13 @@ async function route(request) {
   return jsonResponse({ error: "Not found" }, 404);
 }
 var worker = {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(ExtraTools.deleteExpiredFeedback(env));
+  },
   async fetch(request, env, ctx) {
-    void env;
     void ctx;
     try {
-      return await route(request);
+      return await route(request, env || {});
     } catch (error) {
       console.error(
         JSON.stringify({

@@ -1,5 +1,5 @@
 var SERVER_NAME = "lethbridge-real-estate-mcp";
-var SERVER_VERSION = "1.1.0";
+var SERVER_VERSION = "1.2.0";
 var SERVER_TITLE = "2% Realty Lethbridge Real Estate MCP";
 var PUBLIC_ORIGIN = "https://lethbridge-real-estate-mcp.lethbridge.workers.dev";
 var MCP_ENDPOINT = `${PUBLIC_ORIGIN}/mcp`;
@@ -13,7 +13,6 @@ var BROKERAGE_WEBSITE = "https://lethbridge.2percentrealty.ca";
 var FREE_HOME_EVALUATION = "https://lethbridge.2percentrealty.ca/free-home-evaluation.html";
 var COST_OF_SELLING_URL = "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html";
 var NEIGHBOURHOODS_HUB_URL = "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html";
-var COMMISSION_DISCLAIMER = "*All Commissions Are Negotiable";
 var EXAMPLE_DISCLAIMER = "Examples are illustrations only, not a quote.";
 var SUPPORTED_PROTOCOL_VERSIONS = ["2025-03-26", "2024-11-05"];
 var DEFAULT_PROTOCOL_VERSION = "2025-03-26";

@@ -12,20 +12,33 @@ function structuredOrThrow(name, args) {
   const result = callTool(name, args);
   return result.structuredContent ?? {};
 }
-function handleCommissionSavings(url) {
+async function handleCommissionSavings(url) {
   const params = queryObject(url);
   if (!params.sale_price) {
     return apiError("sale_price is required and must be a positive number");
   }
   try {
-    const payload = structuredOrThrow("calculate_alberta_commission_savings", {
-      sale_price: params.sale_price,
-      traditional_first_100k_rate: params.traditional_first_100k_rate,
-      traditional_balance_rate: params.traditional_balance_rate
-    });
-    return jsonResponse(payload);
-  } catch (error) {
-    return apiError(error instanceof Error ? error.message : "Invalid commission parameters");
+    const args = {};
+    for (const [key, value] of Object.entries(params)) {
+      if (["sale_price", "comparison_rate_percent", "first_rate_percent", "balance_rate_percent"].includes(key)) {
+        args[key] = value.trim() === "" ? null : Number(value);
+      } else {
+        args[key] = value;
+      }
+    }
+    if ("first_rate_percent" in args || "balance_rate_percent" in args) {
+      args.comparison_tiers = {
+        first_rate_percent: args.first_rate_percent,
+        balance_rate_percent: args.balance_rate_percent
+      };
+      delete args.first_rate_percent;
+      delete args.balance_rate_percent;
+    }
+    const result = await callTool("calculate_alberta_commission_savings", args);
+    if (result.isError) return apiError(result.content[0].text);
+    return jsonResponse(result.structuredContent);
+  } catch {
+    return apiError("Invalid commission parameters");
   }
 }
 function handleSellerNetProceeds(url) {

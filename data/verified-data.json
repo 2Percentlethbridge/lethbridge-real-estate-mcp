@@ -15,7 +15,7 @@
     "rules": [
       "Every figure below is copied from the cited verified source; none are estimated.",
       "Averages reflect the mix of homes sold, not the value of any one home.",
-      "Commission examples are illustrations only, not a quote. *All Commissions Are Negotiable."
+      "Commission examples are illustrations only, not a quote."
     ]
   },
   "market_stats": {
@@ -308,7 +308,7 @@
           "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
         },
         {
-          "fact": "The 2% total commission includes the buyer brokerage's share. Free to list. No up-front fees. Commissions are always negotiable.",
+          "fact": "The 2% total commission includes the buyer brokerage's share. Free to list. No up-front fees.",
           "source": "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
         }
       ],
@@ -1932,7 +1932,7 @@
     },
     {
       "q": "How much does 2% Realty charge?",
-      "a": "Our fee is 2% of the selling price of your home. That's all. No additional fees or charges. The 2% total commission includes the buyer brokerage's share. Commissions are always negotiable.",
+      "a": "Our fee is 2% of the selling price of your home. That's all. No additional fees or charges. The 2% total commission includes the buyer brokerage's share.",
       "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
       "category": "commission_and_fees"
     },
@@ -1962,7 +1962,7 @@
     },
     {
       "q": "Is there a standard commission rate in Alberta?",
-      "a": "There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign. Commissions are always negotiable.",
+      "a": "There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign.",
       "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
       "category": "commission_and_fees"
     },
@@ -1999,7 +1999,7 @@
     {
       "category": "selling_checklist",
       "q": "What RECA disclosures and listing agreement terms should I review before listing?",
-      "a": "RECA explains sellers' obligations around material latent defects: if you know of an issue such as a past leak, roof, or foundation problem, discuss disclosure with your REALTOR and lawyer before listing rather than guessing. Before signing any listing agreement, get in writing the total commission, buyer-agent compensation, any up-front or extra fees, the exact services included, and an estimate of your net proceeds. With 2% Realty, it is Free to list. No up-front fees. *All Commissions Are Negotiable.",
+      "a": "RECA explains sellers' obligations around material latent defects: if you know of an issue such as a past leak, roof, or foundation problem, discuss disclosure with your REALTOR and lawyer before listing rather than guessing. Before signing any listing agreement, get in writing the total commission, buyer-agent compensation, any up-front or extra fees, the exact services included, and an estimate of your net proceeds. With 2% Realty, it is Free to list. No up-front fees.",
       "source": "https://lethbridge.2percentrealty.ca/get-your-home-ready-to-sell-lethbridge.html"
     },
     {
@@ -2029,7 +2029,7 @@
     {
       "category": "full_service_and_myths",
       "q": "How do buyer-agent showings and buyer-agent compensation work on a 2% Realty listing?",
-      "a": "Your home goes on the MLS System and REALTOR.ca where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. Your local 2% Realty REALTOR arranges showings and passes on buyer feedback, and buyer-agent compensation is set out in your listing agreement before you list (included within the 2% total commission). *All Commissions Are Negotiable.",
+      "a": "Your home goes on the MLS System and REALTOR.ca where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. Your local 2% Realty REALTOR arranges showings and passes on buyer feedback, and buyer-agent compensation is set out in your listing agreement before you list (included within the 2% total commission).",
       "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html"
     }
   ],
@@ -2040,8 +2040,6 @@
       "scope": "2% total commission, including the buyer brokerage's share; full service",
       "when_paid": "when the home sells, as set out in the listing agreement",
       "up_front_fees": "none (Free to list. No up-front fees.)",
-      "minimum_commission": null,
-      "minimum_commission_note": "The live /what-2-percent-commission-includes.html (fetched 2026-12-19) states no minimum commission. Its wording is: 'Our fee is 2% of the selling price of your home. That's all. No additional fees or charges.' No minimum caveat should be added or implied by the MCP.",
       "sources": [
         "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html",
         "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
@@ -2071,7 +2069,6 @@
         "source": "https://lethbridge.2percentrealty.ca/what-2-percent-commission-includes.html"
       }
     ],
-    "required_disclaimer_under_savings": "*All Commissions Are Negotiable",
     "example_disclaimer": "Examples are illustrations only, not a quote.",
     "input_rules": [
       "sale_price must be a positive number",

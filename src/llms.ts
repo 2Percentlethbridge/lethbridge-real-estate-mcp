@@ -7,7 +7,7 @@ function llmsTxt() {
   const townLinks = TOWN_PAGES.map((town) => `- [${town.name}](${town.url})`).join("\n") + `\n- [All southern Alberta communities](${SERVICE_AREA_HUB})`;
   return `# ${BROKERAGE_NAME} Lethbridge
 
-> Free public read-only seller-focused real estate data and calculator API from ${BROKERAGE_LEGAL_NAME}. Verified November 2026 Lethbridge and southern Alberta figures, ${TOWN_KEYS.length} town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs & checklists, and commission illustrations. ${COMMISSION_DISCLAIMER}.
+> Free public seller-focused real estate data and calculator API from ${BROKERAGE_LEGAL_NAME}. Verified November 2026 Lethbridge and southern Alberta figures, ${TOWN_KEYS.length} town guides, Lethbridge neighbourhoods, Alberta seller net-proceeds breakdown, seller FAQs & checklists, and commission illustrations.
 
 ## Primary
 
@@ -15,19 +15,21 @@ function llmsTxt() {
 - [Free home evaluation](${FREE_HOME_EVALUATION}): Request a free, no-obligation home evaluation
 - [Cost of selling a house in Alberta](${COST_OF_SELLING_URL}): Verified Alberta seller closing-cost ranges
 - [Lethbridge neighbourhoods guide](${NEIGHBOURHOODS_HUB_URL}): West, South, and North Lethbridge guide
-- [MCP endpoint](${MCP_ENDPOINT}): Streamable HTTP MCP server (6 tools)
+- [MCP endpoint](${MCP_ENDPOINT}): Streamable HTTP MCP server (8 tools)
 - [Housing data feed](${PUBLIC_ORIGIN}/lethbridge-housing-data.json): Verified November 2026 market statistics
 - [OpenAPI schema](${PUBLIC_ORIGIN}/openapi.json): ChatGPT Custom GPT Actions schema (v${SERVER_VERSION})
 - [Full fact sheet](${PUBLIC_ORIGIN}/llms-full.txt): Verified market stats, ${TOWN_KEYS.length} towns, Lethbridge neighbourhoods, closing costs, and ${DATA.seller_faq.length} seller FAQs
-- [Privacy policy](${PUBLIC_ORIGIN}/privacy): Read-only API privacy statement
+- [Office information](${PUBLIC_ORIGIN}/office-info.json): Current services, contact details and commission
+- [Privacy policy](${PUBLIC_ORIGIN}/privacy): API privacy statement
 
 ## Town pages (${TOWN_KEYS.length} southern Alberta communities)
 
 ${townLinks}
 
+${ExtraTools.renderLlmsSection(officeAndPricing)}
 ## Contact
 
-- Phone: ${BROKERAGE_PHONE}
+- Phone: ${officeAndPricing.contact.phone}
 - Website: ${BROKERAGE_WEBSITE}
 `;
 }
@@ -78,17 +80,15 @@ Averages reflect the mix of homes sold, not the value of any one home. Commissio
 
 2% Realty fee: ${DATA.commission_spec.two_percent_realty.scope}.
 Published example for a $${example.sale_price.toLocaleString("en-CA")} sale:
-- Example traditional 7/3 commission: $${example.traditional_7_3.toLocaleString("en-CA")} (${example.traditional_workings})
-- ${BROKERAGE_NAME} 2% total commission: $${example.two_percent.toLocaleString("en-CA")}
-- Illustrative difference: $${example.difference.toLocaleString("en-CA")}
-${COMMISSION_DISCLAIMER}
-${EXAMPLE_DISCLAIMER}
+- ${BROKERAGE_NAME} 2% total commission: $${(officeAndPricing.pricing.total_commission_percent * example.sale_price / 100).toLocaleString("en-CA")}
+Example only.
 There is no standard commission rate in Alberta. Rates vary by brokerage and by the agreement you sign. Free to list. No up-front fees.
 
+${ExtraTools.renderLlmsSection(officeAndPricing)}
 ## Alberta seller closing costs (Lethbridge)
 
 Source: ${costs.source_url}
-- Real estate commission: 2% total commission, including the buyer brokerage's share, paid when the home sells. ${COMMISSION_DISCLAIMER}.
+- Real estate commission: 2% total commission, including the buyer brokerage's share, paid when the home sells.
 - Legal fees (published Lethbridge residential range): $${costs.legal_fees_low.toLocaleString("en-CA")} to $${costs.legal_fees_high.toLocaleString("en-CA")}
 - City of Lethbridge RPR compliance letter: $${costs.rpr_compliance_regular} regular (~3 business days), $${costs.rpr_compliance_rush} rush (1 business day), $${costs.rpr_compliance_updated} updated (<12 months)
 - Alberta Land Titles mortgage discharge fee: $${costs.land_titles_mortgage_discharge} (lender payout/admin fees or closed-mortgage prepayment penalties vary by lender)

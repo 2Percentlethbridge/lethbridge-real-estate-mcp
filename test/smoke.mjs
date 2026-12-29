@@ -10,17 +10,19 @@ const init = await rpc({ jsonrpc: "2.0", id: 1, method: "initialize", params: { 
 assert.equal(init.status, 200);
 const initJson = await init.json();
 assert.equal(initJson.result.protocolVersion, "2025-03-26");
-assert.equal(initJson.result.serverInfo.version, "1.1.0");
+assert.equal(initJson.result.serverInfo.version, "1.2.0");
 
 const list = await (await rpc({ jsonrpc: "2.0", id: 2, method: "tools/list", params: {} })).json();
 const names = list.result.tools.map((t) => t.name).sort();
 assert.deepEqual(names, [
   "calculate_alberta_commission_savings",
   "estimate_alberta_seller_net_proceeds",
+  "get_2percent_realty_getting_started",
   "get_2percent_realty_seller_faq",
   "get_lethbridge_market_stats",
   "get_lethbridge_neighbourhood_guide",
-  "get_southern_alberta_town_guide"
+  "get_southern_alberta_town_guide",
+  "report_missing_info"
 ]);
 
 const call = async (name, args) => (await rpc({ jsonrpc: "2.0", id: 3, method: "tools/call", params: { name, arguments: args } })).json();
@@ -28,17 +30,16 @@ const call = async (name, args) => (await rpc({ jsonrpc: "2.0", id: 3, method: "
 // 1. Commission savings
 const savings = await call("calculate_alberta_commission_savings", { sale_price: 500000 });
 const text = savings.result.content[0].text;
-assert.match(text, /2% total commission, including the buyer brokerage's share/);
-const lines = text.split("\n");
-const diff = lines.findIndex((l) => l.startsWith("Illustrative difference:"));
-assert.equal(lines[diff + 1], "*All Commissions Are Negotiable");
+assert.equal(savings.result.structuredContent.comparison, null);
+assert.equal(savings.result.structuredContent.two_percent_realty.commission, 10000);
 
 // 2. Alberta seller net proceeds
 const net = await call("estimate_alberta_seller_net_proceeds", { sale_price: 425000, mortgage_balance: 200000 });
 assert.ok(!net.error && !net.result.isError);
 const netLines = net.result.content[0].text.split("\n");
 const commLine = netLines.findIndex((l) => l.includes("2% total commission, including the buyer brokerage's share"));
-assert.equal(netLines[commLine + 1], "*All Commissions Are Negotiable");
+assert.ok(commLine >= 0);
+assert.doesNotMatch(net.result.content[0].text, /negotiable/i);
 assert.equal(net.result.structuredContent.two_percent_realty_commission.amount, 8500);
 assert.equal(net.result.structuredContent.closing_costs.legal_fees_range.low, 950);
 assert.equal(net.result.structuredContent.closing_costs.legal_fees_range.high, 1399);
@@ -110,8 +111,8 @@ for (const p of [
   assert.doesNotMatch(body, /406[-.\s]?\d{3}[-.\s]?\d{4}/, p + " has 406 phone");
 }
 const openapi = await (await worker.fetch(new Request(base + "/openapi.json"))).json();
-assert.equal(openapi.info.version, "1.1.0");
+assert.equal(openapi.info.version, "1.2.0");
 assert.ok(openapi.paths["/api/seller-net-proceeds"]);
 assert.ok(openapi.paths["/api/neighbourhood-guide"]);
 
-console.log("smoke test passed (v1.1.0, 6 tools, 35 communities, 22 FAQs, 0 Bow Island, 0 Medicine Hat, 0 GST/HST)");
+console.log("smoke test passed (v1.2.0, 8 tools, 35 communities, 22 FAQs, 0 Bow Island, 0 Medicine Hat, 0 GST/HST)");

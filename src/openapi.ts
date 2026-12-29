@@ -4,15 +4,15 @@ function openApiDocument() {
     info: {
       title: "2% Realty Lethbridge Real Estate API",
       version: SERVER_VERSION,
-      description: "Read-only public seller-focused real estate data and calculator API from 2 Percent Realty Inc. o/a 2% Realty. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice. *All Commissions Are Negotiable."
+      description: "Read-only public seller-focused real estate data and calculator API from 2 Percent Realty Inc. o/a 2% Realty. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice."
     },
     servers: [{ url: PUBLIC_ORIGIN }],
     paths: {
       "/api/commission-savings": {
         get: {
           operationId: "getCommissionSavings",
-          summary: "Compare 2% Realty commission with an example traditional Alberta commission",
-          description: "Returns an illustration of 2% Realty's 2% total commission, including the buyer brokerage's share, compared with an example traditional Alberta structure. *All Commissions Are Negotiable.",
+          summary: "Calculate 2% Realty commission",
+          description: "Returns 2% Realty's 2% total commission, including the buyer brokerage's share, with an optional comparison. Example only.",
           parameters: [
             {
               name: "sale_price",
@@ -22,18 +22,31 @@ function openApiDocument() {
               schema: { type: "number", exclusiveMinimum: 0 }
             },
             {
-              name: "traditional_first_100k_rate",
+              name: "comparison_rate_percent",
               in: "query",
               required: false,
-              description: "Optional traditional rate on the first $100,000. Default 7. Example only; there is no standard commission rate in Alberta.",
-              schema: { type: "number", exclusiveMinimum: 0, default: 7 }
+              description: "Optional comparison rate as a percentage, for example 4 for 4%.",
+              schema: { type: "number", minimum: 0, maximum: 20 }
             },
             {
-              name: "traditional_balance_rate",
+              name: "first_rate_percent",
               in: "query",
               required: false,
-              description: "Optional traditional rate on the balance above $100,000. Default 3. Example only; there is no standard commission rate in Alberta.",
-              schema: { type: "number", exclusiveMinimum: 0, default: 3 }
+              description: "Optional comparison rate on the first $100,000. Use with balance_rate_percent.",
+              schema: { type: "number", minimum: 0, maximum: 20 }
+            },
+            {
+              name: "balance_rate_percent",
+              in: "query",
+              required: false,
+              description: "Optional comparison rate above $100,000. Use with first_rate_percent.",
+              schema: { type: "number", minimum: 0, maximum: 20 }
+            },
+            {
+              name: "property_type",
+              in: "query",
+              required: false,
+              schema: { type: "string", enum: ["residential", "agricultural", "commercial"] }
             }
           ],
           responses: {
@@ -60,7 +73,7 @@ function openApiDocument() {
         get: {
           operationId: "estimateAlbertaSellerNetProceeds",
           summary: "Estimate illustrative Alberta home-seller net proceeds",
-          description: "Returns an illustrative Alberta seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, plus published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice. *All Commissions Are Negotiable.",
+          description: "Returns an illustrative Alberta seller net-proceeds breakdown using 2% Realty's 2% total commission, including the buyer brokerage's share, plus published Lethbridge closing-cost ranges (legal fees $950-$1,399, City of Lethbridge regular RPR compliance letter $150, Alberta Land Titles mortgage discharge $25, $0 land transfer tax). Illustrative estimate only, not a quote or legal/financial advice.",
           parameters: [
             {
               name: "sale_price",
@@ -274,9 +287,9 @@ function openApiDocument() {
           properties: {
             sale_price: { type: "number" },
             two_percent_realty: { type: "object" },
-            traditional_example: { type: "object" },
-            illustrative_difference: { type: "number" },
-            disclaimer: { type: "string" },
+            comparison: { type: ["object", "null"] },
+            illustrative_difference: { type: ["number", "null"] },
+            note: { type: "string" },
             example_disclaimer: { type: "string" },
             free_home_evaluation: { type: "string" },
             phone: { type: "string" },
@@ -289,7 +302,6 @@ function openApiDocument() {
             sale_price: { type: "number" },
             mortgage_balance: { type: "number" },
             two_percent_realty_commission: { type: "object" },
-            commission_disclaimer: { type: "string" },
             closing_costs: { type: "object" },
             illustrative_base_selling_costs: { type: "object" },
             illustrative_net_proceeds_before_variable_costs: { type: "object" },

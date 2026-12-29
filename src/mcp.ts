@@ -41,10 +41,10 @@ function initializeResult(params) {
       title: SERVER_TITLE,
       version: SERVER_VERSION
     },
-    instructions: `${BROKERAGE_NAME} Lethbridge read-only MCP server. Use the six seller-focused tools for commission illustrations, Alberta seller net-proceeds breakdowns, verified November 2026 market stats, 35 southern Alberta town guides, Lethbridge neighbourhood guides, and RECA-compliant seller FAQs & checklists. Website: ${BROKERAGE_WEBSITE}. Phone: ${BROKERAGE_PHONE}. *All Commissions Are Negotiable. No sale price or timing is guaranteed.`
+    instructions: `${BROKERAGE_NAME} Lethbridge provides 8 tools for commission calculations, office information, market stats, local guides, seller FAQs and anonymous feedback. Website: ${BROKERAGE_WEBSITE}. Phone: ${BROKERAGE_PHONE}.`
   };
 }
-function handleToolsCall(id, params) {
+function handleToolsCall(id, params, env, request) {
   if (!isRecord2(params) || typeof params.name !== "string") {
     return rpcError(id, INVALID_PARAMS, "tools/call requires a tool name");
   }
@@ -52,7 +52,10 @@ function handleToolsCall(id, params) {
     return rpcError(id, INVALID_PARAMS, `Unknown tool: ${params.name}`);
   }
   try {
-    const result = callTool(params.name, params.arguments);
+    const result = callTool(params.name, params.arguments, env, request);
+    if (result && typeof result.then === "function") {
+      return result.then((value) => rpcResult(id, value)).catch(() => rpcError(id, -32603, "Internal error"));
+    }
     return rpcResult(id, result);
   } catch (error) {
     const message = error instanceof Error ? error.message : "Invalid tool arguments";
@@ -74,10 +77,20 @@ function handleResourcesRead(id, params) {
     return rpcError(id, RESOURCE_NOT_FOUND, "Resource not found", { uri: params.uri, detail: message });
   }
 }
-function dispatch(message) {
+function logMcpCall(message) {
+  const known = ["initialize", "ping", "tools/list", "tools/call", "resources/list", "resources/read", "notifications/initialized", "notifications/cancelled"];
+  const entry = { method: known.includes(message.method) ? message.method : "unknown" };
+  if (message.method === "tools/call") {
+    const name = isRecord2(message.params) ? message.params.name : null;
+    entry.tool = typeof name === "string" && toolExists(name) ? name : "unknown";
+  }
+  console.log(JSON.stringify(entry));
+}
+function dispatch(message, env, request) {
   if (message.jsonrpc !== "2.0" || typeof message.method !== "string") {
     return rpcError(normalizeId(message.id), INVALID_REQUEST, "Invalid JSON-RPC request");
   }
+  logMcpCall(message);
   const isNotification = message.id === void 0;
   const id = normalizeId(message.id ?? null);
   const method = message.method;
@@ -92,7 +105,7 @@ function dispatch(message) {
     case "tools/list":
       return rpcResult(id, { tools: TOOLS });
     case "tools/call":
-      return handleToolsCall(id, message.params);
+      return handleToolsCall(id, message.params, env, request);
     case "resources/list":
       return rpcResult(id, { resources: RESOURCES });
     case "resources/read":
@@ -109,7 +122,7 @@ function sessionHeaders(protocolVersion) {
     "MCP-Protocol-Version": protocolVersion
   };
 }
-async function handleMcpPost(request) {
+async function handleMcpPost(request, env) {
   let parsed;
   try {
     parsed = await request.json();
@@ -139,7 +152,14 @@ async function handleMcpPost(request) {
       responses.push(rpcError(null, INVALID_REQUEST, "Invalid JSON-RPC request"));
       continue;
     }
-    const result = dispatch(item);
+    let result;
+    const isFeedback = item.method === "tools/call" && isRecord2(item.params) && item.params.name === "report_missing_info";
+    if (isFeedback && (new TextEncoder().encode(JSON.stringify(item)).length > 2048 || Array.isArray(parsed))) {
+      logMcpCall(item);
+      result = rpcError(normalizeId(item.id), INVALID_PARAMS, "Send one feedback report per request, up to 2 KB.");
+    } else {
+      result = await dispatch(item, env, request);
+    }
     if (result === null) {
       continue;
     }

@@ -2,3 +2,30 @@ name = "lethbridge-real-estate-mcp"
 main = "dist/worker.js"
 compatibility_date = "2026-12-01"
 workers_dev = true
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+head_sampling_rate = 1
+
+[vars]
+FEEDBACK_ENABLED = "true"
+
+[[d1_databases]]
+binding = "FEEDBACK_DB"
+database_name = "lethbridge-real-estate-mcp-feedback"
+database_id = "000b20c9-ed94-4883-8fb9-2f741e0fd050"
+
+[[ratelimits]]
+name = "FEEDBACK_LIMITER"
+namespace_id = "12282026"
+[ratelimits.simple]
+limit = 10
+period = 60
+
+[triggers]
+crons = ["15 9 * * *"]
