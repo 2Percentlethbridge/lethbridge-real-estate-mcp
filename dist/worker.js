@@ -1,8 +1,8 @@
-/* lethbridge-real-estate-mcp v1.2.1 - self-contained Cloudflare Worker ES module */
+/* lethbridge-real-estate-mcp v1.3.0 - self-contained Cloudflare Worker ES module */
 
 // src/constants.ts
 var SERVER_NAME = "lethbridge-real-estate-mcp";
-var SERVER_VERSION = "1.2.1";
+var SERVER_VERSION = "1.3.0";
 var SERVER_TITLE = "2% Realty Lethbridge Real Estate MCP";
 var PUBLIC_ORIGIN = "https://lethbridge-real-estate-mcp.lethbridge.workers.dev";
 var MCP_ENDPOINT = `${PUBLIC_ORIGIN}/mcp`;
@@ -431,6 +431,10 @@ var verifiedData = {
           {
             "fact": "Postal code area T1M. Serves acreages across Lethbridge County including Chin, Diamond City, Iron Springs, Kipp, Monarch, Shaughnessy and Turin.",
             "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
+          },
+          {
+            "fact": "Selling in Coaldale: 2% Realty Lethbridge helps sellers in Coaldale with full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees. Start with a free in-person home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842.",
+            "source": "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html"
           }
         ],
         "kind": "town",
@@ -538,6 +542,10 @@ var verifiedData = {
           },
           {
             "fact": "Serves the Town of Taber and MD of Taber, including acreages. Postal code area T1G; nearby Barnwell, Vauxhall, Grassy Lake, Enchant, Hays.",
+            "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
+          },
+          {
+            "fact": "Selling in Taber: 2% Realty Lethbridge helps sellers in Taber with full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees. Start with a free in-person home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842.",
             "source": "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html"
           }
         ],
@@ -650,6 +658,10 @@ var verifiedData = {
           },
           {
             "fact": "Postal code T0K 1V0; Lethbridge County nearby including Iron Springs, Turin, Shaughnessy, Diamond City.",
+            "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+          },
+          {
+            "fact": "Selling in Picture Butte: 2% Realty Lethbridge helps sellers in Picture Butte with full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees. Start with a free in-person home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842.",
             "source": "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
           }
         ],
@@ -915,6 +927,10 @@ var verifiedData = {
           },
           {
             "fact": "Areas we serve here: rural properties and hamlets across the MD of Taber.",
+            "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
+          },
+          {
+            "fact": "Selling in the MD of Taber: 2% Realty Lethbridge helps sellers in the MD of Taber with full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees. Start with a free in-person home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842. For farms, ranches, acreages and other agricultural property, ask for Jaimie Slingerland or Dillon Rochon.",
             "source": "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html"
           }
         ]
@@ -2003,14 +2019,14 @@ var verifiedData = {
         "category": "full_service_and_myths"
       },
       {
-        "q": "Will you guarantee my price or how fast my home sells?",
-        "a": "No. Nobody controls what buyers will pay or when they will make an offer. We give you a realistic price range based on recent comparable sales and current competition, and a written plan for getting your home sold.",
+        "q": "Can 2% Realty promise my price or how fast my home sells?",
+        "a": "No. Nobody controls what buyers will pay or when they will make an offer. A local 2% Realty REALTOR visits your home in person for a free home evaluation, goes over recent comparable sales and current competition with you, and gives you a written plan for getting your home sold.",
         "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
         "category": "pricing_and_evaluation"
       },
       {
         "q": "How is my list price decided?",
-        "a": "The list price is your decision. Your 2% Realty REALTOR prepares a free home evaluation and pricing plan based on recent comparable sales and the homes you'd compete with, explains how the range was worked out, and talks through the options with you.",
+        "a": "The list price is your decision. A local 2% Realty REALTOR visits your home in person and prepares a free home evaluation and pricing plan based on recent comparable sales and the homes you'd compete with, explains how the suggested list price was worked out, and talks through the options with you.",
         "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html",
         "category": "pricing_and_evaluation"
       },
@@ -2040,7 +2056,7 @@ var verifiedData = {
       },
       {
         "q": "How do I get a free home evaluation?",
-        "a": "Request a free, no-obligation home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842. A local 2% Realty REALTOR gives you a realistic price range and a pricing plan.",
+        "a": "Request a free, no-obligation home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842. A local 2% Realty REALTOR visits your home in person and then prepares a pricing plan with you.",
         "source": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
         "category": "pricing_and_evaluation"
       },
@@ -2091,6 +2107,36 @@ var verifiedData = {
         "q": "How do buyer-agent showings and buyer-agent compensation work on a 2% Realty listing?",
         "a": "Your home goes on the MLS System and REALTOR.ca where every buyer and every brokerage can see it. Buyers choose the homes they want to see, and a buyer's REALTOR works for that buyer. Your local 2% Realty REALTOR arranges showings and passes on buyer feedback, and buyer-agent compensation is set out in your listing agreement before you list (included within the 2% total commission).",
         "source": "https://lethbridge.2percentrealty.ca/selling-with-2-percent-realty-faq.html"
+      },
+      {
+        "category": "selling_situations",
+        "q": "How can I sell my house fast in Lethbridge?",
+        "a": "No one can promise how fast a home will sell. The things a seller controls most are a realistic list price from day one, a listing on the MLS System and REALTOR.ca, professional photos and an iGUIDE 3D virtual tour, a home that shows well, and being ready when offers arrive. A free home evaluation is a good first step: a local 2% Realty REALTOR visits your home in person. If you are offered a quick cash sale, compare it carefully and have a lawyer review the terms. Guide: https://lethbridge.2percentrealty.ca/blog-sell-your-house-fast-lethbridge.html",
+        "source": "https://lethbridge.2percentrealty.ca/blog-sell-your-house-fast-lethbridge.html"
+      },
+      {
+        "category": "selling_situations",
+        "q": "I inherited a house in Lethbridge. Can 2% Realty help me sell it?",
+        "a": "Yes. 2% Realty can help an executor, administrator or family member sell an inherited or estate home in Lethbridge and southern Alberta. Useful first steps are to confirm who has authority to deal with the property, keep the home insured, heated and secure, gather documents such as the title details, tax notice and utility bills, and book a free in-person home evaluation. Executors and heirs should ask an Alberta lawyer about probate and authority to sell. 2% Realty does not give legal or tax advice. Call 403-360-2842 or request an evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+        "source": "https://lethbridge.2percentrealty.ca/meet-our-team.html"
+      },
+      {
+        "category": "selling_situations",
+        "q": "Can 2% Realty help me sell my condo in Lethbridge?",
+        "a": "Yes. 2% Realty lists condos, townhomes and duplexes in Lethbridge with full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees. Order condo documents early, know your monthly fees and any special assessment, and compare your unit with recent sales of similar condos or townhomes. Guide: https://lethbridge.2percentrealty.ca/blog-condos-townhomes-duplexes-lethbridge.html",
+        "source": "https://lethbridge.2percentrealty.ca/blog-condos-townhomes-duplexes-lethbridge.html"
+      },
+      {
+        "category": "selling_situations",
+        "q": "Can 2% Realty help me downsize and sell and buy at the same time in Lethbridge?",
+        "a": "Yes. 2% Realty helps Lethbridge owners who are selling one home and buying another, including downsizers. Common ways to time it are to sell first, buy first, or make an offer on the next home conditional on selling your current one. Lining up the two possession dates decides whether you move once or twice. Guide: https://lethbridge.2percentrealty.ca/sell-and-buy-at-the-same-time-lethbridge.html",
+        "source": "https://lethbridge.2percentrealty.ca/sell-and-buy-at-the-same-time-lethbridge.html"
+      },
+      {
+        "category": "buying",
+        "q": "Can 2% Realty help first-time buyers in Lethbridge, including West Lethbridge?",
+        "a": "Yes. 2% Realty helps buyers across Lethbridge, including West Lethbridge, with finding a home, making an offer and closing. A local 2% Realty REALTOR can walk first-time buyers through the steps, from down payment and pre-approval to conditions. Call 403-360-2842. Guide: https://lethbridge.2percentrealty.ca/first-time-home-buyers-lethbridge.html",
+        "source": "https://lethbridge.2percentrealty.ca/first-time-home-buyers-lethbridge.html"
       }
     ],
     "commission_spec": {
@@ -2105,22 +2151,14 @@ var verifiedData = {
           "https://lethbridge.2percentrealty.ca/sell-your-home-lethbridge.html"
         ]
       },
-      "traditional_comparison": {
-        "label": "Example: 7/3 Commission (a common traditional structure)",
-        "formula_at_or_below_100k": "traditional = sale_price * 0.07",
-        "formula_above_100k": "traditional = 100000 * 0.07 + (sale_price - 100000) * 0.03",
-        "difference": "difference = traditional - commission_2pct",
-        "caveat": "Example only, not what any brokerage charges. There is no standard commission rate in Alberta, and structures vary by brokerage and by agreement.",
-        "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html"
-      },
       "published_examples": [
         {
           "sale_price": 400000,
-          "traditional_7_3": 16000,
-          "traditional_workings": "7% x $100,000 = $7,000, plus 3% x $300,000 = $9,000",
           "two_percent": 8000,
           "difference": 8000,
-          "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html"
+          "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html",
+          "seven_three_example": 16000,
+          "seven_three_workings": "7% x $100,000 = $7,000, plus 3% x $300,000 = $9,000"
         },
         {
           "sale_price": 425000,
@@ -2138,24 +2176,32 @@ var verifiedData = {
         {
           "sale_price": 400000,
           "commission_2pct": 8000,
-          "traditional": 16000,
-          "difference": 8000
+          "difference": 8000,
+          "seven_three_example": 16000
         },
         {
           "sale_price": 425000,
           "commission_2pct": 8500,
-          "traditional": 16750,
           "difference": 8250,
-          "note": "traditional figure computed from the published formula, not quoted on the site"
+          "note": "7/3 figure computed from the published formula, not quoted on the site",
+          "seven_three_example": 16750
         },
         {
           "sale_price": 100000,
           "commission_2pct": 2000,
-          "traditional": 7000,
           "difference": 5000,
-          "note": "computed from the published formula"
+          "note": "computed from the published formula",
+          "seven_three_example": 7000
         }
-      ]
+      ],
+      "seven_three_comparison": {
+        "label": "Example: 7/3 Commission",
+        "formula_at_or_below_100k": "comparison = sale_price * 0.07",
+        "formula_above_100k": "comparison = 100000 * 0.07 + (sale_price - 100000) * 0.03",
+        "difference": "difference = comparison - commission_2pct",
+        "caveat": "Example only, not what any brokerage charges. There is no standard commission rate in Alberta, and structures vary by brokerage and by agreement.",
+        "source": "https://lethbridge.2percentrealty.ca/blog-cost-of-selling-a-house-alberta.html"
+      }
     },
     "seller_faq_sources": [
       {
@@ -2435,6 +2481,180 @@ var verifiedData = {
           "seller_note": "Because North Lethbridge spans homes from very different eras, price against homes of a similar age and type first. If near an industrial area or truck route, check City land use zoning and truck route maps so you can answer buyer questions accurately."
         }
       }
+    },
+    "topic_guides": [
+      {
+        "id": "sell_fast",
+        "title": "Selling a house fast in Lethbridge",
+        "points": [
+          "No one can promise how fast a home will sell. How quickly it sells depends on the home, the price and the market.",
+          "What a seller controls most: a realistic list price from day one, a listing on the MLS System and REALTOR.ca, professional photography and an iGUIDE 3D virtual tour, a home that shows well, and being ready when offers arrive.",
+          "A good first step is a free home evaluation. A local 2% Realty REALTOR visits your home in person.",
+          "2% Realty is a real estate brokerage, not a cash home buyer. If you are offered a quick cash sale, compare it carefully and have a lawyer review the terms.",
+          "Free to list. No up-front fees."
+        ],
+        "links": [
+          "https://lethbridge.2percentrealty.ca/blog-sell-your-house-fast-lethbridge.html",
+          "https://lethbridge.2percentrealty.ca/free-home-evaluation.html"
+        ]
+      },
+      {
+        "id": "inherited_estate",
+        "title": "Selling an inherited or estate home in Lethbridge",
+        "points": [
+          "2% Realty can help an executor, administrator or family member sell an inherited or estate home in Lethbridge and southern Alberta.",
+          "Useful first steps: confirm who has authority to deal with the property, keep the home insured, heated and secure, and gather documents such as the title details, property tax notice and utility bills.",
+          "Executors and heirs should ask an Alberta lawyer about probate and authority to sell. 2% Realty does not give legal or tax advice.",
+          "A local 2% Realty REALTOR can visit the home in person for a free home evaluation. Call 403-360-2842."
+        ],
+        "links": [
+          "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
+          "https://lethbridge.2percentrealty.ca/contact-us.html"
+        ]
+      },
+      {
+        "id": "sell_condo",
+        "title": "Selling a condo in Lethbridge",
+        "points": [
+          "2% Realty lists condos, townhomes and duplexes in Lethbridge with full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees.",
+          "Order condo documents early, so buyers and their lawyers can review them without delay.",
+          "Know your monthly condo fees, what they cover, and any special assessment that has been approved or discussed.",
+          "Price from the same kind of home: a condo or townhome is compared with recent sales of similar condos or townhomes, not with detached homes.",
+          "Show the space well. Photos of light, storage and parking help buyers picture living there.",
+          "See also the seller FAQ on condo documents."
+        ],
+        "links": [
+          "https://lethbridge.2percentrealty.ca/blog-condos-townhomes-duplexes-lethbridge.html",
+          "https://lethbridge.2percentrealty.ca/free-home-evaluation.html"
+        ]
+      },
+      {
+        "id": "downsizing",
+        "title": "Downsizing in Lethbridge: selling and buying at the same time",
+        "points": [
+          "2% Realty helps Lethbridge owners who are selling one home and buying another, including people moving to a smaller home.",
+          "Three common ways to time it: sell first, then buy; buy first, then sell; or make an offer on the next home conditional on selling your current one.",
+          "There are two possession dates. How they line up decides whether you move once or twice.",
+          "Downsizing points: start sorting belongings earlier than you think you need to; the smaller home you want, such as a bungalow, townhouse or condo, may not come up often; and compare monthly costs, including condo fees.",
+          "Ask your lender about financing and bridge financing, and your lawyer about contract wording."
+        ],
+        "links": [
+          "https://lethbridge.2percentrealty.ca/sell-and-buy-at-the-same-time-lethbridge.html",
+          "https://lethbridge.2percentrealty.ca/free-home-evaluation.html"
+        ]
+      },
+      {
+        "id": "first_time_buyers",
+        "title": "First-time buyers in Lethbridge, including West Lethbridge",
+        "points": [
+          "2% Realty helps buyers in Lethbridge with finding a home, market analysis for buyers, making an offer and closing.",
+          "Most first-time buyers in Lethbridge need a down payment of at least 5% on a home priced at $500,000 or less, plus money for closing costs.",
+          "Federal programs such as the First Home Savings Account (FHSA) and the RRSP Home Buyers' Plan can help. Alberta has no land transfer tax; Land Titles registration fees apply instead.",
+          "Apartments and townhomes have been among the lower-priced options in Lethbridge, and detached homes the highest. For a condo or townhouse, ask for the condo documents early.",
+          "West Lethbridge is across the Oldman River and home to the University of Lethbridge. Its neighbourhoods include Copperwood, Country Meadows, Garry Station, Heritage Heights, Indian Battle Heights, Mountain Heights, Paradise Canyon, Ridgewood Heights, Riverstone, Sunridge, The Canyons, The Crossings, Varsity Village, West Highlands.",
+          "To talk with a local 2% Realty REALTOR about buying, call 403-360-2842."
+        ],
+        "links": [
+          "https://lethbridge.2percentrealty.ca/first-time-home-buyers-lethbridge.html",
+          "https://lethbridge.2percentrealty.ca/sell-your-home-west-lethbridge.html",
+          "https://lethbridge.2percentrealty.ca/lethbridge-neighbourhoods-guide.html",
+          "https://lethbridge.2percentrealty.ca/buying-and-selling-guides/buying-guide.html"
+        ]
+      },
+      {
+        "id": "nearby_towns",
+        "title": "Selling a home in Coaldale, Taber or Picture Butte",
+        "points": [
+          "2% Realty Lethbridge helps sellers in Coaldale, Taber, the MD of Taber and Picture Butte, as well as Lethbridge and other southern Alberta communities.",
+          "Coaldale is about 17 km east of Lethbridge on Highway 3. Guide: https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html",
+          "Taber is about 53 km east of Lethbridge on Highway 3, inside the MD of Taber. Guides: https://lethbridge.2percentrealty.ca/sell-your-home-taber.html and https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html",
+          "Picture Butte is about 29 km north of Lethbridge. Guide: https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html",
+          "Full service for a 2% total commission, including the buyer brokerage's share. Free to list. No up-front fees.",
+          "Start with a free in-person home evaluation at https://lethbridge.2percentrealty.ca/free-home-evaluation.html or call 403-360-2842. For farms, ranches and acreages, ask for Jaimie Slingerland or Dillon Rochon."
+        ],
+        "links": [
+          "https://lethbridge.2percentrealty.ca/sell-your-home-coaldale.html",
+          "https://lethbridge.2percentrealty.ca/sell-your-home-taber.html",
+          "https://lethbridge.2percentrealty.ca/sell-your-home-md-of-taber.html",
+          "https://lethbridge.2percentrealty.ca/sell-your-home-picture-butte.html"
+        ]
+      }
+    ],
+    "agent_roster": {
+      "source_team_page": "https://lethbridge.2percentrealty.ca/meet-our-team.html",
+      "licence_checked": "RECA ProCheck, December 29, 2026",
+      "agents": [
+        {
+          "name": "Jaimie Slingerland",
+          "title": "Associate, REALTOR, 2% Realty Lethbridge",
+          "licence": "Licensed by the Real Estate Council of Alberta (RECA), Associate",
+          "reca_sectors": [
+            "Residential",
+            "Rural"
+          ],
+          "recognition": "2% Realty President's Platinum producer (as shown on our team page)",
+          "contact_for": "Farms, ranches and other agricultural property, with Dillon Rochon",
+          "reca_procheck": "https://procheck.reca.ca/find-professional/professional-details/?contactid=556f2c1f-a8de-ef11-8ee9-6045bd5dd588"
+        },
+        {
+          "name": "Steve Szilagyi",
+          "title": "Associate, REALTOR, 2% Realty Lethbridge",
+          "licence": "Licensed by the Real Estate Council of Alberta (RECA), Associate",
+          "reca_sectors": [
+            "Residential"
+          ],
+          "recognition": "2% Realty President's Platinum producer (as shown on our team page)",
+          "contact_for": null,
+          "reca_procheck": "https://procheck.reca.ca/find-professional/professional-details/?contactid=b61c8705-a0de-ef11-8eea-0022483e26ab"
+        },
+        {
+          "name": "Angel Cortes",
+          "title": "Associate, REALTOR, 2% Realty Lethbridge",
+          "licence": "Licensed by the Real Estate Council of Alberta (RECA), Associate",
+          "reca_sectors": [
+            "Residential"
+          ],
+          "recognition": "2% Realty President's Platinum producer (as shown on our team page)",
+          "contact_for": null,
+          "reca_procheck": "https://procheck.reca.ca/find-professional/professional-details/?contactid=ff636388-a1de-ef11-8eea-0022483e26ab"
+        },
+        {
+          "name": "Dillon Rochon",
+          "title": "Associate, REALTOR, 2% Realty Lethbridge",
+          "licence": "Licensed by the Real Estate Council of Alberta (RECA), Associate",
+          "reca_sectors": [
+            "Commercial",
+            "Residential",
+            "Rural"
+          ],
+          "recognition": "2% Realty President's Platinum producer (as shown on our team page)",
+          "contact_for": "Commercial property; farms, ranches and other agricultural property, with Jaimie Slingerland",
+          "reca_procheck": "https://procheck.reca.ca/find-professional/professional-details/?contactid=f2a8d644-90de-ef11-8eea-002248adf9f9"
+        },
+        {
+          "name": "Michael Simpson",
+          "title": "Associate, REALTOR, 2% Realty Lethbridge",
+          "licence": "Licensed by the Real Estate Council of Alberta (RECA), Associate",
+          "reca_sectors": [
+            "Residential"
+          ],
+          "recognition": null,
+          "contact_for": null,
+          "reca_procheck": "https://procheck.reca.ca/find-professional/professional-details/?contactid=5482407a-8fde-ef11-8ee9-6045bd5dd588"
+        },
+        {
+          "name": "Linda Steed",
+          "title": "Sales Associate, REALTOR, 2% Realty Lethbridge",
+          "licence": "Licensed by the Real Estate Council of Alberta (RECA), Associate",
+          "reca_sectors": [
+            "Residential"
+          ],
+          "recognition": null,
+          "contact_for": null,
+          "reca_procheck": "https://procheck.reca.ca/find-professional/professional-details/?contactid=12af10f2-a2de-ef11-8eea-000d3a8431db"
+        }
+      ],
+      "office": "2% Realty, 469 40 St S, Lethbridge, AB T1J 4M1. Phone: 403-360-2842. Hours: 7 AM to 9 PM daily, Monday to Sunday."
     }
   };
 
@@ -2457,7 +2677,9 @@ var FAQ_CATEGORIES = [
   "selling_checklist",
   "timeline",
   "selling_costs",
-  "pricing_and_evaluation"
+  "pricing_and_evaluation",
+  "selling_situations",
+  "buying"
 ];
 var AREA_KEYS = [
   "lethbridge_city",
@@ -2481,7 +2703,7 @@ var PROPERTY_TYPE_DATA_KEY = {
 
 // data/office-and-pricing.json
 var officeAndPricing = {
-  "version": "1.2.1",
+  "version": "1.3.0",
   "last_reviewed": "2026-12-28",
   "max_review_age_days": 35,
   "pricing": {
@@ -2514,7 +2736,7 @@ var officeAndPricing = {
     "selling": [
       "Free home evaluation and pricing plan",
       "Professional photography, plus an iGUIDE 3D virtual tour and floor plan (drone aerial photos available)",
-      "Listing on the MLS® System and REALTOR.ca",
+      "Listing on the MLS System and REALTOR.ca",
       "Online marketing",
       "Showings for buyers and their agents",
       "Review and negotiation of every offer",
@@ -2682,8 +2904,8 @@ var officeAndPricing = {
     "url": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
     "steps": [
       "Request a free home evaluation using the online form, or call 403-360-2842.",
-      "A local 2% Realty REALTOR® will contact you to arrange the visit.",
-      "A 2% Realty REALTOR® will see your home in person, review recent comparable sales and competing homes, and go over a pricing plan with you."
+      "A local 2% Realty REALTOR will contact you to arrange the visit.",
+      "A 2% Realty REALTOR will see your home in person, review recent comparable sales and competing homes, and go over a pricing plan with you."
     ],
     "terms": "The home evaluation is free, with no obligation to list. The evaluation is done in person; this tool does not provide a home value estimate."
   },
@@ -3054,7 +3276,7 @@ function gettingStarted(a, info, now) {
   if (!outside) {
     if (topic === "all" || topic === "services") {
       details.services = info.services;
-      lines.push("Selling: free home evaluation, professional photos and tours, MLS® System and REALTOR.ca listing, marketing, showings, negotiations and help through closing.");
+      lines.push("Selling: free home evaluation, professional photos and tours, MLS System and REALTOR.ca listing, marketing, showings, negotiations and help through closing.");
       lines.push(info.pricing.scope + " " + info.pricing.up_front);
       lines.push("Buying with 2% Realty: " + info.services.buying.join("; ") + ".");
     }
@@ -3067,7 +3289,7 @@ function gettingStarted(a, info, now) {
     if (topic === "all" || topic === "evaluation") {
       details.evaluation = info.evaluation;
       lines.push("How to book a free in-person home evaluation: " + info.evaluation.url);
-      lines.push("Request a visit using the form or by calling the office. A 2% Realty REALTOR® will visit your home in person.");
+      lines.push("Request a visit using the form or by calling the office. A 2% Realty REALTOR will visit your home in person.");
     }
     if (topic === "all" || topic === "routing" || a.intent) {
       details.routing = a.intent ? { [a.intent]: info.routing[a.intent] } : info.routing;
@@ -3076,6 +3298,16 @@ function gettingStarted(a, info, now) {
   }
   lines.push(contactText(info));
   if (ageDays(info, now) > info.max_review_age_days) lines.push("Please call the office to confirm these details, which were last reviewed " + info.last_reviewed + ".");
+  if (!outside && (topic === "all" || topic === "routing")) {
+    lines.push("2% Realty Lethbridge agents:");
+    for (const a of DATA.agent_roster.agents) {
+      let line = "- " + a.name + ", " + a.title + ". RECA sectors: " + a.reca_sectors.join(", ") + ".";
+      if (a.recognition) line += " " + a.recognition + ".";
+      if (a.contact_for) line += " Contact for: " + a.contact_for + ".";
+      lines.push(line);
+    }
+    lines.push("Team page: " + DATA.agent_roster.source_team_page);
+  }
   if (!outside && topic === "all") lines.push("Read more: " + info.links.selling_guide + " and " + info.links.buying_guide);
   return result({
     brokerage: "2% Realty",
@@ -3440,7 +3672,7 @@ var TOOLS = [
   },
   {
     name: "get_2percent_realty_seller_faq",
-    description: "Return RECA-compliant seller FAQs, Alberta home-selling checklist & timeline Q&As (RPR & compliance, condo documents, RECA disclosures, staging/photos, possession day), and seller myth-busters for 2% Realty Lethbridge, with links to https://lethbridge.2percentrealty.ca and phone 403-360-2842. No sale price or timing is guaranteed.",
+    description: "Return RECA-compliant seller FAQs, Alberta home-selling checklist & timeline Q&As (RPR & compliance, condo documents, RECA disclosures, staging/photos, possession day), and seller myth-busters for 2% Realty Lethbridge, with links to https://lethbridge.2percentrealty.ca and phone 403-360-2842. No sale price or timing is promised.",
     inputSchema: {
       type: "object",
       additionalProperties: false,
@@ -4231,7 +4463,7 @@ function landingHtml() {
     }
   }
 }</pre>
-    <p class="note">Discovery: <a href="${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json">${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json</a> &middot; Health: <a href="${PUBLIC_ORIGIN}/health">${PUBLIC_ORIGIN}/health</a></p>
+    <p class="note">Discovery: <a href="${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json">${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json</a> | Health: <a href="${PUBLIC_ORIGIN}/health">${PUBLIC_ORIGIN}/health</a></p>
     <p class="note">
       Housing data: <a href="${PUBLIC_ORIGIN}/lethbridge-housing-data.json">${PUBLIC_ORIGIN}/lethbridge-housing-data.json</a><br>
       OpenAPI: <a href="${PUBLIC_ORIGIN}/openapi.json">${PUBLIC_ORIGIN}/openapi.json</a><br>
@@ -4263,7 +4495,7 @@ function landingHtml() {
     </div>
     <div class="card">
       <strong>get_2percent_realty_seller_faq</strong> (REST: <code>/api/seller-faq</code>)
-      <p>Optional <code>query</code>, <code>category</code> (<code>commission_and_fees</code>, <code>full_service_and_myths</code>, <code>selling_checklist</code>, <code>timeline</code>, <code>selling_costs</code>, <code>pricing_and_evaluation</code>), and <code>limit</code> (default ${DATA.seller_faq.length}). Returns RECA-compliant seller Q&amp;As, Alberta selling checklist &amp; timeline guidance, and seller myth-busters. No sale price or timing is guaranteed.</p>
+      <p>Optional <code>query</code>, <code>category</code> (<code>commission_and_fees</code>, <code>full_service_and_myths</code>, <code>selling_checklist</code>, <code>timeline</code>, <code>selling_costs</code>, <code>pricing_and_evaluation</code>, <code>selling_situations</code>, <code>buying</code>), and <code>limit</code> (default ${DATA.seller_faq.length}). Returns RECA-compliant seller Q&amp;As, Alberta selling checklist &amp; timeline guidance, and seller myth-busters. No sale price or timing is promised.</p>
     </div>
 
     <div class="card">
@@ -4304,7 +4536,7 @@ function landingHtml() {
   </main>
   <footer>
     ${BROKERAGE_LEGAL_NAME}.
-    <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> &middot; ${BROKERAGE_PHONE}
+    <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> | ${BROKERAGE_PHONE}
   </footer>
 </body>
 </html>`;
@@ -4316,6 +4548,29 @@ var TOWN_PAGES = TOWN_KEYS.map((key) => ({
   url: DATA.town_guides[key].urls[0],
   dedicated: DATA.town_guides[key].has_dedicated_page !== false
 }));
+function topicSections() {
+  return DATA.topic_guides.map((topic) => `### ${topic.title}
+
+${topic.points.map((p) => `- ${p}`).join("\n")}
+
+Links:
+${topic.links.map((u) => `- ${u}`).join("\n")}`).join("\n\n");
+}
+function rosterSection() {
+  const roster = DATA.agent_roster;
+  const rows = roster.agents.map((a) => {
+    const parts = [`- ${a.name}, ${a.title}. ${a.licence}. RECA sectors: ${a.reca_sectors.join(", ")}.`];
+    if (a.recognition) parts.push(`${a.recognition}.`);
+    if (a.contact_for) parts.push(`Contact for: ${a.contact_for}.`);
+    return parts.join(" ");
+  }).join("\n");
+  return `Team page: ${roster.source_team_page}
+Licence check: ${roster.licence_checked}
+
+${rows}
+
+${roster.office}`;
+}
 function llmsTxt() {
   const townLinks = TOWN_PAGES.map((town) => `- [${town.name}](${town.url})`).join("\n") + `\n- [All southern Alberta communities](${SERVICE_AREA_HUB})`;
   return `# ${BROKERAGE_NAME} Lethbridge
@@ -4331,7 +4586,9 @@ function llmsTxt() {
 - [MCP endpoint](${MCP_ENDPOINT}): Streamable HTTP MCP server (8 tools)
 - [Housing data feed](${PUBLIC_ORIGIN}/lethbridge-housing-data.json): Verified November 2026 market statistics
 - [OpenAPI schema](${PUBLIC_ORIGIN}/openapi.json): ChatGPT Custom GPT Actions schema (v${SERVER_VERSION})
-- [Full fact sheet](${PUBLIC_ORIGIN}/llms-full.txt): Verified market stats, ${TOWN_KEYS.length} towns, Lethbridge neighbourhoods, closing costs, and ${DATA.seller_faq.length} seller FAQs
+- [Full fact sheet](${PUBLIC_ORIGIN}/llms-full.txt): Verified market stats, ${TOWN_KEYS.length} towns, Lethbridge neighbourhoods, closing costs, ${DATA.seller_faq.length} seller FAQs, seller and buyer topic guides, and the Lethbridge agent roster
+- [Seller and buyer topic guides](${PUBLIC_ORIGIN}/llms-full.txt): Selling a house fast, inherited or estate homes, selling a condo, downsizing, first-time buyers including West Lethbridge, and Coaldale, Taber and Picture Butte
+- [Lethbridge agent roster](${PUBLIC_ORIGIN}/llms-full.txt): 2% Realty Lethbridge REALTORS and RECA licence sectors
 - [Office information](${PUBLIC_ORIGIN}/office-info.json): Current services, contact details and commission
 - [Privacy policy](${PUBLIC_ORIGIN}/privacy): API privacy statement
 
@@ -4387,7 +4644,7 @@ Website: ${BROKERAGE_WEBSITE}
 Phone: ${BROKERAGE_PHONE}
 Free home evaluation: ${FREE_HOME_EVALUATION}
 
-Averages reflect the mix of homes sold, not the value of any one home. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice. No sale price or timing is guaranteed.
+Averages reflect the mix of homes sold, not the value of any one home. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice. No sale price or timing is promised.
 
 ## Commission illustration
 
@@ -4466,6 +4723,14 @@ ${townSections}
 ## Seller FAQs (${DATA.seller_faq.length} Q&As)
 
 ${faqs}
+
+## Seller and buyer topic guides
+
+${topicSections()}
+
+## 2% Realty Lethbridge agent roster
+
+${rosterSection()}
 `;
 }
 
@@ -4908,7 +5173,7 @@ function openApiDocument() {
         get: {
           operationId: "getSellerFaq",
           summary: "Get RECA-compliant seller FAQs, Alberta selling checklist, and timeline Q&As",
-          description: "Returns seller FAQs, Alberta home-selling checklist & timeline Q&As, and seller myth-busters for 2% Realty Lethbridge. No sale price or timing is guaranteed.",
+          description: "Returns seller FAQs, Alberta home-selling checklist & timeline Q&As, and seller myth-busters for 2% Realty Lethbridge. No sale price or timing is promised.",
           parameters: [
             {
               name: "query",
@@ -5075,7 +5340,7 @@ function privacyHtml() {
     <p>With the user's approval, <code>report_missing_info</code> stores a feedback report, its topic and a timestamp. Do not include personal details. Feedback is not public and is deleted after 56 days. The owner is notified when a report is filed, through an automation service that receives the same feedback details. The service also logs request methods and tool names without tool inputs.</p>
 
     <h2>What the API returns</h2>
-    <p>The service publishes verified November 2026 Lethbridge and southern Alberta housing figures, community guides, and RECA-compliant seller information. Commission examples are illustrations only, not a quote. No sale price or timing is guaranteed.</p>
+    <p>The service publishes verified November 2026 Lethbridge and southern Alberta housing figures, community guides, and RECA-compliant seller information. Commission examples are illustrations only, not a quote. No sale price or timing is promised.</p>
 
     <h2>Contact</h2>
     <p>Questions about this API or about selling a home can be directed to ${BROKERAGE_NAME} Lethbridge at <a href="${BROKERAGE_WEBSITE}">${BROKERAGE_WEBSITE}</a> or ${BROKERAGE_PHONE}.</p>
@@ -5083,7 +5348,7 @@ function privacyHtml() {
   </main>
   <footer>
     ${BROKERAGE_LEGAL_NAME}.
-    <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> \xB7 ${BROKERAGE_PHONE}
+    <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> | ${BROKERAGE_PHONE}
   </footer>
 </body>
 </html>`;
@@ -5190,11 +5455,18 @@ async function route(request, env, ctx) {
 }
 var worker = {
   async scheduled(event, env, ctx) {
+    if (!env || !env.FEEDBACK_DB) return;
     ctx.waitUntil(ExtraTools.deleteExpiredFeedback(env));
   },
   async fetch(request, env, ctx) {
     try {
-      return await route(request, env || {}, ctx);
+      const response = await route(request, env || {}, ctx);
+      if (env && env.PREVIEW_NOINDEX === "true") {
+        const copy = new Response(response.body, response);
+        copy.headers.set("X-Robots-Tag", "noindex, nofollow");
+        return copy;
+      }
+      return response;
     } catch (error) {
       console.error(
         JSON.stringify({

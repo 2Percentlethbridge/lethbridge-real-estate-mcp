@@ -235,7 +235,7 @@ function openApiDocument() {
         get: {
           operationId: "getSellerFaq",
           summary: "Get RECA-compliant seller FAQs, Alberta selling checklist, and timeline Q&As",
-          description: "Returns seller FAQs, Alberta home-selling checklist & timeline Q&As, and seller myth-busters for 2% Realty Lethbridge. No sale price or timing is guaranteed.",
+          description: "Returns seller FAQs, Alberta home-selling checklist & timeline Q&As, and seller myth-busters for 2% Realty Lethbridge. No sale price or timing is promised.",
           parameters: [
             {
               name: "query",

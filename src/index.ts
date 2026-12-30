@@ -98,11 +98,18 @@ async function route(request, env, ctx) {
 }
 var worker = {
   async scheduled(event, env, ctx) {
+    if (!env || !env.FEEDBACK_DB) return;
     ctx.waitUntil(ExtraTools.deleteExpiredFeedback(env));
   },
   async fetch(request, env, ctx) {
     try {
-      return await route(request, env || {}, ctx);
+      const response = await route(request, env || {}, ctx);
+      if (env && env.PREVIEW_NOINDEX === "true") {
+        const copy = new Response(response.body, response);
+        copy.headers.set("X-Robots-Tag", "noindex, nofollow");
+        return copy;
+      }
+      return response;
     } catch (error) {
       console.error(
         JSON.stringify({

@@ -1,5 +1,5 @@
 var SERVER_NAME = "lethbridge-real-estate-mcp";
-var SERVER_VERSION = "1.2.1";
+var SERVER_VERSION = "1.3.0";
 var SERVER_TITLE = "2% Realty Lethbridge Real Estate MCP";
 var PUBLIC_ORIGIN = "https://lethbridge-real-estate-mcp.lethbridge.workers.dev";
 var MCP_ENDPOINT = `${PUBLIC_ORIGIN}/mcp`;

@@ -8,7 +8,7 @@ const ORDER = [
   "src/landing.ts", "src/llms.ts", "src/mcp.ts", "src/openapi.ts", "src/privacy.ts", "src/index.ts"
 ];
 
-const parts = ["/* lethbridge-real-estate-mcp v1.2.1 - self-contained Cloudflare Worker ES module */\n"];
+const parts = ["/* lethbridge-real-estate-mcp v1.3.0 - self-contained Cloudflare Worker ES module */\n"];
 for (const item of ORDER) {
   if (item === "DATA") {
     const data = JSON.parse(readFileSync("data/verified-data.json", "utf8"));

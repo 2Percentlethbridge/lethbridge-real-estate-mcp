@@ -28,7 +28,7 @@ function landingHtml() {
     }
   }
 }</pre>
-    <p class="note">Discovery: <a href="${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json">${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json</a> &middot; Health: <a href="${PUBLIC_ORIGIN}/health">${PUBLIC_ORIGIN}/health</a></p>
+    <p class="note">Discovery: <a href="${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json">${PUBLIC_ORIGIN}/.well-known/mcp/server-card.json</a> | Health: <a href="${PUBLIC_ORIGIN}/health">${PUBLIC_ORIGIN}/health</a></p>
     <p class="note">
       Housing data: <a href="${PUBLIC_ORIGIN}/lethbridge-housing-data.json">${PUBLIC_ORIGIN}/lethbridge-housing-data.json</a><br>
       OpenAPI: <a href="${PUBLIC_ORIGIN}/openapi.json">${PUBLIC_ORIGIN}/openapi.json</a><br>
@@ -60,7 +60,7 @@ function landingHtml() {
     </div>
     <div class="card">
       <strong>get_2percent_realty_seller_faq</strong> (REST: <code>/api/seller-faq</code>)
-      <p>Optional <code>query</code>, <code>category</code> (<code>commission_and_fees</code>, <code>full_service_and_myths</code>, <code>selling_checklist</code>, <code>timeline</code>, <code>selling_costs</code>, <code>pricing_and_evaluation</code>), and <code>limit</code> (default ${DATA.seller_faq.length}). Returns RECA-compliant seller Q&amp;As, Alberta selling checklist &amp; timeline guidance, and seller myth-busters. No sale price or timing is guaranteed.</p>
+      <p>Optional <code>query</code>, <code>category</code> (<code>commission_and_fees</code>, <code>full_service_and_myths</code>, <code>selling_checklist</code>, <code>timeline</code>, <code>selling_costs</code>, <code>pricing_and_evaluation</code>, <code>selling_situations</code>, <code>buying</code>), and <code>limit</code> (default ${DATA.seller_faq.length}). Returns RECA-compliant seller Q&amp;As, Alberta selling checklist &amp; timeline guidance, and seller myth-busters. No sale price or timing is promised.</p>
     </div>
 
     <div class="card">
@@ -101,7 +101,7 @@ function landingHtml() {
   </main>
   <footer>
     ${BROKERAGE_LEGAL_NAME}.
-    <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> &middot; ${BROKERAGE_PHONE}
+    <a href="${BROKERAGE_WEBSITE}">lethbridge.2percentrealty.ca</a> | ${BROKERAGE_PHONE}
   </footer>
 </body>
 </html>`;

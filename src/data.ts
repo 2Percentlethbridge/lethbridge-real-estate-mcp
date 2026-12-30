@@ -18,7 +18,9 @@ var FAQ_CATEGORIES = [
   "selling_checklist",
   "timeline",
   "selling_costs",
-  "pricing_and_evaluation"
+  "pricing_and_evaluation",
+  "selling_situations",
+  "buying"
 ];
 var AREA_KEYS = [
   "lethbridge_city",

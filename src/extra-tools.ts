@@ -323,7 +323,7 @@ function gettingStarted(a, info, now) {
   if (!outside) {
     if (topic === "all" || topic === "services") {
       details.services = info.services;
-      lines.push("Selling: free home evaluation, professional photos and tours, MLS® System and REALTOR.ca listing, marketing, showings, negotiations and help through closing.");
+      lines.push("Selling: free home evaluation, professional photos and tours, MLS System and REALTOR.ca listing, marketing, showings, negotiations and help through closing.");
       lines.push(info.pricing.scope + " " + info.pricing.up_front);
       lines.push("Buying with 2% Realty: " + info.services.buying.join("; ") + ".");
     }
@@ -336,7 +336,7 @@ function gettingStarted(a, info, now) {
     if (topic === "all" || topic === "evaluation") {
       details.evaluation = info.evaluation;
       lines.push("How to book a free in-person home evaluation: " + info.evaluation.url);
-      lines.push("Request a visit using the form or by calling the office. A 2% Realty REALTOR® will visit your home in person.");
+      lines.push("Request a visit using the form or by calling the office. A 2% Realty REALTOR will visit your home in person.");
     }
     if (topic === "all" || topic === "routing" || a.intent) {
       details.routing = a.intent ? { [a.intent]: info.routing[a.intent] } : info.routing;
@@ -345,6 +345,16 @@ function gettingStarted(a, info, now) {
   }
   lines.push(contactText(info));
   if (ageDays(info, now) > info.max_review_age_days) lines.push("Please call the office to confirm these details, which were last reviewed " + info.last_reviewed + ".");
+  if (!outside && (topic === "all" || topic === "routing")) {
+    lines.push("2% Realty Lethbridge agents:");
+    for (const a of DATA.agent_roster.agents) {
+      let line = "- " + a.name + ", " + a.title + ". RECA sectors: " + a.reca_sectors.join(", ") + ".";
+      if (a.recognition) line += " " + a.recognition + ".";
+      if (a.contact_for) line += " Contact for: " + a.contact_for + ".";
+      lines.push(line);
+    }
+    lines.push("Team page: " + DATA.agent_roster.source_team_page);
+  }
   if (!outside && topic === "all") lines.push("Read more: " + info.links.selling_guide + " and " + info.links.buying_guide);
   return result({
     brokerage: "2% Realty",

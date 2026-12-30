@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
+  "version": "1.3.0",
   "last_reviewed": "2026-12-28",
   "max_review_age_days": 35,
   "pricing": {
@@ -32,7 +32,7 @@
     "selling": [
       "Free home evaluation and pricing plan",
       "Professional photography, plus an iGUIDE 3D virtual tour and floor plan (drone aerial photos available)",
-      "Listing on the MLS\u00ae System and REALTOR.ca",
+      "Listing on the MLS System and REALTOR.ca",
       "Online marketing",
       "Showings for buyers and their agents",
       "Review and negotiation of every offer",
@@ -200,8 +200,8 @@
     "url": "https://lethbridge.2percentrealty.ca/free-home-evaluation.html",
     "steps": [
       "Request a free home evaluation using the online form, or call 403-360-2842.",
-      "A local 2% Realty REALTOR\u00ae will contact you to arrange the visit.",
-      "A 2% Realty REALTOR\u00ae will see your home in person, review recent comparable sales and competing homes, and go over a pricing plan with you."
+      "A local 2% Realty REALTOR will contact you to arrange the visit.",
+      "A 2% Realty REALTOR will see your home in person, review recent comparable sales and competing homes, and go over a pricing plan with you."
     ],
     "terms": "The home evaluation is free, with no obligation to list. The evaluation is done in person; this tool does not provide a home value estimate."
   },

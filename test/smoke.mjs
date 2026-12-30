@@ -10,7 +10,7 @@ const init = await rpc({ jsonrpc: "2.0", id: 1, method: "initialize", params: { 
 assert.equal(init.status, 200);
 const initJson = await init.json();
 assert.equal(initJson.result.protocolVersion, "2025-03-26");
-assert.equal(initJson.result.serverInfo.version, "1.2.1");
+assert.equal(initJson.result.serverInfo.version, "1.3.0");
 
 const list = await (await rpc({ jsonrpc: "2.0", id: 2, method: "tools/list", params: {} })).json();
 const names = list.result.tools.map((t) => t.name).sort();
@@ -79,7 +79,7 @@ assert.equal(neighQuery.result.structuredContent.areas[0].area, "south_lethbridg
 // 6. Seller FAQ (22 items including checklist, timeline, myth-busters)
 const faqAll = await call("get_2percent_realty_seller_faq", {});
 assert.ok(!faqAll.error && !faqAll.result.isError);
-assert.equal(faqAll.result.structuredContent.returned, 22);
+assert.equal(faqAll.result.structuredContent.returned, 27);
 const faqChecklist = await call("get_2percent_realty_seller_faq", { category: "selling_checklist" });
 assert.ok(faqChecklist.result.structuredContent.returned >= 3);
 const faqTimeline = await call("get_2percent_realty_seller_faq", { category: "timeline" });
@@ -111,8 +111,8 @@ for (const p of [
   assert.doesNotMatch(body, /406[-.\s]?\d{3}[-.\s]?\d{4}/, p + " has 406 phone");
 }
 const openapi = await (await worker.fetch(new Request(base + "/openapi.json"))).json();
-assert.equal(openapi.info.version, "1.2.1");
+assert.equal(openapi.info.version, "1.3.0");
 assert.ok(openapi.paths["/api/seller-net-proceeds"]);
 assert.ok(openapi.paths["/api/neighbourhood-guide"]);
 
-console.log("smoke test passed (v1.2.1, 8 tools, 35 communities, 22 FAQs, 0 Bow Island, 0 Medicine Hat, 0 GST/HST)");
+console.log("smoke test passed (v1.3.0, 8 tools, 35 communities, 27 FAQs, 0 Bow Island, 0 Medicine Hat, 0 GST/HST)");

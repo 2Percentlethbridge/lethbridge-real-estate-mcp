@@ -3,6 +3,29 @@ var TOWN_PAGES = TOWN_KEYS.map((key) => ({
   url: DATA.town_guides[key].urls[0],
   dedicated: DATA.town_guides[key].has_dedicated_page !== false
 }));
+function topicSections() {
+  return DATA.topic_guides.map((topic) => `### ${topic.title}
+
+${topic.points.map((p) => `- ${p}`).join("\n")}
+
+Links:
+${topic.links.map((u) => `- ${u}`).join("\n")}`).join("\n\n");
+}
+function rosterSection() {
+  const roster = DATA.agent_roster;
+  const rows = roster.agents.map((a) => {
+    const parts = [`- ${a.name}, ${a.title}. ${a.licence}. RECA sectors: ${a.reca_sectors.join(", ")}.`];
+    if (a.recognition) parts.push(`${a.recognition}.`);
+    if (a.contact_for) parts.push(`Contact for: ${a.contact_for}.`);
+    return parts.join(" ");
+  }).join("\n");
+  return `Team page: ${roster.source_team_page}
+Licence check: ${roster.licence_checked}
+
+${rows}
+
+${roster.office}`;
+}
 function llmsTxt() {
   const townLinks = TOWN_PAGES.map((town) => `- [${town.name}](${town.url})`).join("\n") + `\n- [All southern Alberta communities](${SERVICE_AREA_HUB})`;
   return `# ${BROKERAGE_NAME} Lethbridge
@@ -18,7 +41,9 @@ function llmsTxt() {
 - [MCP endpoint](${MCP_ENDPOINT}): Streamable HTTP MCP server (8 tools)
 - [Housing data feed](${PUBLIC_ORIGIN}/lethbridge-housing-data.json): Verified November 2026 market statistics
 - [OpenAPI schema](${PUBLIC_ORIGIN}/openapi.json): ChatGPT Custom GPT Actions schema (v${SERVER_VERSION})
-- [Full fact sheet](${PUBLIC_ORIGIN}/llms-full.txt): Verified market stats, ${TOWN_KEYS.length} towns, Lethbridge neighbourhoods, closing costs, and ${DATA.seller_faq.length} seller FAQs
+- [Full fact sheet](${PUBLIC_ORIGIN}/llms-full.txt): Verified market stats, ${TOWN_KEYS.length} towns, Lethbridge neighbourhoods, closing costs, ${DATA.seller_faq.length} seller FAQs, seller and buyer topic guides, and the Lethbridge agent roster
+- [Seller and buyer topic guides](${PUBLIC_ORIGIN}/llms-full.txt): Selling a house fast, inherited or estate homes, selling a condo, downsizing, first-time buyers including West Lethbridge, and Coaldale, Taber and Picture Butte
+- [Lethbridge agent roster](${PUBLIC_ORIGIN}/llms-full.txt): 2% Realty Lethbridge REALTORS and RECA licence sectors
 - [Office information](${PUBLIC_ORIGIN}/office-info.json): Current services, contact details and commission
 - [Privacy policy](${PUBLIC_ORIGIN}/privacy): API privacy statement
 
@@ -74,7 +99,7 @@ Website: ${BROKERAGE_WEBSITE}
 Phone: ${BROKERAGE_PHONE}
 Free home evaluation: ${FREE_HOME_EVALUATION}
 
-Averages reflect the mix of homes sold, not the value of any one home. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice. No sale price or timing is guaranteed.
+Averages reflect the mix of homes sold, not the value of any one home. Commission and net-proceeds examples are illustrations only, not a quote or legal/financial advice. No sale price or timing is promised.
 
 ## Commission illustration
 
@@ -153,5 +178,13 @@ ${townSections}
 ## Seller FAQs (${DATA.seller_faq.length} Q&As)
 
 ${faqs}
+
+## Seller and buyer topic guides
+
+${topicSections()}
+
+## 2% Realty Lethbridge agent roster
+
+${rosterSection()}
 `;
 }

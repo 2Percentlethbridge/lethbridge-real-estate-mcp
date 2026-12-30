@@ -92,7 +92,7 @@ var TOOLS = [
   },
   {
     name: "get_2percent_realty_seller_faq",
-    description: "Return RECA-compliant seller FAQs, Alberta home-selling checklist & timeline Q&As (RPR & compliance, condo documents, RECA disclosures, staging/photos, possession day), and seller myth-busters for 2% Realty Lethbridge, with links to https://lethbridge.2percentrealty.ca and phone 403-360-2842. No sale price or timing is guaranteed.",
+    description: "Return RECA-compliant seller FAQs, Alberta home-selling checklist & timeline Q&As (RPR & compliance, condo documents, RECA disclosures, staging/photos, possession day), and seller myth-busters for 2% Realty Lethbridge, with links to https://lethbridge.2percentrealty.ca and phone 403-360-2842. No sale price or timing is promised.",
     inputSchema: {
       type: "object",
       additionalProperties: false,
